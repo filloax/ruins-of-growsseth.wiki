@@ -1,1 +1,1 @@
-json
+Qua si spiega come impostare i dati in formato JSON della mod che vengono inviati tramite la modalità gamemaster.
