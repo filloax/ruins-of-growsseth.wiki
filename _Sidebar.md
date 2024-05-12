@@ -9,7 +9,7 @@ EN:
 
 ITA:
 * [Configurazione](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Configurazione)
-* [Modalità Gamemaster](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Config)
+* [Modalità Gamemaster](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Modalità-Gamemaster)
 * [Oggetti della mod](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Config)
 * [Formato dati JSON](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Formato-dati-JSON)
 * [Ricercatore](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Ricercatore)
