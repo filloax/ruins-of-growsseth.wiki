@@ -1,5 +1,4 @@
 ## [Home](https://github.com/filloax/ruins-of-growsseth/wiki/Home)
-<br>
 
 ## EN:
 * [Config](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Config)
@@ -9,7 +8,6 @@
 * [Researcher](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Researcher)
 * [Researcher (spoilers)](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Researcher-(spoilers))
 * [Mod Structures](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Structures)
-<br>
 
 ## ITA:
 * [Panoramica della mod](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Panoramica-della-mod)
