@@ -3,27 +3,19 @@ TODO: Cambiare screen usciti peggio
 
 ## La tenda del ricercatore
 
-<details>
-
-<summary>Mostra immagine</summary>
-
 ![researcher_tent](https://github.com/filloax/ruins-of-growsseth/assets/86307814/0836f9a0-2833-42c9-8429-ddfa6ebf2ba9)
-
-</details>
 
 Qua spawna il ricercatore, e si svolge la storia della mod.
 
-<details>
-
-<summary>Spoiler</summary>
-
-C'è un segreto che il ricercatore vuole tenere nascosto...
-
-</details>
-
 Creata da Vovalcool.
 
+<details>
+<summary>Spoiler</summary>
+C'è un segreto che il ricercatore vuole tenere nascosto...
+</details>
+
 <br><br>
+
 
 
 ## L'accampamento nella caverna
@@ -31,6 +23,7 @@ Creata da Vovalcool.
 ![cave_camp](https://github.com/filloax/ruins-of-growsseth/assets/86307814/abf0d487-5da3-439c-8e0e-af2dd12ee77d)
 
 La struttura meno complessa, inizialmente pensata come tutorial per la modalità gamemaster.
+
 Insegna che i funghi crescono al buio e che la lava si può raccogliere nei calderoni e usare per alimentare le fornaci.
 
 Creata da Reivax.
@@ -38,49 +31,73 @@ Creata da Reivax.
 <br><br>
 
 
+
 ## Uno stendardo
 
 ![marker](https://github.com/filloax/ruins-of-growsseth/assets/86307814/a9e2fb64-5dd7-46db-8fe3-f8bd94ac959a)
 
 È quello che sembra, uno stendardo segnaletico e nient'altro.
+
 Non spawna naturalmente, è pensato per essere usato nella modalità gamemaster per segnalare entrate da cui poter raggiungere l'accampamento nella caverna.
 
+Non credo sia necessario indicarne l'autore...
+
 <br><br>
+
 
 
 ## Le case dei costruttori di golem
 
-Da mettere lo screenshot.
+Da mettere lo screenshot dove sono tutte assieme.
+
+I villici devono pur costruire i golem da qualche parte. Queste officine (alcune più pratiche di altre) spawnano insieme alle altre case nei villaggi.
+
+Insegnano al giocatore come costruire i golem di ferro, con delle casse aventi i materiali sufficienti per creare i blocchi mancanti e delle cesoie, da usare poi sulle zucche all'esterno e usarle come testa.
+
+Sono presenti anche le varianti zombie di ognuna, che possono spawnare nei villaggi zombie.
 
 <br><br>
+
 
 
 ## La torre in frantumi
 
 ![enchant_tower](https://github.com/filloax/ruins-of-growsseth/assets/86307814/dfa335e9-b664-4030-aa23-4295bc7e1725)
 
-Il simbolo della mod.
+Il simbolo della mod. Questa struttura ha un forte collegamento con la lore del gioco, e si staglia sulle montagne.
+
+Insegna al giocatore come utilizzare il tavolo da incantesimi. Lungo la salita sono presenti varie librerie cesellate con all'interno libri incantati. In cima si trovano i materiali necessari per craftare un tavolo da incantesimi, e uno spazio in cui piazzarlo per vedere le modifiche ai livelli di incantesimo disponibili.
 
 Creata da Reivax.
 
 <br><br>
+
 
 
 ## La forgia abbandonata
 
 ![forge](https://github.com/filloax/ruins-of-growsseth/assets/86307814/a580cdfc-6249-4e10-bd4b-a5a40a590445)
 
-
 Originariamente cut content, ora parte integrante della mod.
+
+Mostra al giocatore l'esistenza di tutti i blocchi legati alla forgiatura e al potenziamento di armi e armature: incudine, mola, banco da forgiatura, forno fusorio. Contiene un quadro del wither e un portale distrutto per indicare il collegamento con il Nether.
 
 Creata da Reivax.
 
+<details>
+<summary>Spoiler</summary>
+Il quadro nasconde un segreto...
+</details>
+
 <br><br>
+
 
 
 ## La casa dell'apicoltore
 
 ![beekeeper_house](https://github.com/filloax/ruins-of-growsseth/assets/86307814/3e1e09cc-7ea3-4e07-8389-c84de148c8c8)
+
+Una casetta in rovina che spawna nelle foreste fiorite e nei prati. Il padrone di casa ormai zombificato continua imperterrito (non può bruciare) a prendersi cura delle sue api.
 
 Questa struttura esiste per insegnare tutto ciò che riguarda l'apicoltura nel gioco e le cose collegate ad essa (candele, fuochi da campo ecc.).
 
@@ -89,11 +106,13 @@ Casa creata intera da Vovalcool, poi resa in rovina da Reivax.
 <br><br>
 
 
+
 ## La chiesa del condotto
 
 ![conduit_church](https://github.com/filloax/ruins-of-growsseth/assets/86307814/93db86c0-72b6-4098-b989-48c848c43afb)
 
-Insieme alla torre è una struttura cardine della storia della mod.
+Insieme alla torre è una struttura cardine della storia della mod, essendo legata ai riti del mare.
+
 Presenta una costruzione da riparare in cui inserire il conduit.
 
 Creata da Reivax.
@@ -101,33 +120,36 @@ Creata da Reivax.
 <br><br>
 
 
+
 ## Le rovine del condotto
 
 ![conduit_ruins](https://github.com/filloax/ruins-of-growsseth/assets/86307814/e956380a-21f4-4c9b-b975-2e2c2f49d659)
 
-Versione originale delle rovine del condotto.
+Versione originale delle rovine del condotto. Consiste in una sorta di piazza subacquea dove venivano poste offerte.
 
 Creata da bb0018.
 
 <br><br>
+
 
 
 ## Il laboratorio musicale
 
 ![noteblock_lab](https://github.com/filloax/ruins-of-growsseth/assets/86307814/02d35b91-cf39-499a-a935-4b44abdce963)
 
-Parte il tema di Outer Wilds.
+Struttura che insegna al giocatore l'utilizzo dei noteblock, e fa foreshadowing sugli utilizzi dell'ametista (sculk sensor e duplicazione allay).
 
 Creata da bb0018.
 
 <br><br>
 
 
+
 ## La nave musicale
 
 ![noteblock_ship](https://github.com/filloax/ruins-of-growsseth/assets/86307814/619091be-4923-47e9-9cee-6fa9fb4334dd)
 
-Variante della struttura per insegnare i noteblock.
+Variante del laboratorio che non è stata selezionata per la versione di Cydonia.
 
 Creata da Reivax.
 
