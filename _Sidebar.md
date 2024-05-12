@@ -10,6 +10,7 @@
 * [Mod Structures](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Structures)
 
 ## ITA:
+* [Panoramica della mod](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Panoramica-della-mod)
 * [Configurazione](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Configurazione)
 * [Modalità Gamemaster](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Modalità-Gamemaster)
 * [Oggetti della mod](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Oggetti)
