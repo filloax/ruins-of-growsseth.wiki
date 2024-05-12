@@ -1,1 +1,1 @@
-ricercatore
+Qui ci va tutto ciò che riguarda il ricercatore ma non la sua quest, quindi il suo comportamento, come funziona ecc.
