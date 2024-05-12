@@ -5,7 +5,7 @@ EN:
 * [JSON Format](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-JSON-Format)
 * [Researcher](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Researcher)
 * [Researcher (spoilers)](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Researcher-(spoilers))
-* [Mod Structures](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Config)
+* [Mod Structures](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Structures)
 
 ITA:
 * [Configurazione](https://github.com/filloax/ruins-of-growsseth/wiki/IT-%E2%80%90-Configurazione)
