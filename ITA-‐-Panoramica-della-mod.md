@@ -1,1 +1,1 @@
-todo
+Qua ci va la descrizione della mod di modrinth e curseforge in italiano.
