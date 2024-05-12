@@ -158,6 +158,3 @@ Versione originale delle rovine del condotto. Consiste in una piazza subacquea d
 Essendo considerata una struttura extra non fa parte della quest del ricercatore.
 
 Creata da bb0018.
-
-<br><br>
-
