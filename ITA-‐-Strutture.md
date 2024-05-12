@@ -1,1 +1,37 @@
-strutture
+TODO: Cambiare screen usciti peggio
+
+### La tenda del ricercatore
+![researcher_tent](https://github.com/filloax/ruins-of-growsseth/assets/86307814/0836f9a0-2833-42c9-8429-ddfa6ebf2ba9)
+Qua spawna il ricercatore.
+
+### La casa dell'apicoltore
+![beekeeper_house](https://github.com/filloax/ruins-of-growsseth/assets/86307814/3e1e09cc-7ea3-4e07-8389-c84de148c8c8)
+Qua ci sono tante api e miele.
+
+### L'accampamento nella caverna
+![cave_camp](https://github.com/filloax/ruins-of-growsseth/assets/86307814/abf0d487-5da3-439c-8e0e-af2dd12ee77d)
+Più struttura di tutorial per la modalità gamemaster
+
+### Uno stendardo
+![marker](https://github.com/filloax/ruins-of-growsseth/assets/86307814/a9e2fb64-5dd7-46db-8fe3-f8bd94ac959a)
+Non spawna naturalmente, lo piazzi con i comandi, magari sopra la caverna.
+
+### La chiesa del condotto
+![conduit_church](https://github.com/filloax/ruins-of-growsseth/assets/86307814/93db86c0-72b6-4098-b989-48c848c43afb)
+BW2 reference.
+
+### Le rovine del condotto
+![conduit_ruins](https://github.com/filloax/ruins-of-growsseth/assets/86307814/e956380a-21f4-4c9b-b975-2e2c2f49d659)
+Versione originale delle rovine del condotto.
+
+### La torre in frantumi
+![enchant_tower](https://github.com/filloax/ruins-of-growsseth/assets/86307814/dfa335e9-b664-4030-aa23-4295bc7e1725)
+Il simbolo della mod
+
+### Il laboratorio musicale
+![noteblock_lab](https://github.com/filloax/ruins-of-growsseth/assets/86307814/02d35b91-cf39-499a-a935-4b44abdce963)
+Parte il tema di Outer Wilds.
+
+### La nave musicale
+![noteblock_ship](https://github.com/filloax/ruins-of-growsseth/assets/86307814/619091be-4923-47e9-9cee-6fa9fb4334dd)
+Variante della struttura per insegnare i noteblock.
