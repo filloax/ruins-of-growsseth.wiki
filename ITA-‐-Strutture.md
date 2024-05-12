@@ -151,7 +151,7 @@ Creata da Reivax.
 
 ![conduit_ruins](https://github.com/filloax/ruins-of-growsseth/assets/86307814/e956380a-21f4-4c9b-b975-2e2c2f49d659)
 
-Versione originale delle rovine del condotto. Consiste in una sorta di piazza subacquea dove venivano poste offerte alle divinità marine.
+Versione originale delle rovine del condotto. Consiste in una piazza subacquea dove venivano poste offerte alle divinità marine.
 
 Essendo considerata una struttura extra non fa parte della quest del ricercatore.
 
