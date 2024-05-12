@@ -1,4 +1,4 @@
-# [Home](https://github.com/filloax/ruins-of-growsseth/wiki/Home)
+## [Home](https://github.com/filloax/ruins-of-growsseth/wiki/Home)
 
 ## EN:
 * [Config](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Config)
