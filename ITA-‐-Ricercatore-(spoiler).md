@@ -1,1 +1,1 @@
-spoiler
+Qui ci vanno tutte le info sulla quest del ricercatore, come avanza, come può finire, cosa si ottiene ecc.
