@@ -1,1 +1,1 @@
-items
+Qui si fa una panoramica sugli oggetti inseriti dalla mod, con screenshot e funzionalità.
