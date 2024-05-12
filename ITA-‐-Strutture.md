@@ -12,6 +12,7 @@ TODO: Cambiare screen usciti peggio
 </details>
 
 Qua spawna il ricercatore, e si svolge la storia della mod.
+
 Creata da Vovalcool.
 
 <br><br>
@@ -23,6 +24,7 @@ Creata da Vovalcool.
 
 La struttura meno complessa, inizialmente pensata come tutorial per la modalità gamemaster.
 Insegna che i funghi crescono al buio e che la lava si può raccogliere nei calderoni e usare per alimentare le fornaci.
+
 Creata da Reivax.
 
 <br><br>
@@ -38,12 +40,43 @@ Non spawna naturalmente, è pensato per essere usato nella modalità gamemaster 
 <br><br>
 
 
+### Le case dei costruttori di golem
+
+Da mettere lo screenshot.
+
+<br><br>
+
+
+### La torre in frantumi
+
+![enchant_tower](https://github.com/filloax/ruins-of-growsseth/assets/86307814/dfa335e9-b664-4030-aa23-4295bc7e1725)
+
+Il simbolo della mod.
+
+Creata da Reivax.
+
+<br><br>
+
+
+### La forgia abbandonata
+
+![forge](https://github.com/filloax/ruins-of-growsseth/assets/86307814/a580cdfc-6249-4e10-bd4b-a5a40a590445)
+
+
+Originariamente cut content, ora parte integrante della mod.
+
+Creata da Reivax.
+
+<br><br>
+
+
 ### La casa dell'apicoltore
 
 ![beekeeper_house](https://github.com/filloax/ruins-of-growsseth/assets/86307814/3e1e09cc-7ea3-4e07-8389-c84de148c8c8)
 
 Questa struttura esiste per insegnare tutto ciò che riguarda l'apicoltura nel gioco e le cose collegate ad essa (candele, fuochi da campo ecc.).
-Casa integra creata da Vovalcool, poi resa decadente da Reivax.
+
+Casa creata intera da Vovalcool, poi resa in rovina da Reivax.
 
 <br><br>
 
@@ -54,6 +87,7 @@ Casa integra creata da Vovalcool, poi resa decadente da Reivax.
 
 Insieme alla torre è una struttura cardine della storia della mod.
 Presenta una costruzione da riparare in cui inserire il conduit.
+
 Creata da Reivax.
 
 <br><br>
@@ -64,17 +98,8 @@ Creata da Reivax.
 ![conduit_ruins](https://github.com/filloax/ruins-of-growsseth/assets/86307814/e956380a-21f4-4c9b-b975-2e2c2f49d659)
 
 Versione originale delle rovine del condotto.
+
 Creata da bb0018.
-
-<br><br>
-
-
-### La torre in frantumi
-
-![enchant_tower](https://github.com/filloax/ruins-of-growsseth/assets/86307814/dfa335e9-b664-4030-aa23-4295bc7e1725)
-
-Il simbolo della mod
-Creata da Reivax.
 
 <br><br>
 
@@ -84,6 +109,7 @@ Creata da Reivax.
 ![noteblock_lab](https://github.com/filloax/ruins-of-growsseth/assets/86307814/02d35b91-cf39-499a-a935-4b44abdce963)
 
 Parte il tema di Outer Wilds.
+
 Creata da bb0018.
 
 <br><br>
@@ -94,5 +120,6 @@ Creata da bb0018.
 ![noteblock_ship](https://github.com/filloax/ruins-of-growsseth/assets/86307814/619091be-4923-47e9-9cee-6fa9fb4334dd)
 
 Variante della struttura per insegnare i noteblock.
+
 Creata da Reivax.
 
