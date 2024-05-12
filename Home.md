@@ -1,1 +1,1 @@
-Welcome to the ruins-of-growsseth wiki!
+### Welcome to the Ruins of Growsseth wiki!
