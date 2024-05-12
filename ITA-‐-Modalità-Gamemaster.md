@@ -1,1 +1,1 @@
-gamemaster
+Qua si spiega come funzionano la modalità gamemaster e il sito di Egobalego at Home.
