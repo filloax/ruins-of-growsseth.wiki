@@ -107,6 +107,18 @@ Casa creata intera da Vovalcool, poi resa in rovina da Reivax.
 
 
 
+## Il laboratorio musicale
+
+![noteblock_lab](https://github.com/filloax/ruins-of-growsseth/assets/86307814/02d35b91-cf39-499a-a935-4b44abdce963)
+
+Struttura che insegna al giocatore l'utilizzo dei noteblock, e fa foreshadowing sugli utilizzi dell'ametista (sculk sensor e duplicazione allay).
+
+Creata da bb0018.
+
+<br><br>
+
+
+
 ## La chiesa del condotto
 
 ![conduit_church](https://github.com/filloax/ruins-of-growsseth/assets/86307814/93db86c0-72b6-4098-b989-48c848c43afb)
@@ -121,35 +133,29 @@ Creata da Reivax.
 
 
 
-## Le rovine del condotto
-
-![conduit_ruins](https://github.com/filloax/ruins-of-growsseth/assets/86307814/e956380a-21f4-4c9b-b975-2e2c2f49d659)
-
-Versione originale delle rovine del condotto. Consiste in una sorta di piazza subacquea dove venivano poste offerte.
-
-Creata da bb0018.
-
-<br><br>
-
-
-
-## Il laboratorio musicale
-
-![noteblock_lab](https://github.com/filloax/ruins-of-growsseth/assets/86307814/02d35b91-cf39-499a-a935-4b44abdce963)
-
-Struttura che insegna al giocatore l'utilizzo dei noteblock, e fa foreshadowing sugli utilizzi dell'ametista (sculk sensor e duplicazione allay).
-
-Creata da bb0018.
-
-<br><br>
-
-
-
 ## La nave musicale
 
 ![noteblock_ship](https://github.com/filloax/ruins-of-growsseth/assets/86307814/619091be-4923-47e9-9cee-6fa9fb4334dd)
 
 Variante del laboratorio che non è stata selezionata per la versione di Cydonia.
 
+Nella stiva è presente lo stesso circuito del laboratorio in versione più compatta.
+
+Essendo considerata una struttura extra non fa parte della quest del ricercatore.
+
 Creata da Reivax.
+
+
+
+## Le rovine del condotto
+
+![conduit_ruins](https://github.com/filloax/ruins-of-growsseth/assets/86307814/e956380a-21f4-4c9b-b975-2e2c2f49d659)
+
+Versione originale delle rovine del condotto. Consiste in una sorta di piazza subacquea dove venivano poste offerte alle divinità marine.
+
+Essendo considerata una struttura extra non fa parte della quest del ricercatore.
+
+Creata da bb0018.
+
+<br><br>
 
