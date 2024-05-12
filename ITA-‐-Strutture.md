@@ -1,4 +1,4 @@
-TODO: Cambiare screen usciti peggio
+TODO: Cambiare screen usciti peggio, indicare in che tipi di biomi spawnano le strutture e andare più nel dettaglio su ciò che contengono e cosa hintano
 
 
 ## La tenda del ricercatore
