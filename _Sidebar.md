@@ -13,5 +13,5 @@ ITA:
 * [Oggetti della mod](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Oggetti)
 * [Formato JSON](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Formato-JSON)
 * [Ricercatore](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Ricercatore)
-* [Ricercatore (spoiler)](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Ricercatore (spoiler))
+* [Ricercatore (spoiler)](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Ricercatore-(spoiler))
 * [Strutture della mod](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Strutture)
