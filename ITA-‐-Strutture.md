@@ -48,7 +48,7 @@ Non credo sia necessario indicarne l'autore...
 
 ## Le case dei costruttori di golem
 
-Da mettere lo screenshot dove sono tutte assieme.
+![Senzanome](https://github.com/filloax/ruins-of-growsseth/assets/86307814/8884d8fd-43f1-4d71-bacd-f5aec15e8e8a)
 
 I villici devono pur costruire i golem da qualche parte. Queste officine (alcune più pratiche di altre) spawnano insieme alle altre case nei villaggi.
 
