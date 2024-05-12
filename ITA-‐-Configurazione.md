@@ -1,1 +1,1 @@
-config
+Qui vanno tutte le info sulle configurazioni applicabili alla mod e cosa fanno nel dettaglio.
