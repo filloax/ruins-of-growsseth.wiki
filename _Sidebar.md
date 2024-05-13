@@ -5,6 +5,7 @@
 * [Researcher](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Researcher)
 * [Researcher (spoilers)](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Researcher-(spoilers))
 * [Mod Items](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Items)
+* [Mod Commands](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Mod-commands)
 * [Config](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Config)
 * [Gamemaster Mode](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Gamemaster-Mode)
 * [JSON Format](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-JSON-Format)
