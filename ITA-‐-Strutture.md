@@ -10,6 +10,11 @@ Qua spawna il ricercatore, e si svolge la storia della mod.
 Creata da Vovalcool.
 
 <details>
+<summary>Biomi in cui spawna</summary>
+
+</details>
+
+<details>
 <summary>Spoiler</summary>
 C'è un segreto che il ricercatore vuole tenere nascosto...
 </details>
@@ -27,6 +32,11 @@ La struttura meno complessa, inizialmente pensata come tutorial per la modalità
 Insegna che i funghi crescono al buio e che la lava si può raccogliere nei calderoni e usare per alimentare le fornaci.
 
 Creata da Reivax.
+
+<details>
+<summary>Biomi in cui spawna</summary>
+
+</details>
 
 <br><br>
 
@@ -56,6 +66,13 @@ Insegnano al giocatore come costruire i golem di ferro, con delle casse aventi i
 
 Sono presenti anche le varianti zombie di ognuna, che possono spawnare nei villaggi zombie.
 
+Create da Reivax.
+
+<details>
+<summary>Biomi in cui spawna</summary>
+
+</details>
+
 <br><br>
 
 
@@ -70,6 +87,11 @@ Insegna al giocatore come utilizzare il tavolo da incantesimi. Lungo la salita s
 
 Creata da Reivax.
 
+<details>
+<summary>Biomi in cui spawna</summary>
+
+</details>
+
 <br><br>
 
 
@@ -83,6 +105,11 @@ Originariamente cut content, ora parte integrante della mod.
 Mostra al giocatore l'esistenza di tutti i blocchi legati alla forgiatura e al potenziamento di armi e armature: incudine, mola, banco da forgiatura, forno fusorio. Contiene un quadro del wither e un portale distrutto per indicare il collegamento con il Nether.
 
 Creata da Reivax.
+
+<details>
+<summary>Biomi in cui spawna</summary>
+
+</details>
 
 <details>
 <summary>Spoiler</summary>
@@ -103,6 +130,11 @@ Questa struttura esiste per insegnare tutto ciò che riguarda l'apicoltura nel g
 
 Casa creata intera da Vovalcool, poi resa in rovina da Reivax.
 
+<details>
+<summary>Biomi in cui spawna</summary>
+
+</details>
+
 <br><br>
 
 
@@ -114,6 +146,11 @@ Casa creata intera da Vovalcool, poi resa in rovina da Reivax.
 Struttura che insegna al giocatore l'utilizzo dei noteblock, e fa foreshadowing sugli utilizzi dell'ametista (sculk sensor e duplicazione allay).
 
 Creata da bb0018.
+
+<details>
+<summary>Biomi in cui spawna</summary>
+
+</details>
 
 <br><br>
 
@@ -128,6 +165,11 @@ Insieme alla torre è una struttura cardine della storia della mod, essendo lega
 Presenta una costruzione da riparare in cui inserire il conduit.
 
 Creata da Reivax.
+
+<details>
+<summary>Biomi in cui spawna</summary>
+
+</details>
 
 <br><br>
 
@@ -145,6 +187,11 @@ Essendo considerata una struttura extra non fa parte della quest del ricercatore
 
 Creata da Reivax.
 
+<details>
+<summary>Biomi in cui spawna</summary>
+
+</details>
+
 <br><br>
 
 
@@ -158,3 +205,8 @@ Versione originale delle rovine del condotto. Consiste in una piazza subacquea d
 Essendo considerata una struttura extra non fa parte della quest del ricercatore.
 
 Creata da bb0018.
+
+<details>
+<summary>Biomi in cui spawna</summary>
+
+</details>
