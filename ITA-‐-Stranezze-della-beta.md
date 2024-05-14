@@ -1,0 +1,1 @@
+Mettere le cose principali che dobbiamo risolvere per la 1.0.
