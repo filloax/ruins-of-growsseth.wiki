@@ -15,6 +15,11 @@ Creata da Vovalcool.
 </details>
 
 <details>
+<summary>Loot</summary>
+
+</details>
+
+<details>
 <summary>Spoiler</summary>
 C'è un segreto che il ricercatore vuole tenere nascosto...
 </details>
@@ -35,6 +40,11 @@ Creata da Reivax.
 
 <details>
 <summary>Biomi in cui spawna</summary>
+
+</details>
+
+<details>
+<summary>Loot</summary>
 
 </details>
 
@@ -73,6 +83,11 @@ Create da Reivax.
 
 </details>
 
+<details>
+<summary>Loot</summary>
+
+</details>
+
 <br><br>
 
 
@@ -92,6 +107,11 @@ Creata da Reivax.
 
 </details>
 
+<details>
+<summary>Loot</summary>
+
+</details>
+
 <br><br>
 
 
@@ -108,6 +128,11 @@ Creata da Reivax.
 
 <details>
 <summary>Biomi in cui spawna</summary>
+
+</details>
+
+<details>
+<summary>Loot</summary>
 
 </details>
 
@@ -135,6 +160,11 @@ Casa creata intera da Vovalcool, poi resa in rovina da Reivax.
 
 </details>
 
+<details>
+<summary>Loot</summary>
+
+</details>
+
 <br><br>
 
 
@@ -149,6 +179,11 @@ Creata da bb01.
 
 <details>
 <summary>Biomi in cui spawna</summary>
+
+</details>
+
+<details>
+<summary>Loot</summary>
 
 </details>
 
@@ -168,6 +203,11 @@ Creata da Reivax.
 
 <details>
 <summary>Biomi in cui spawna</summary>
+
+</details>
+
+<details>
+<summary>Loot</summary>
 
 </details>
 
@@ -192,6 +232,11 @@ Creata da Reivax.
 
 </details>
 
+<details>
+<summary>Loot</summary>
+
+</details>
+
 <br><br>
 
 
@@ -208,5 +253,10 @@ Creata da bb01.
 
 <details>
 <summary>Biomi in cui spawna</summary>
+
+</details>
+
+<details>
+<summary>Loot</summary>
 
 </details>
