@@ -12,6 +12,15 @@ Creata da Vovalcool.
 <details>
 <summary>Biomi in cui spawna</summary>
 
+`#minecraft:is_forest`
+`#minecraft:is_hill`
+`#minecraft:is_jungle`
+`#minecraft:is_savanna`
+`#minecraft:is_taiga,`
+`minecraft:plains`
+`minecraft:sunflower_plains`
+`minecraft:snowy_plains`
+`minecraft:ice_spikes`
 </details>
 
 <details>
