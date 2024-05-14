@@ -12,6 +12,7 @@
 
 ## ITA:
 * [Panoramica della mod](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Panoramica-della-mod)
+* [Stranezze della beta](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Stranezze-della-beta)
 * [Strutture della mod](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Strutture)
 * [Ricercatore](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Ricercatore)
 * [Ricercatore (spoiler)](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Ricercatore-(spoiler))
