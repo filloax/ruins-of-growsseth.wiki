@@ -145,7 +145,7 @@ Casa creata intera da Vovalcool, poi resa in rovina da Reivax.
 
 Struttura che insegna al giocatore l'utilizzo dei noteblock, e fa foreshadowing sugli utilizzi dell'ametista (sculk sensor e duplicazione allay).
 
-Creata da bb0018.
+Creata da bb01.
 
 <details>
 <summary>Biomi in cui spawna</summary>
@@ -204,7 +204,7 @@ Versione originale delle rovine del condotto. Consiste in una piazza subacquea d
 
 Essendo considerata una struttura extra non fa parte della quest del ricercatore.
 
-Creata da bb0018.
+Creata da bb01.
 
 <details>
 <summary>Biomi in cui spawna</summary>
