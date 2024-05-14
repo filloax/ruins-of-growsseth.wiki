@@ -50,6 +50,7 @@ Creata da Reivax.
 <details>
 <summary>Biomi in cui spawna</summary>
 
+`minecraft:dripstone_caves`
 </details>
 
 <details>
@@ -88,11 +89,6 @@ Sono presenti anche le varianti zombie di ognuna, che possono spawnare nei villa
 Create da Reivax.
 
 <details>
-<summary>Biomi in cui spawna</summary>
-
-</details>
-
-<details>
 <summary>Loot</summary>
 
 </details>
@@ -114,6 +110,8 @@ Creata da Reivax.
 <details>
 <summary>Biomi in cui spawna</summary>
 
+`minecraft:frozen_peaks`,
+`minecraft:stony_peaks`
 </details>
 
 <details>
@@ -138,6 +136,14 @@ Creata da Reivax.
 <details>
 <summary>Biomi in cui spawna</summary>
 
+`#minecraft:is_hill`,
+`#minecraft:is_savanna`,
+`minecraft:meadow`,
+`minecraft:forest`,
+`minecraft:flower_forest`,
+`minecraft:bamboo_jungle`,
+`minecraft:jungle`,
+`minecraft:plains`
 </details>
 
 <details>
@@ -167,6 +173,8 @@ Casa creata intera da Vovalcool, poi resa in rovina da Reivax.
 <details>
 <summary>Biomi in cui spawna</summary>
 
+`minecraft:meadow`,
+`minecraft:flower_forest`
 </details>
 
 <details>
@@ -189,6 +197,9 @@ Creata da bb01.
 <details>
 <summary>Biomi in cui spawna</summary>
 
+`minecraft:taiga`,
+`minecraft:old_growth_pine_taiga`,
+`minecraft:old_growth_spruce_taiga`
 </details>
 
 <details>
@@ -213,6 +224,8 @@ Creata da Reivax.
 <details>
 <summary>Biomi in cui spawna</summary>
 
+`minecraft:deep_ocean`,
+`minecraft:deep_cold_ocean`
 </details>
 
 <details>
@@ -239,6 +252,14 @@ Creata da Reivax.
 <details>
 <summary>Biomi in cui spawna</summary>
 
+`#minecraft:is_hill`,
+`#minecraft:is_savanna`,
+`minecraft:meadow`,
+`minecraft:forest`,
+`minecraft:flower_forest`,
+`minecraft:bamboo_jungle`,
+`minecraft:jungle`,
+`minecraft:plains`
 </details>
 
 <details>
@@ -263,6 +284,9 @@ Creata da bb01.
 <details>
 <summary>Biomi in cui spawna</summary>
 
+`minecraft:deep_ocean`,
+`minecraft:deep_lukewarm_ocean`,
+`minecraft:deep_cold_ocean`
 </details>
 
 <details>
