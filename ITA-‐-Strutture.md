@@ -93,7 +93,8 @@ Create da Reivax.
 Case normali: 1 cesoia, 18 lingotti di ferro, da 3 a 8 semi di zucca, da 1 a 4 torte di zucca.
 
 Case zombie: da 0 a 1 cesoie, da 2 a 6 lingotti di ferro, da 0 a 3 semi di zucca.
-In tutte e due le versioni forse il disco A Padre Mammonk.
+
+In tutte e due le versioni: forse il disco A Padre Mammonk.
 </details>
 
 <br><br>
