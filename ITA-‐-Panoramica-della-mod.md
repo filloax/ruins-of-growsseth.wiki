@@ -79,23 +79,25 @@ La mod permette di disabilitare ogni struttura (incluse le case dei villaggi) e,
 
 ### Crediti
 
-#### Ruslan Fanclub:
+Ruslan Fanclub:
 - Filloax (Lead Programmer)
-- Krozzzt (Programmazione e Scrittura)
-- Reivaxelain (Arte, Strutture e Scrittura)
-- bb01 (Strutture, Scrittura Aggiuntiva e Test Aggiuntivi)
-- SkullFury (Membro Originale, Gestione Datapack)
-- Vovalcool (Membro Originale, Strutture)
-- Tutti: Design e Testing
+- Krozzzt (Programmazione e scrittura)
+- Reivaxelain (Arte, strutture e scrittura)
+- bb01 (Strutture, scrittura aggiuntiva e testing aggiuntivo)
+- SkullFury (Membro originale, creazione datapack)
+- Vovalcool (Membro originale, strutture)
+- Tutti quanti: Design e testing
 
-#### Collaboratori:
-- Sync_Gabri (Supervisore, Coordinatore e Scrittore per la versione di Cydonia) e Worgage (Integrazione API, Test e Scrittura per la versione di Cydonia) dal team [Project Egobalego](https://projectegobalego.com/)
-- Simone Russo (Effetto Sonoro)
+Collaboratori:
+- Sync_Gabri (Supervisore, coordinatore e scrittore per la versione di Cydonia) e
+  Worgage (Integrazione API, testing e scrittura per la versione di Cydonia)
+  del team di [Project Egobalego](https://projectegobalego.com/)
+- Simone Russo (Sound effect)
 - Farcr (Texture di Guber)
 
-#### Artisti musicali:
+Artisti musicali:
 - Il Coro di Mammonk (A Padre Mammonk, La Missiva nell'Ombra)
 - Singalek (Binobinooo, Giorgio Cubetti, Giorgio Lo-Fi)
 - HunterProduction (Giorgio Finding Home)
-- EGO & R-E-M (Abbandonati)
+- Ako & R-E-M (Abbandonati)
 - Guber (Una sega di niente)
