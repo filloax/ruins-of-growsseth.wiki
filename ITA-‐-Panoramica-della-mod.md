@@ -25,13 +25,16 @@ Per tutti i dettagli visita la [Wiki](https://github.com/filloax/ruins-of-growss
 
 ### Strutture
 
-La mod attualmente presenta 9 strutture, oltre a una nuova casa che può apparire nei villaggi. La struttura "principale" è la Tenda del Ricercatore, dove puoi trovare l'NPC Ricercatore che può venderti mappe delle strutture della mod e altro ancora.
+La mod contiene 9 strutture al momento, con in più una nuova casa che può spawnare nei villaggi. La struttura "principale" è la Tenda del Ricercatore, dove si può trovare l'NPC Ricercatore che può venderti mappe delle strutture della mod e altro ancora.
 
-Le altre 9 strutture sono pensate per guidare il giocatore verso funzionalità di Minecraft Vanilla in modo simile ai portali del Nether rotti e ai circuiti delle città antiche, presentando strutture di condotti incomplete, circuiti di blocchi musicali rotti, suggerimenti per tavoli di incantamento e altro. Alcune funzionalità potrebbero essere ben note ai veterani di Minecraft, ma le strutture sono comunque belle aggiunte a qualsiasi mondo. Tutti i dettagli sulle strutture si trovano nel wiki. E ricorda, se sei sul fondo del mare, cerca una strana piastrella del pavimento...
-Ricercatore
+Le altre 9 strutture sono pensate per guidare il giocatore verso funzionalità di Minecraft Vanilla in modo simile ai portali del Nether rotti e ai circuiti delle città antiche, con strutture di condotti incomplete, circuiti di noteblock rotti, indizi per i tavoli degli incantesimi e altro. Alcune funzionalità potrebbero essere ben note ai veterani di Minecraft, ma le strutture sono comunque belle anche da sé. Tutti i dettagli sulle strutture si trovano nella wiki. E ricorda, se sei sul fondo del mare, cerca una strana piastrella nel pavimento...
 
-Il Ricercatore è l'NPC principale (l'unico) della mod. Questo villager esperto ti venderà mappe delle strutture, reagirà con dialoghi a molte azioni (non distruggeresti la tenda di un compagno di viaggio, vero?) e si difenderà abilmente dai mob e da te con il suo fidato pugnale. Il Ricercatore ha una progressione simile a una quest per impostazione predefinita, sbloccando più mappe delle strutture man mano che ne scopri di più, fino al momento in cui potrebbe aver bisogno del tuo aiuto...
-Oggetti e easter egg
+
+### Ricercatore
+
+Il Ricercatore è l'NPC principale (l'unico) della mod. Questo esperto villico ti venderà mappe delle strutture, reagirà con dialoghi a molte azioni (non distruggeresti la tenda di un compagno di viaggio, vero?) e si difenderà abilmente dai mob (e da te, se necessario) con il suo fidato pugnale. Il Ricercatore ha per impostazione predefinita una progressione simile a una quest, sbloccando le mappe delle strutture man mano che ne scopri di più, fino al momento in cui potrebbe aver bisogno del tuo aiuto...
+
+### Oggetti e easter egg
 
 La mod include molti dischi musicali con musica dalla comunità di Cydonia&Chiara, specialmente da [Il Coro di Mammonk](https://www.youtube.com/@IlCoroDiMammonk/videos). I brani inclusi sono:
 
@@ -44,37 +47,39 @@ La mod include molti dischi musicali con musica dalla comunità di Cydonia&Chiar
 - Sega di Niente
 - Binobinooo
 
-Alcuni dischi permettono la creazione con ametiste per trasformarli in versioni vocali. Altri oggetti includono una finitura per armatura, un coccio di ceramica e un motivo per stendardo con il logo di Cydonia, e ricompense speciali per concludere la storia, in un modo o nell'altro.
+Alcuni dischi permettono la creazione con ametiste per trasformarli in versioni vocali. Altri oggetti includono uno schema per armatura, un coccio per vasi e un motivo per stendardo con il logo di Cydonia, più ricompense speciali per concludere la storia, in un modo o nell'altro.
 
 Alcune facce familiari potrebbero apparire come easter egg...
 
 Tutti gli oggetti della mod si trovano solo nelle strutture della mod o venduti dal Ricercatore (a seconda delle impostazioni), e gli easter egg sono configurabili.
-Generazione del Mondo
 
-La mod offre un preset del mondo, Growsseth, che presenta il seed nella serie di Cydonia e punti di spawn fissi per le strutture della mod come nella sua serie. Le strutture saranno trovate anche nello stesso ordine.
-Modalità Master di Gioco
+### Generazione del Mondo
 
-Utilizzando uno strumento web (che può essere scaricato dalla [Pagina dei Rilasci](https://github.com/filloax/ruins-of-growsseth/releases) su GitHub, solo in italiano per ora) e abilitando le relative impostazioni della mod, la mod può essere controllata da un "Master di Gioco" esterno, che può controllare la generazione delle strutture, gli scambi del Ricercatore, inviare notifiche e altro. Questa funzione è disabilitata per impostazione predefinita per motivi di sicurezza, ed è stata adattata dalla mod originale utilizzata nella run di Cydonia.
+La mod offre un preset del mondo, Growsseth, che ha preimpostati il seed nella serie di Cydonia e punti di spawn fissi per le strutture della mod come nella sua serie. Le strutture si potranno trovare anche nello stesso ordine.
+
+### Modalità Gamemaster
+
+Utilizzando uno strumento web (che può essere scaricato dalla [pagina delle release](https://github.com/filloax/ruins-of-growsseth/releases) su GitHub), e abilitando le relative impostazioni della mod, la mod può essere controllata da un "gamemaster" esterno, che può controllare la generazione delle strutture, gli scambi del Ricercatore, inviare notifiche e altro. Questa funzione è disabilitata per impostazione predefinita per motivi di sicurezza, ed è stata adattata dalla mod originale utilizzata nella run di Cydonia.
 
 
 ### Informazioni di Configurazione
 
-La mod permette di disabilitare ogni struttura (incluse le case dei villaggi) e, in generale, di abilitare o disabilitare ogni parte della mod. Si consiglia di utilizzare Mod Menu per una configurazione più semplice dell'interfaccia utente.
+La mod permette di disabilitare ogni struttura (incluse le case dei villaggi) e, in generale, di abilitare o disabilitare ogni sua parte. Si consiglia di utilizzare Mod Menu per una configurazione più semplice dell'interfaccia utente.
 
-Lingua del server. La lingua dei testi delle strutture (libri, cartelli, ecc.) può essere configurata a livello di server. Attualmente sono disponibili solo en_us e it_it, ma le lingue possono essere aggiunte tramite datapack.
+**Lingua del server**. La lingua dei testi delle strutture (libri, cartelli, ecc.) può essere configurata a livello di server. Attualmente sono disponibili solo en_us e it_it, ma le lingue possono essere aggiunte tramite datapack.
 
-Ricercatore. Il ricercatore può essere impostato su più modalità; per impostazione predefinita ogni Ricercatore nel mondo è considerato come lo stesso NPC a livello di memoria, ma ciò può essere disabilitato, rimuovendo anche il progresso degli scambi e rendendo gli scambi casuali come un normale villager. È possibile disabilitare il combattimento e le interazioni con i mob.
+**Ricercatore**. Il ricercatore può essere impostato su più modalità; per impostazione predefinita ogni Ricercatore nel mondo è considerato come lo stesso NPC a livello di memoria, ma si può disabilitare rimuovendo anche il progresso degli scambi e rendendoli casuali come fosse un normale villico. È possibile disabilitare anche il combattimento e le interazioni con i mob.
 
-Sincronizzazione dati. Per utilizzare la modalità master di gioco, è necessario abilitare la sincronizzazione dei dati e indirizzarla all'URL del Master di Gioco (vedi il Wiki per ulteriori informazioni). Assicurati di connetterti solo a giocatori fidati!
+**Sincronizzazione dati**. Per utilizzare la modalità gamemaster di gioco, è necessario abilitare la sincronizzazione dei dati e indirizzarla all'URL del gamemaster (vedi la Wiki per ulteriori informazioni). Assicurati di connetterti solo a giocatori fidati!
 
-Mondo Growsseth. La posizione di ogni struttura nel preset Growsseth può essere modificata tramite impostazioni.
+**Mondo Growsseth**. Si può modificare la posizione di ogni struttura del preset Growsseth.
 
-Datapack. Varie funzionalità della mod, come i dialoghi del Ricercatore, gli scambi e i testi delle strutture, possono essere configurate tramite datapack. Vedi il Wiki per ulteriori dettagli.
+**Datapack**. Si possono configurare varie funzionalità della mod, come i dialoghi del Ricercatore, gli scambi e i testi delle strutture tramite datapack. Vedi la Wiki per ulteriori dettagli.
 
 
 ### Crediti
 
-Ruslan Fanclub:
+#### Ruslan Fanclub:
 - Filloax (Lead Programmer)
 - Krozzzt (Programmazione e Scrittura)
 - Reivaxelain (Arte, Strutture e Scrittura)
@@ -83,15 +88,12 @@ Ruslan Fanclub:
 - Vovalcool (Membro Originale, Strutture)
 - Tutti: Design e Testing
 
-Contributori:
-
-- Sync_Gabri (Supervisore, Coordinatore e Scrittore per la versione di Cydonia) e Worgage (Integrazione API, Test e Scrittura per la versione di Cydonia)
-- dal team [Project Egobalego](https://projectegobalego.com/)
+#### Collaboratori:
+- Sync_Gabri (Supervisore, Coordinatore e Scrittore per la versione di Cydonia) e Worgage (Integrazione API, Test e Scrittura per la versione di Cydonia) dal team [Project Egobalego](https://projectegobalego.com/)
 - Simone Russo (Effetto Sonoro)
 - Farcr (Texture di Guber)
 
-Artisti musicali:
-
+#### Artisti musicali:
 - Il Coro di Mammonk (A Padre Mammonk, La Missiva nell'Ombra)
 - Singalek (Binobinooo, Giorgio Cubetti, Giorgio Lo-Fi)
 - HunterProduction (Giorgio Finding Home)
