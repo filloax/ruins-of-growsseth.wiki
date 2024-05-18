@@ -62,7 +62,7 @@ La mod offre un preset del mondo, Growsseth, che ha preimpostati il seed nella s
 Utilizzando uno strumento web (che può essere scaricato dalla [pagina delle release](https://github.com/filloax/ruins-of-growsseth/releases) su GitHub), e abilitando le relative impostazioni della mod, la mod può essere controllata da un "gamemaster" esterno, che può controllare la generazione delle strutture, gli scambi del Ricercatore, inviare notifiche e altro. Questa funzione è disabilitata per impostazione predefinita per motivi di sicurezza, ed è stata adattata dalla mod originale utilizzata nella run di Cydonia.
 
 
-### Informazioni di Configurazione
+## Informazioni di Configurazione
 
 La mod permette di disabilitare ogni struttura (incluse le case dei villaggi) e, in generale, di abilitare o disabilitare ogni sua parte. Si consiglia di utilizzare Mod Menu per una configurazione più semplice dell'interfaccia utente.
 
@@ -77,7 +77,7 @@ La mod permette di disabilitare ogni struttura (incluse le case dei villaggi) e,
 **Datapack**. Si possono configurare varie funzionalità della mod, come i dialoghi del Ricercatore, gli scambi e i testi delle strutture tramite datapack. Vedi la Wiki per ulteriori dettagli.
 
 
-### Crediti
+## Crediti
 
 Ruslan Fanclub:
 - Filloax (Lead Programmer)
