@@ -25,7 +25,7 @@ Creata da Vovalcool.
 
 <details>
 <summary>Loot</summary>
-
+Cassa sotto la tenda: da 0 a 1 mappe vuote, da 2 a 6 pezzi di carta
 </details>
 
 <details>
@@ -55,7 +55,7 @@ Creata da Reivax.
 
 <details>
 <summary>Loot</summary>
-
+Da 1 a 2 zuppe di funghi, da 2 a 3 scodelle, da 4 a 9 funghi marroni, da 4 a 9 funghi rossi, da 3 a 6 di ferro grezzo, da 3 a 6 di rame grezzo, forse il disco Sega di Niente.
 </details>
 
 <br><br>
@@ -90,7 +90,10 @@ Create da Reivax.
 
 <details>
 <summary>Loot</summary>
+Case normali: 1 cesoia, 18 lingotti di ferro, da 3 a 8 semi di zucca, da 1 a 4 torte di zucca.
 
+Case zombie: da 0 a 1 cesoie, da 2 a 6 lingotti di ferro, da 0 a 3 semi di zucca.
+In tutte e due le versioni forse il disco A Padre Mammonk.
 </details>
 
 <br><br>
@@ -116,7 +119,9 @@ Creata da Reivax.
 
 <details>
 <summary>Loot</summary>
+Casse lungo la salita (sono 2): 1 libro con incantesimi random tra i livelli 20 e 30, da 0 a 2 ampolle di esperienza, da 1 a 5 libri, da 6 a 15 lapislazzuli.
 
+Cassa in cima: 2 diamanti (così con l'ossidiana si può craftare il libro), 1 spada di ferro con 50 durabilità con incantesimi random tra il livello 30 e il 40, 1 armor trim di Growsseth, da 1 a 5 libri, da 6 a 15 lapislazzuli, forse uno tra i dischi Missiva nell'Ombra e Ballata del Respawn (che in futuro sarà sotto forma di frammenti).
 </details>
 
 <br><br>
@@ -148,7 +153,7 @@ Creata da Reivax.
 
 <details>
 <summary>Loot</summary>
-
+Da 1 a 2 trim di Growsseth (per il banco da forgiatura), 2 libri con incantesimi di livello random tra 10 e 20 (per l'incudine o la mola), da 1 a 3 spade di ferro, da 10 a 20 lingotti di ferro. Forse il disco Abbandonati.
 </details>
 
 <details>
@@ -179,7 +184,9 @@ Casa creata intera da Vovalcool, poi resa in rovina da Reivax.
 
 <details>
 <summary>Loot</summary>
+Cassa: 1 acciarino, 1 cesoia, da 1 a 3 bottiglie vuote, da 4 a 8 blocchi di vetro, da 1 a 2 candele, da 4 a 8 cordicelle, forse il disco Odi et Amo.
 
+Barili (sono 4): da 14 a 20 favi, da 1 a 3 bottiglie di miele.
 </details>
 
 <br><br>
@@ -204,7 +211,9 @@ Creata da bb01.
 
 <details>
 <summary>Loot</summary>
+Cassa del piano di sopra: da 3 a 6 di carne marcia, da 2 a 4 patate velenose, da 3 a 6 ragnatele, da 1 a 3 tra i dischi delle varianti di Giorgio, Binobinooo e Ancora Qui.
 
+Cassa dello scantinato: da 1 a 2 ripetitori, da 2 a 4 torce di redstone, da 5 a 7 di polvere di redstone, da 3 a 5 bastoni, da 1 a 3 di lana rossa, da 1 a 3 di lana bianca, da 1 a 3 cordicelle, da 5 a 8 schegge di ametista.
 </details>
 
 <br><br>
@@ -230,7 +239,9 @@ Creata da Reivax.
 
 <details>
 <summary>Loot</summary>
+Casse sopra il fondale (sono 3): da 1 a 2 conchiglie nautilus, da 3 a 6 mattoni di prismarino, da 3 a 6 blocchi di prismarino, da 5 a 10 schegge di prismarino, da 5 a 10 cristalli di prismarino, da 5 a 10 lingotti d'oro, da 5 a 10 merluzzi, da 5 a 10 ossa.
 
+Tesoro nascosto: 1 cuore del mare, 1 tridente con 50 di durabilità, maledizione della scomparsa e incantesimi random tra i 25 e 35 livelli, da 1 a 2 mele d'oro incantate, da 3 a 5 diamanti, da 10 a 20 lingotti d'oro (da 5 a 10 con due roll per riempire di più la cassa), da 5 a 10 schegge di prismarino, da 5 a 10 cristalli di prismarino, forse uno dei dischi tra Caco Caco e Pesci Strani.
 </details>
 
 <br><br>
@@ -264,7 +275,9 @@ Creata da Reivax.
 
 <details>
 <summary>Loot</summary>
+cassa: da 2 a 3 dischi musicali della mod, da 10 a 20 di polvere di redstone, da 1 a 2 mappe vuote, 1 bussola, da 1 a 3 tra i dischi delle varianti di Giorgio, Binobinooo e Ancora Qui.
 
+barili (sono 8): da 0 a 10 tra ampolle d'acqua, panini, bistecche cotte e porchette cotte (solo un tipo di item per barile)
 </details>
 
 <br><br>
@@ -291,5 +304,5 @@ Creata da bb01.
 
 <details>
 <summary>Loot</summary>
-
+Casse (sono 2): da 1 a 2 conchiglie di nautilus (per dare foreshadowing sul conduit) da 0 a 1 canne da pesca con incantesimi casuali, da 3 a 4 blocchi di prismarino (per ricostruire la struttura), da 3 a 6 schegge di prismarino, da 2 a 4 lanterne del mare, da 3 a 6 cristalli di prismarino, da 1 a 4 salmoni, da 1 a 3 blocchi di alghe essicate, forse uno dei dischi tra Caco Caco e Pesci Strani.
 </details>
