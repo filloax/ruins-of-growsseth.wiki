@@ -19,10 +19,11 @@ La mod è attualmente in Beta, potrebbero esserci dei problemi e la traduzione i
 
 <img alt="screen torre" src="https://cdn.modrinth.com/data/cached_images/3ef6a4b40d0304e5b4a7b745af86939fe275f35c.webp" width="350">
 
-Caratteristiche
+## Caratteristiche
 
 Per tutti i dettagli visita la [Wiki](https://github.com/filloax/ruins-of-growsseth/wiki) (attualmente disponibile solo in italiano).
-Strutture
+
+### Strutture
 
 La mod attualmente presenta 9 strutture, oltre a una nuova casa che può apparire nei villaggi. La struttura "principale" è la Tenda del Ricercatore, dove puoi trovare l'NPC Ricercatore che può venderti mappe delle strutture della mod e altro ancora.
 
@@ -55,7 +56,8 @@ Modalità Master di Gioco
 
 Utilizzando uno strumento web (che può essere scaricato dalla [Pagina dei Rilasci](https://github.com/filloax/ruins-of-growsseth/releases) su GitHub, solo in italiano per ora) e abilitando le relative impostazioni della mod, la mod può essere controllata da un "Master di Gioco" esterno, che può controllare la generazione delle strutture, gli scambi del Ricercatore, inviare notifiche e altro. Questa funzione è disabilitata per impostazione predefinita per motivi di sicurezza, ed è stata adattata dalla mod originale utilizzata nella run di Cydonia.
 
-Informazioni di Configurazione
+
+### Informazioni di Configurazione
 
 La mod permette di disabilitare ogni struttura (incluse le case dei villaggi) e, in generale, di abilitare o disabilitare ogni parte della mod. Si consiglia di utilizzare Mod Menu per una configurazione più semplice dell'interfaccia utente.
 
@@ -69,7 +71,8 @@ Mondo Growsseth. La posizione di ogni struttura nel preset Growsseth può essere
 
 Datapack. Varie funzionalità della mod, come i dialoghi del Ricercatore, gli scambi e i testi delle strutture, possono essere configurate tramite datapack. Vedi il Wiki per ulteriori dettagli.
 
-Crediti
+
+### Crediti
 
 Ruslan Fanclub:
 - Filloax (Lead Programmer)
@@ -88,12 +91,9 @@ Contributori:
 - Farcr (Texture di Guber)
 
 Artisti musicali:
+
 - Il Coro di Mammonk (A Padre Mammonk, La Missiva nell'Ombra)
 - Singalek (Binobinooo, Giorgio Cubetti, Giorgio Lo-Fi)
 - HunterProduction (Giorgio Finding Home)
 - EGO & R-E-M (Abbandonati)
 - Guber (Una sega di niente)
-
-</details>
-
-Pronto per entrare nella terra perduta di Grows
