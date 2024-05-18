@@ -13,13 +13,20 @@ Creata da Vovalcool.
 <summary>Biomi in cui spawna</summary>
 
 `#minecraft:is_forest`
+
 `#minecraft:is_hill`
+
 `#minecraft:is_jungle`
 `#minecraft:is_savanna`
+
 `#minecraft:is_taiga,`
+
 `minecraft:plains`
+
 `minecraft:sunflower_plains`
+
 `minecraft:snowy_plains`
+
 `minecraft:ice_spikes`
 </details>
 
@@ -115,6 +122,7 @@ Creata da Reivax.
 <summary>Biomi in cui spawna</summary>
 
 `minecraft:frozen_peaks`,
+
 `minecraft:stony_peaks`
 </details>
 
@@ -143,12 +151,19 @@ Creata da Reivax.
 <summary>Biomi in cui spawna</summary>
 
 `#minecraft:is_hill`,
+
 `#minecraft:is_savanna`,
+
 `minecraft:meadow`,
+
 `minecraft:forest`,
+
 `minecraft:flower_forest`,
+
 `minecraft:bamboo_jungle`,
+
 `minecraft:jungle`,
+
 `minecraft:plains`
 </details>
 
@@ -180,6 +195,7 @@ Casa creata intera da Vovalcool, poi resa in rovina da Reivax.
 <summary>Biomi in cui spawna</summary>
 
 `minecraft:meadow`,
+
 `minecraft:flower_forest`
 </details>
 
@@ -206,7 +222,9 @@ Creata da bb01.
 <summary>Biomi in cui spawna</summary>
 
 `minecraft:taiga`,
+
 `minecraft:old_growth_pine_taiga`,
+
 `minecraft:old_growth_spruce_taiga`
 </details>
 
@@ -235,6 +253,7 @@ Creata da Reivax.
 <summary>Biomi in cui spawna</summary>
 
 `minecraft:deep_ocean`,
+
 `minecraft:deep_cold_ocean`
 </details>
 
@@ -267,13 +286,21 @@ Creata da Reivax.
 <summary>Biomi in cui spawna</summary>
 
 `#minecraft:is_hill`,
+
 `#minecraft:is_savanna`,
+
 `minecraft:meadow`,
+
 `minecraft:forest`,
+
 `minecraft:flower_forest`,
+
 `minecraft:bamboo_jungle`,
+
 `minecraft:jungle`,
+
 `minecraft:plains`
+
 </details>
 
 <details>
@@ -301,7 +328,9 @@ Creata da bb01.
 <summary>Biomi in cui spawna</summary>
 
 `minecraft:deep_ocean`,
+
 `minecraft:deep_lukewarm_ocean`,
+
 `minecraft:deep_cold_ocean`
 </details>
 
