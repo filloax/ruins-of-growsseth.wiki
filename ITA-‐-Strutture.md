@@ -153,7 +153,7 @@ Creata da Reivax.
 
 <details>
 <summary>Loot</summary>
-Da 1 a 2 trim di Growsseth (per il banco da forgiatura), 2 libri con incantesimi di livello random tra 10 e 20 (per l'incudine o la mola), da 1 a 3 spade di ferro, da 10 a 20 lingotti di ferro. Forse il disco Abbandonati.
+Da 1 a 2 trim di Growsseth (per il banco da forgiatura), 2 libri con incantesimi di livello random tra 10 e 20 (per l'incudine o la mola), da 1 a 3 spade di ferro, da 10 a 20 lingotti di ferro, forse il disco Abbandonati.
 </details>
 
 <details>
@@ -275,9 +275,9 @@ Creata da Reivax.
 
 <details>
 <summary>Loot</summary>
-cassa: da 2 a 3 dischi musicali della mod, da 10 a 20 di polvere di redstone, da 1 a 2 mappe vuote, 1 bussola, da 1 a 3 tra i dischi delle varianti di Giorgio, Binobinooo e Ancora Qui.
+Cassa: da 2 a 3 dischi musicali della mod, da 10 a 20 di polvere di redstone, da 1 a 2 mappe vuote, 1 bussola, da 1 a 3 tra i dischi delle varianti di Giorgio, Binobinooo e Ancora Qui.
 
-barili (sono 8): da 0 a 10 tra ampolle d'acqua, panini, bistecche cotte e porchette cotte (solo un tipo di item per barile)
+Barili (sono 8): da 0 a 10 tra ampolle d'acqua, panini, bistecche cotte e porchette cotte (solo un tipo di item per barile).
 </details>
 
 <br><br>
