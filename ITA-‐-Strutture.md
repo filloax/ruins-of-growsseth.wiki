@@ -242,6 +242,8 @@ Creata da Reivax.
 <summary>Loot</summary>
 Casse sopra il fondale (sono 3): da 1 a 2 conchiglie nautilus, da 3 a 6 mattoni di prismarino, da 3 a 6 blocchi di prismarino, da 5 a 10 schegge di prismarino, da 5 a 10 cristalli di prismarino, da 5 a 10 lingotti d'oro, da 5 a 10 merluzzi, da 5 a 10 ossa.
 
+Nella sus gravel: una possibilità su due di trovare i cocci della mod, la chance restante è divisa tra i cocci blade, explorer, mourner, plenty, angler, shelter, un'ascia di ferro, e i seguenti oggetti con chance doppia rispetto ai precedenti: smeraldo, merluzzo, carbone, pepita d'oro.
+
 Tesoro nascosto: 1 cuore del mare, 1 tridente con 50 di durabilità, maledizione della scomparsa e incantesimi random tra i 25 e 35 livelli, da 1 a 2 mele d'oro incantate, da 3 a 5 diamanti, da 10 a 20 lingotti d'oro (da 5 a 10 con due roll per riempire di più la cassa), da 5 a 10 schegge di prismarino, da 5 a 10 cristalli di prismarino, forse uno dei dischi tra Caco Caco e Pesci Strani.
 </details>
 
@@ -306,4 +308,6 @@ Creata da bb01.
 <details>
 <summary>Loot</summary>
 Casse (sono 2): da 1 a 2 conchiglie di nautilus (per dare foreshadowing sul conduit) da 0 a 1 canne da pesca con incantesimi casuali, da 3 a 4 blocchi di prismarino (per ricostruire la struttura), da 3 a 6 schegge di prismarino, da 2 a 4 lanterne del mare, da 3 a 6 cristalli di prismarino, da 1 a 4 salmoni, da 1 a 3 blocchi di alghe essicate, forse uno dei dischi tra Caco Caco e Pesci Strani.
+
+Nella sus gravel: una possibilità su due di trovare i cocci della mod, la chance restante è divisa tra i cocci blade, explorer, mourner, plenty, angler, shelter, un'ascia di ferro, e i seguenti oggetti con chance doppia rispetto ai precedenti: smeraldo, merluzzo, carbone, pepita d'oro.
 </details>
