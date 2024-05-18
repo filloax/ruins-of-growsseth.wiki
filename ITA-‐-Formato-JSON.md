@@ -2,7 +2,7 @@ Qua si spiega come impostare i dati in formato JSON della mod che vengono inviat
 
 ```
 [
-    /* I dati vengono aggiornati ingame al caricamento del mondo e poi ogni 10 minuti, alternativamente con /reloadremote */
+    /* I dati vengono aggiornati ingame al caricamento del mondo e poi ogni minuto, alternativamente con /reloadremote */
 
     /* Template di partenza (tutti obbligatori a prescindere dal tipo): */
     {
