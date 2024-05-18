@@ -2,19 +2,13 @@ Qui ci va tutto ciò che riguarda il ricercatore ma non la sua quest, quindi il 
 
 Caratteristiche ingame di Manfredo:
 
-Di giorno va in giro fino a 15 blocchi dallo spawn, di notte torna nella tenda (fino a 3)
-
-0,5 di movement speed di base (come i villager), che sale a 0,6 quando se ne va in giro e a 0,7 quando è aggressivo (+30% nei 3 secondi successivi all'essere stato colpito, così se lo combatti è veloce, ma se scappi lo semini)
-
-40 di salute massima
-
-13 di attacco base (a cui si aggiunge il danno del pugnale)
-
-In mano destra ha il pugnale con addosso mending e unbreaking (5 di attacco e 2.5 di velocità attacco, che però non influisce sulla sua frequenza di attacco)
-
-10 di armor (mezza barra) con 0 toughness
-
-20 di follow range (finché rimane aggressivo una volta preso un obiettivo)
+- Di giorno va in giro fino a 15 blocchi dallo spawn, di notte torna nella tenda (fino a 3)
+- 0,5 di movement speed di base (come i villager), che sale a 0,6 quando se ne va in giro e a 0,7 quando è aggressivo (+30% nei 3 secondi successivi all'essere stato colpito, così se lo combatti è veloce, ma se scappi lo semini)
+- 40 di salute massima
+- 13 di attacco base (a cui si aggiunge il danno del pugnale)
+- In mano destra ha il pugnale con addosso mending e unbreaking (5 di attacco e 2.5 di velocità attacco, che però non influisce sulla sua frequenza di attacco)
+- 10 di armor (mezza barra) con 0 toughness
+- 20 di follow range (finché rimane aggressivo una volta preso un obiettivo)
 
 Comportamento da mob neutrale, se si arrabbia e ti allontani dopo circa 30 secondi in stato di calma smette di essere arrabbiato con te
 L'attaccare gente se arrabbiato prende la priorità sul tornare al posto di spawn
