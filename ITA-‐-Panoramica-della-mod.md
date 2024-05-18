@@ -17,11 +17,9 @@ alla run di Cydonia, con spawn di strutture, modifiche agli scambi, invio notifi
 La mod è attualmente in Beta, potrebbero esserci dei problemi e la traduzione in inglese potrebbe essere imprecisa.
 </span></b>
 
-<img alt="Una torre fluttuante, screenshot di gioco" src="https://cdn.modrinth.com/data/cached_images/3ef6a4b40d0304e5b4a7b745af86939fe275f35c.webp" width="350">
-Caratteristiche
-<details>
+<img alt="screen torre" src="https://cdn.modrinth.com/data/cached_images/3ef6a4b40d0304e5b4a7b745af86939fe275f35c.webp" width="350">
 
-<summary>Caratteristiche</summary>
+Caratteristiche
 
 Per tutti i dettagli visita la [Wiki](https://github.com/filloax/ruins-of-growsseth/wiki) (attualmente disponibile solo in italiano).
 Strutture
@@ -56,10 +54,8 @@ La mod offre un preset del mondo, Growsseth, che presenta il seed nella serie di
 Modalità Master di Gioco
 
 Utilizzando uno strumento web (che può essere scaricato dalla [Pagina dei Rilasci](https://github.com/filloax/ruins-of-growsseth/releases) su GitHub, solo in italiano per ora) e abilitando le relative impostazioni della mod, la mod può essere controllata da un "Master di Gioco" esterno, che può controllare la generazione delle strutture, gli scambi del Ricercatore, inviare notifiche e altro. Questa funzione è disabilitata per impostazione predefinita per motivi di sicurezza, ed è stata adattata dalla mod originale utilizzata nella run di Cydonia.
-</details>
-Configurazione
-<details>
-<summary>Informazioni di Configurazione</summary>
+
+Informazioni di Configurazione
 
 La mod permette di disabilitare ogni struttura (incluse le case dei villaggi) e, in generale, di abilitare o disabilitare ogni parte della mod. Si consiglia di utilizzare Mod Menu per una configurazione più semplice dell'interfaccia utente.
 
@@ -72,34 +68,31 @@ Sincronizzazione dati. Per utilizzare la modalità master di gioco, è necessari
 Mondo Growsseth. La posizione di ogni struttura nel preset Growsseth può essere modificata tramite impostazioni.
 
 Datapack. Varie funzionalità della mod, come i dialoghi del Ricercatore, gli scambi e i testi delle strutture, possono essere configurate tramite datapack. Vedi il Wiki per ulteriori dettagli.
-</details><details>
-<summary>Crediti</summary>
+
+Crediti
 
 Ruslan Fanclub:
-
-    Filloax (Lead Programmer)
-    Krozzzt (Programmazione e Scrittura)
-    Reivaxelain (Arte, Strutture e Scrittura)
-    bb01 (Strutture, Scrittura Aggiuntiva e Test Aggiuntivi)
-    SkullFury (Membro Originale, Gestione Datapack)
-    Vovalcool (Membro Originale, Strutture)
-    Tutti: Design e Testing
+- Filloax (Lead Programmer)
+- Krozzzt (Programmazione e Scrittura)
+- Reivaxelain (Arte, Strutture e Scrittura)
+- bb01 (Strutture, Scrittura Aggiuntiva e Test Aggiuntivi)
+- SkullFury (Membro Originale, Gestione Datapack)
+- Vovalcool (Membro Originale, Strutture)
+- Tutti: Design e Testing
 
 Contributori:
 
-    Sync_Gabri (Supervisore, Coordinatore e Scrittore per la versione di Cydonia) e
-    Worgage (Integrazione API, Test e Scrittura per la versione di Cydonia)
-    dal team [Project Egobalego](https://projectegobalego.com/)
-    Simone Russo (Effetto Sonoro)
-    Farcr (Texture di Guber)
+- Sync_Gabri (Supervisore, Coordinatore e Scrittore per la versione di Cydonia) e Worgage (Integrazione API, Test e Scrittura per la versione di Cydonia)
+- dal team [Project Egobalego](https://projectegobalego.com/)
+- Simone Russo (Effetto Sonoro)
+- Farcr (Texture di Guber)
 
 Artisti musicali:
-
-    Il Coro di Mammonk (A Padre Mammonk, La Missiva nell'Ombra)
-    Singalek (Binobinooo, Giorgio Cubetti, Giorgio Lo-Fi)
-    HunterProduction (Giorgio Finding Home)
-    EGO & R-E-M (Abbandonati)
-    Guber (Una sega di niente)
+- Il Coro di Mammonk (A Padre Mammonk, La Missiva nell'Ombra)
+- Singalek (Binobinooo, Giorgio Cubetti, Giorgio Lo-Fi)
+- HunterProduction (Giorgio Finding Home)
+- EGO & R-E-M (Abbandonati)
+- Guber (Una sega di niente)
 
 </details>
 
