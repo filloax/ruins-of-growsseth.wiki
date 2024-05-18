@@ -25,7 +25,7 @@ Creata da Vovalcool.
 
 <details>
 <summary>Loot</summary>
-Cassa sotto la tenda: da 0 a 1 mappe vuote, da 2 a 6 pezzi di carta
+Cassa sotto la tenda: da 0 a 1 mappe vuote, da 2 a 6 pezzi di carta.
 </details>
 
 <details>
