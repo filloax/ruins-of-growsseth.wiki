@@ -1,6 +1,6 @@
 Qui ci va tutto ciò che riguarda il ricercatore ma non la sua quest, quindi il suo comportamento, come funziona ecc.
 
-Caratteristiche ingame di Manfredo:
+Parametri del Ricercatore:
 
 - Di giorno va in giro fino a 15 blocchi dallo spawn, di notte torna nella tenda (fino a 3)
 - 0,5 di movement speed di base (come i villager), che sale a 0,6 quando se ne va in giro e a 0,7 quando è aggressivo (+30% nei 3 secondi successivi all'essere stato colpito, così se lo combatti è veloce, ma se scappi lo semini)
