@@ -21,6 +21,7 @@ Conosciamo già questi problemi, non sono ancora corretti perchè sono rari e di
 - Il Ricercatore generalmente potrebbe non funzionare bene con il multiplayer con molti giocatori; in generale, è altamente consigliato NON usare la modalità ricercatore singolo (soprattutto con progresso attivo, che sono le impostazioni default) in server multiplayer, a meno che non sia un piccolo server tra amici che giocano in parallelo con progresso paragonabile a un singleplayer
 - Il ricercatore in modalità ricercatori multipli (no memoria condivisa tra più Entity), non crea i diari nella sua tenda dopo che il giocatore trova strutture; WIP
 - Le case dei golem generate naturalmente a volte non danno achievement
+- L'asino del ricercatore potrebbe non sparire quando dovrebbe, sparire quando non dovrebbe, e altre particolarità. Poverino, almeno ci prova.
 
 
 ### Piani futuri
