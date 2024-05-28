@@ -1,10 +1,11 @@
 Qua si spiega come impostare i dati in formato JSON della mod che vengono inviati tramite la modalità gamemaster.
 
+Quando la sincronizzazione web è attiva e configurata la mod chiede ogni tot tempo (o manualmente con il comando /reloadremote) all'endpoint impostato un file JSON del seguente formato (aggiornato alla versione 2 della api):
+
 ```
 [
-    /* I dati vengono aggiornati ingame al caricamento del mondo e poi ogni minuto, alternativamente con /reloadremote */
 
-    /* Template di partenza (tutti obbligatori a prescindere dal tipo): */
+    /* Template di partenza (questi parametri sono obbligatori a prescindere dal tipo): */
     {
         "id": "0",              // Identificatore per l'evento, serve ad evitare di ripetere lo stesso evento
         "type": "",             // Tipo di evento (struttura, step della quest finale ecc.)
