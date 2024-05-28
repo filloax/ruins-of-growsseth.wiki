@@ -228,6 +228,7 @@ Per semplicità mostriamo direttamente il file di configurazione generato dalla 
 
 <details>
 <summary>Opzioni spoiler</summary>
+Nota: l'opzione di sopra "researcherSpeedup" permette di curare istantaneamente il ricercatore una volta zombificato.
 
 ```
     "quest": {
