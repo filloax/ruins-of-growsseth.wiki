@@ -21,5 +21,5 @@
 * [Comandi della mod](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Comandi-mod)
 * [Configurazione](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Configurazione)
 * [Modalità Gamemaster](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Modalità-Gamemaster)
-* [Gamemaster Api](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Api-Gamemaster)
+* [Api Gamemaster](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Api-Gamemaster)
 * [Datapack](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Datapack)
