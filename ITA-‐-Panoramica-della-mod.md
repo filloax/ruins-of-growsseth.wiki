@@ -40,14 +40,21 @@ Ha per impostazione predefinita una progressione simile a una quest, sbloccando 
 
 La mod include molti dischi musicali con musica dalla comunità di Cydonia&Chiara, specialmente da [Il Coro di Mammonk](https://www.youtube.com/@IlCoroDiMammonk/videos). I brani inclusi sono:
 
+- Ancora Qui
+- La Ballata Del Respawn
+- Il Tesoro Di CacoCaco
+- La Missiva Nell'Ombra
+- Odi et Amo
+- Oursteps
+- Elogio a Padre Mammonk
+- Pesci Strani
+- Binobinooo
 - Giorgio Cubetti
 - Giorgio LoFi
 - Giorgio Finding Home
+- Giorgio Cub8bit
 - Abbandonati
-- Missiva nell'Ombra
-- Padre Mammonk
 - Sega di Niente
-- Binobinooo
 
 Alcuni dischi permettono tramite il crafting con schegge di ametista per trasformarli in versioni vocali.
 Altri oggetti includono uno schema per armatura, un coccio per vasi e un motivo per stendardo con il logo di Cydonia, più ricompense speciali per concludere la storia, in un modo o nell'altro.
