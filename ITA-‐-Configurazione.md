@@ -1,66 +1,72 @@
 Qui vanno tutte le info sulle configurazioni applicabili alla mod e cosa fanno nel dettaglio.
 
+Per semplicità ecco il file di configurazione generato dalla mod con i commenti tradotti (come appaiono nella gui di Resourceful Config):
+
 ```
 {
-    // The version of the config file. Do not change this unless you know what you are doing.
     "rconfig:version": 0,
-    // Choose between 'en_us' and 'it_it'. Used for npc dialogues, researcher diaries and structure books. Defaults to 'client', which will autoselect the language depending on client language on first launch, or default to en_us in servers. Additional languages may be added via datapack.
+    // Scegli tra 'it_it' e 'en_us'. Usata per i dialoghi degli npc, i diari del ricercatore e i libri delle strutture. Preimpostata a 'client', che selezionerà automaticamente la lingua a seconda di quella del client al primo avvio, o andrà di default a en_us nei server. Strutture già generate non saranno influenziate dall'impostazione. Altre lingue aggiungibili via datapack.
     "serverLanguage": "it_it",
     "misc": {
-        // If changed ingame, takes effect on world reload
+        // Se cambiata ingame farà effetto al ricaricamento del mondo.
         "modLootInVanillaStructures": false,
+        /*
+         * Velocità di lettura (in parole al minuto) dei messaggi in chat, usata per i dialoghi divisi in più messaggi degli npc. Incrementalo per far 'parlare' gli npc più velocemente, decrementalo per rallentarli. Impostala a 0 per ricevere tutti i messaggi assieme.
+         * Type: Integer
+         */
+        "dialogueWordsPerMinute": 120,
         // Type: Float
-        "zombieGuberSpawnChance": 0.2,
-        "disableNpcDialogues": false
+        "zombieGuberSpawnChance": 0.2
     },
     "client": {
-        // Shows the title of the places you are visiting when exploring the Growsseth world preset.
+        // Mostra i nomi dei luoghi che stai visitando quando usi il preset del mondo di Growsseth.
         "enableLocationTitles": true,
         // Valid Values: CHAT_OVERLAY, TITLE
         "locationTitlesMode": "TITLE",
-        // Shows a small toast when the researcher unlocks new trades. Works only for web and progress trades.
-        "newTradeNotifications": true
+        // Mostra una piccola notifica quando il ricercatore sblocca nuovi scambi. Funziona solo con gli scambi web e a progresso.
+        "newTradeNotifications": true,
+        "disableNpcDialogues": false
     },
     "researcher": {
-        // Shares memory between all researcher entities (narratively assume it's the 'same' Researcher moving around).Applies on first spawn or with the command '/greset'.Will affect dialogues and trades (multiple researchers will always have a random selection of trades that do not change).In Growsseth world preset this will always be true.
+        // Condivide la memoria tra tutte le entità ricercatore (assumi narrativamente che sia lo 'stesso' ricercatore che si sposta). Si applica al primo spawn o con il comando '/greset'. Influenzerà dialoghi e scambi (ricercatori multipli avranno sempre una offerta casuale di scambi che non cambia). Nel preset del mondo di Growsseth sarà sempre impostata a true.
         "singleResearcher": true,
         /*
-         * Ignored if single researcher is false. If enabled, the researcher will initially only sell one kind of map, and unlock more structures as you return to him after finding the previous one.
-         * In this mode, the researcher's 'quest' will automatically progress (see quest config section).If disabled, each instance of the researcher will have up to N random maps (see randomTradeMaxMaps) for sale, with no quest progress.Always true with a fixed order in Growsseth world preset.
+         * Ignorato se il ricercatore singolo è disattivato. Se abilitato, il ricercatore venderà inizialmente solo un tipo di mappa, e sbloccherà più strutture man mano che torni da lui dopo aver trovato le precedenti. 
+         * In questa modalità la 'quest' del ricercatore progredirà automaticamente (vedi la sezione config della quest). Se disabilitata, ogni istanza del ricercatore avrà fino a N mappe casuali (vedi randomTradeMaxMaps) in vendita, senza progresso della quest. Sempre attiva con un ordine fissato nel preset del mondo di Growsseth.
          */
         "singleResearcherProgress": true,
-        // Applies Resistance V and Regeneration V to the researcher, and prevents him from fighting the player.
+        // Applica Resistenza V e Rigenerazione V al ricercatore, e gli impedisce di combattere il giocatore.
         "immortalResearcher": false,
-        // When the player visits a structure of the mod the researcher will generate a diary related to it in the tent's lectern. If another diary is on the lectern it will be moved to the tent chest, and even if that is full it will drop on the ground. Does not work if single researcher is off.
+        // Quando il giocatore vista una struttura della mod il ricercatore genererà un diario collegato ad essa nel leggio della tenda. Se è già presente un diario sul leggio verrà spostato nella cassa della tenda, e se quest'ultima è piena verrà invece lasciato a terra. Non funziona se l'impostazione ricercatore singolo è disattivata.
         "researcherWritesDiaries": true,
         /*
-         * Trade price multiplier for borrowing the researcher's donkey. Only affects emeralds.
+         * Moltiplicatore del prezzo degli scambi per quando si prende l'asino del ricercatore in prestito. Influenza solo gli smeraldi.
          * Type: Float
          */
         "researcherBorrowPenalty": 2.0,
-        // The researcher teleports back to his original position after five minutes away from it, and avoids interacting with Nether and End portals to prevent cheese.
+        // Il ricercatore si teletrasporta alla sua posizione originale dopo 5 minuti passati lontano da essa, e non interagisce con i portali del Nether e dell'End per impedire cheese.
         "researcherTeleports": true,
-        // If the player tries to cheat while fighting the researcher he will drink a turtle master potion and enable a passive regen to prevent him from dying.
+        // Se il giocatore cerca di barare nell'affrontare il ricercatore, egli berrà una pozione del maestro delle tartarughe e attiverà una regen passiva per impedirgli di morire.
         "researcherAntiCheat": true,
-        // Zombies, skeletons, raiders and vexes will be hostile towards the researcher, and he will react to them and other mobs who attack him. If changed ingame, takes effect on world reload.
+        // Zombi, scheletri, raider e vex saranno ostili verso il ricercatore, e lui reagirà a loro e ad altri mob che lo attaccano. Se cambiata ingame farà effetto al ricaricamento del mondo.
         "researcherInteractsWithMobs": true,
-        // The researcher will attack the mobs mentioned in the previous setting (if enabled) even when they are not attacking him. If changed ingame, takes effect on world reload.
+        // Il ricercatore attaccherà i mob menzionati nell'opzione precedente (se attiva) anche quando non sono ostili verso di lui. Se cambiata ingame farà effetto al ricaricamento del mondo.
         "researcherStrikesFirst": false,
-        // Whether to apply gamemaster-controlled trades when web data sync is enabled.
+        // Se applicare o meno gli scambi controllati dal gamemaster quando la sincronizzazione web è attiva.
         "webTrades": true,
         /*
-         * If >0, the time (in fraction of ingame days) it takes for the researcher to refresh his trade uses.
+         * Se >0, il tempo (in frazione di giorni ingame) che serve al ricercatore per aggiornare gli utilizzi dei suoi scambi.
          * Type: Float
          */
         "tradesRestockTime": 1.0,
-        // Max map amount the researcher sells. Used only when single researcher (or trade progress for single researcher) is disabled.
+        // Il numero massimo di mappe che vende il ricercatore. Usato solo quando l'opzione ricercatore singolo (o il corrispondente progresso degli scambi) è disattivata.
         "randomTradeNumMaps": {
             // Type: Integer
             "min": 2,
             // Type: Integer
             "max": 2
         },
-        // Max misc item amount the researcher sells. Used for random trades included in all trade modes except web (limited by progress for progress modes).
+        // Il numero massimo di oggetti vari che vende il ricercatore. Usato per gli scambi casuali inclusi in tutte le modalità di scambio eccetto quella web (limitata dal progresso per le modalità di progresso).
         "randomTradeNumItems": {
             // Type: Integer
             "min": 2,
@@ -68,24 +74,24 @@ Qui vanno tutte le info sulle configurazioni applicabili alla mod e cosa fanno n
             "max": 2
         },
         /*
-         * If >0, the time (in fraction of ingame days) it takes for the researcher to change his random trades when single researcher (or trade progress for single researcher) is disabled.
+         * Se >0, il tempo (in frazione di giorni ingame) che serve al ricercatore per cambiare i suoi scambi quando l'opzione ricercatore singolo (o il corrispondente progresso degli scambi) è disattivata.
          * Type: Float
          */
         "randomTradesRefreshTime": 0.0
     },
     "web": {
-        // CAREFUL: check the Wiki on GitHub for how to use this. Enables gamemaster-mode, allowing the player you decide to connect to to control the mod's features and more. Requires reloading world.
+        // ATTENZIONE: controlla la Wiki su GitHub per sapere come usarlo. Attiva modalità game-master, permettendo al giocatore a cui ti connetti di controllare elementi della mod e non. Richiede ricarica mondo.
         "webDataSync": false,
-        // Only connect to trusted sources!
+        // Connettiti solo a utenti fidati!
         "dataSyncUrl": "http://localhost:5000",
         "dataSyncEndpoint": "server_data",
         "dataSyncApiKey": "",
         /*
-         * How much time (in minutes) must pass between each server query. Must be at least 10 seconds.
+         * Quanto tempo (in minuti) deve passare tra ogni richiesta al server. Deve essere almeno pari a 10 secondi.
          * Type: Float
          */
         "dataSyncReloadTime": 1.0,
-        // WIP. If changed ingame, takes effect on world reload.
+        // WIP. Se cambiata ingame farà effetto al ricaricamento del mondo..
         "liveUpdateService": false,
         // WIP
         "liveUpdateUrl": "",
@@ -94,7 +100,7 @@ Qui vanno tutte le info sulle configurazioni applicabili alla mod e cosa fanno n
          * Type: Integer
          */
         "liveUpdatePort": -1,
-        // Allow the gamemaster to execute any arbitrary command.
+        // Permette al gamemaster di eseguire qualsiasi comando del gioco a distanza.
         "remoteCommandExecution": false
     },
     "quest": {
@@ -102,7 +108,7 @@ Qui vanno tutte le info sulle configurazioni applicabili alla mod e cosa fanno n
         "finalQuestZombieName": "researcher_end_quest_zombie",
         "finalQuestLeaveName": "researcher_end_quest_leave",
         /*
-         * Price multiplier for the researcher's trades after curing him. Only affects emeralds.
+         * Moltiplicatore del prezzo degli scambi del ricercatore una volta curato. Influenza solo gli smeraldi.
          * Type: Float
          */
         "researcherCuredDiscount": 0.5
@@ -115,14 +121,12 @@ Qui vanno tutte le info sulle configurazioni applicabili alla mod e cosa fanno n
         "enchantTowerEnabled": true,
         "abandonedForgeEnabled": true,
         "noteblockLabEnabled": true,
-        // If changed ingame, takes effect on world reload
+        // Se cambiata ingame farà effetto al ricaricamento del mondo.
         "golemHouseEnabled": true,
         "conduitRuinsEnabled": true,
         "noteblockShipEnabled": true,
-        // Warning: with this version the final quest might work incorrectly. It's also recommended to enable only one variant.
-        "researcherTentSimpleEnabled": false,
-        // Make structures wildly more likely, for dev usage.
-        "structuresDebugMode": false
+        // Attenzione: con questa versione la quest finale potrebbe non funzionare correttamente. Inoltre è consigliabile non abilitarla insieme alla variante normale.
+        "researcherTentSimpleEnabled": false
     },
     "worldpreset": {
         "researcherTent": {
@@ -221,6 +225,12 @@ Qui vanno tutte le info sulle configurazioni applicabili alla mod e cosa fanno n
             // Valid Values: NONE, CLOCKWISE_90, CLOCKWISE_180, COUNTERCLOCKWISE_90
             "rotation": "CLOCKWISE_180"
         }
+    },
+    "debug": {
+        "debugNpcDialogues": false,
+        // Rende le strutture molto più frequenti, per sviluppatori.
+        "structuresDebugMode": false,
+        "researcherSpeedup": false
     }
 }
 ```
