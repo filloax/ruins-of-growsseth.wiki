@@ -228,13 +228,9 @@ Per semplicità mostriamo direttamente il file di configurazione generato dalla 
 
 <details>
 <summary>Opzioni spoiler</summary>
-I nomi sono quelli degli step della quest, ovvero quelli ricevuti dal json della webapp.
 
 ```
     "quest": {
-        "finalQuestStartName": "researcher_end_quest_start",
-        "finalQuestZombieName": "researcher_end_quest_zombie",
-        "finalQuestLeaveName": "researcher_end_quest_leave",
         /*
          * Moltiplicatore del prezzo degli scambi del ricercatore una volta curato. Influenza solo gli smeraldi.
          * Type: Float
