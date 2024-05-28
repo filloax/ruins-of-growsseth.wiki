@@ -1,6 +1,6 @@
 Qui vanno tutte le info sulle configurazioni applicabili alla mod e cosa fanno nel dettaglio.
 
-Per semplicità ecco il file di configurazione generato dalla mod con i commenti tradotti (come appaiono nella gui di Resourceful Config):
+Per semplicità mostriamo direttamente il file di configurazione generato dalla mod con i commenti tradotti (come appaiono nella gui di Resourceful Config). La sezione quest è stata spostata sotto perché contenente spoiler:
 
 ```
 {
@@ -102,16 +102,6 @@ Per semplicità ecco il file di configurazione generato dalla mod con i commenti
         "liveUpdatePort": -1,
         // Permette al gamemaster di eseguire qualsiasi comando del gioco a distanza.
         "remoteCommandExecution": false
-    },
-    "quest": {
-        "finalQuestStartName": "researcher_end_quest_start",
-        "finalQuestZombieName": "researcher_end_quest_zombie",
-        "finalQuestLeaveName": "researcher_end_quest_leave",
-        /*
-         * Moltiplicatore del prezzo degli scambi del ricercatore una volta curato. Influenza solo gli smeraldi.
-         * Type: Float
-         */
-        "researcherCuredDiscount": 0.5
     },
     "structures": {
         "researcherTentEnabled": true,
@@ -234,3 +224,22 @@ Per semplicità ecco il file di configurazione generato dalla mod con i commenti
     }
 }
 ```
+
+
+<details>
+<summary>Opzioni spoiler</summary>
+I nomi sono quelli degli step della quest, ovvero quelli ricevuti dal json della webapp.
+
+```
+    "quest": {
+        "finalQuestStartName": "researcher_end_quest_start",
+        "finalQuestZombieName": "researcher_end_quest_zombie",
+        "finalQuestLeaveName": "researcher_end_quest_leave",
+        /*
+         * Moltiplicatore del prezzo degli scambi del ricercatore una volta curato. Influenza solo gli smeraldi.
+         * Type: Float
+         */
+        "researcherCuredDiscount": 0.5
+    },
+```
+</details>
