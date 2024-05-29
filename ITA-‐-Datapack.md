@@ -155,3 +155,130 @@ Il campo `data` è pensato nel caso in cui si aggiugneranno altri NPC con dialog
 ```
 
 Come sopra, una DialogueEntry può contenere anche solo il campo `id`; in tal caso, il dialogo userà il dialogo shared con lo stesso id se presente (o verrà lanciato un errore in caso contrario).
+
+### Scambi del ricercatore
+
+Gli scambi del ricercatore sono anche essi definiti tramite JSON.  Si trovano nella cartella *data/<minecraft/growsseth/ecc>/growsseth_researcher_trades/<en_us/it_it>/*, e sono in formato jsonc (json con commenti permessi).
+
+Ogni file può contenere oggetti Trade in varie liste e sottoliste con significato diverso, spiegato in seguito e mostrato nel file di esempio.
+
+```jsonc
+{
+    // Scambi sempre presenti nella lista in modalità casuale
+    "fixedTradesWhenRandom": [ ... ],
+    // Scambi sbloccati quando è "disponibile" una struttura dal ricercatore.
+    // Principalmente mappe, ma anche per esempio il dizionario di enchantese
+    "beforeStructure": {
+        "nomestruttura": [ ... ],
+        "nomestruttura2": [ ... ],
+    },
+    // Scambi sbloccati dopo aver trovato una struttura, SOLO in modalità progresso
+    "progressAfterStructure": { <come beforeStructure> },
+    // Scambi sbloccati dopo aver trovato una struttura, SOLO in modalità progresso.
+    // Viene scelto un numero tra questi scambi in base al config, e tra di essi sono
+    // scelti casualmente.
+    "progressAfterStructureRandom": { <come beforeStructure> },
+    // Scambi possibili in modalità casuale, numero scelto in base a config
+    "randomPool": [ ... ],
+    // Scambi sbloccati in modalità GM quando le strutture specificate sono attive
+    "unlockableByRemoteStructure": { <come beforeStructure> },
+    // Scambi sbloccati in modalità GM quando gli eventi specificati sono attivi
+    "unlockableByRemoteEvent": { <come beforeStructure> },
+}
+```
+
+Per "modalità progresso", "modalità casuale" e "modalità GM" si intendono le opzioni della mod *singleResearcher*, 
+*singleResearcherProgressTrades* e *webTrades*, spiegate nel config.
+
+#### Formato Trade
+
+Rappresenta un singolo scambio.
+
+```jsonc
+{
+    "gives": { //output
+        TradeItemEntry
+    },
+    "wants": [ //input, 1 o 2 entry
+        TradeItemEntry,
+        TradeItemEntry
+    ],
+    "priority": 50, // opzionale, default 0, più è alto e più va in alto nella lista
+    "noNotification": false, // opzionale, default false, se true non notifica il nuovo scambio
+    "replace": false, // opzionale, default false, se true sostituisce altri scambi a priorità più bassa che offrono lo stesso oggetto
+    "maxUses": 1, // opzionale, default 1, massimo uso di usi per questo scambio, refreshati in base a impostazioni (ignorato e sempre infiniti per scambi fatti tramite game-master/web)
+    "randomWeight": 1.0, // "peso" dello scambio se presente in una lista di scambi scelti casualmente (più alto = più probabile)
+}
+```
+
+#### Formato TradeItemEntry
+
+Oggetti usati negli scambi.
+
+```jsonc
+{
+    "id": "minecraft:stick", // id oggetto dal gioco
+    "amount": 5, // opzionale, default 1
+    "map": TradeMapInfo, // opzionale, richiede oggetto minecraft:filled_map o growsseth:ruins_map, dati della mappa
+    "mapPool": [ // opzionale, come sopra ma più dati di mappa tra cui scegliere casualmente
+        TradeMapInfo,
+        TradeMapInfo...
+    ],
+    "bookId": "enchantment_dictionary", // opzionale, id diario se si vuole vendere uno dei libri template configurati, l'oggetto deve essere un libro scrivibile o scritto
+}
+```
+
+BookId fa riferimento ai [template dei libri](#template-libri) spiegati nella sezione successiva..
+
+#### Formato TradeMapInfo
+
+Dati per le mappe negli scambi
+
+```jsonc
+{
+    "structure": "#minecraft:stronghold", // ID o tag struttura da cercare, e usato per determinare icona mappa
+    "name": "Mappa per guida", // Nome visualizzato
+    "description": [ // opzionale, può anche essere singola stringa invece di lista di stringhe
+        "Riga 1",
+        "Riga 2",
+    ],
+    "x": 535, // opzionale, coordinate a cui puntare (altrimenti cerca una struttura con l'ID corrispondente nella worldgen)
+    "z": 535, // opzionale, coordinate a cui puntare (altrimenti cerca una struttura con l'ID corrispondente nella worldgen)
+    // opzionale, ID dello spawn fisso della struttura a cui puntare (per esempio, le strutture prefissate tramite sito o in modalità Growsseth)
+    "fixedStructureId": "growsseth:researcher_tent", 
+    // Opzionale, 1 o più ID di elementi jigsaw che la struttura deve contenere per essere trovata
+    // Per esempio, case specifiche dei villaggi
+    "searchForJigsawIds": [
+        "growsseth:village/desert/desert_golem_house",
+        "growsseth:village/desert/desert_golem_house_zombie"
+    ],
+    "scale": 3, // opzionale, default 3, scala mappa
+    // Opzionale, icona da usare invece di quella della struttura
+    // Trovate le icone vanilla sulla wiki: https://minecraft.wiki/w/Map#Map_icons
+    // E quelle di growsseth nella sotto-sezione che segue
+   "overrideMapIcon": "growsseth:icon_golem_house", 
+}
+```
+
+Per le mappe serve almeno un metodo per ottenere la posizione. La logica è la seguente:
+
+- Se `x` e `z` sono specificate, viene usata quella posizione
+- Se `fixedStructureId` è specificato e tra le strutture "fissate" (sito/modalità Growsseth) è presente una struttura
+corrispondente, viene usata quella posizione
+- Altrimenti, viene cercata una struttura corrispondente a `structure` (e eventuali condizioni come `searchForJigsawIds`), e se non trovata 
+la mappa non è vendibile.
+
+#### ID Icone Growsseth
+
+ID icone di mappa di Growsseth, usati per `overrideMapIcon` nelle mappe.
+
+| ID |  
+| :--------|
+| "growsseth:icon_beekeeper_house" |
+| "growsseth:icon_cave_camp" |
+| "growsseth:icon_golem_house" |
+| "growsseth:icon_enchant_tower" |
+| "growsseth:icon_forge" |
+| "growsseth:icon_conduit_ruins" |
+| "growsseth:icon_conduit_church" |
+| "growsseth:icon_noteblock_lab" |
