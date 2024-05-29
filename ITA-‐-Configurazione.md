@@ -1,6 +1,7 @@
 Qui vanno tutte le info sulle configurazioni applicabili alla mod e cosa fanno nel dettaglio.
 
-Per semplicità mostriamo direttamente il file di configurazione generato dalla mod con i commenti tradotti (come appaiono nella gui di Resourceful Config). La sezione quest è stata spostata sotto perché contenente spoiler:
+Per comodità mostriamo direttamente il file di configurazione generato dalla mod con i commenti tradotti (le traduzioni sono quelle che appaiono nella gui di Resourceful Config).
+La categoria 'quest-spoiler' è stata spostata sotto perché contenente spoiler:
 
 ```
 {
@@ -231,7 +232,7 @@ Per semplicità mostriamo direttamente il file di configurazione generato dalla 
 Nota: l'opzione di sopra "researcherSpeedup" permette di curare istantaneamente il ricercatore una volta zombificato.
 
 ```
-    "quest": {
+    "quest-spoiler": {
         /*
          * Moltiplicatore del prezzo degli scambi del ricercatore una volta curato. Influenza solo gli smeraldi.
          * Type: Float
