@@ -1,4 +1,4 @@
-La mod permette di personalizzare diversi suoi contenuti tramite datapack, oltre ai dati vanilla come strutture, generazione di strutture, ecc. (Visionabili nella mod). [Qua](#INSERIRE LINK) è possibile trovare un datapack di esempio contenente i dati personalizati della mod.
+La mod permette di personalizzare diversi suoi contenuti tramite datapack, oltre ai dati vanilla come strutture, generazione di strutture, ecc. (visionabili nella mod, lo stesso discorso vale per i resource pack). [Qua](#INSERIRE LINK) è possibile trovare un datapack di esempio contenente i dati personalizati della mod.
 
 ## Lingua server
 
