@@ -53,7 +53,7 @@ La struttura meno complessa, inizialmente pensata come tutorial per la modalità
 
 Insegna che i funghi crescono al buio e che la lava si può raccogliere nei calderoni e usare per alimentare le fornaci.
 
-Creata da Reivax.
+Creata da Reivaxelain.
 
 <details>
 <summary>Biomi in cui spawna</summary>
@@ -94,7 +94,7 @@ Insegnano al giocatore come costruire i golem di ferro, con delle casse aventi i
 
 Sono presenti anche le varianti zombie di ognuna, che possono spawnare nei villaggi zombie.
 
-Create da Reivax.
+Create da Reivaxelain.
 
 <details>
 <summary>Loot</summary>
@@ -117,7 +117,7 @@ Il simbolo della mod. Questa struttura ha un forte collegamento con la lore del 
 
 Insegna al giocatore come utilizzare il tavolo da incantesimi. Lungo la salita sono presenti varie librerie cesellate con all'interno libri incantati. In cima si trovano i materiali necessari per craftare un tavolo da incantesimi, e uno spazio in cui piazzarlo per vedere le modifiche ai livelli di incantesimo disponibili.
 
-Creata da Reivax.
+Creata da Reivaxelain.
 
 <details>
 <summary>Biomi in cui spawna</summary>
@@ -146,7 +146,7 @@ Originariamente cut content, ora parte integrante della mod.
 
 Mostra al giocatore l'esistenza di tutti i blocchi legati alla forgiatura e al potenziamento di armi e armature: incudine, mola, banco da forgiatura, forno fusorio. Contiene un quadro del wither e un portale distrutto per indicare il collegamento con il Nether.
 
-Creata da Reivax.
+Creata da Reivaxelain.
 
 <details>
 <summary>Biomi in cui spawna</summary>
@@ -190,7 +190,7 @@ Una casetta in rovina che spawna nelle foreste fiorite e nei prati. Il padrone d
 
 Questa struttura esiste per insegnare tutto ciò che riguarda l'apicoltura nel gioco e le cose collegate ad essa (candele, fuochi da campo ecc.).
 
-Casa creata intera da Vovalcool, poi resa in rovina da Reivax.
+Casa creata intera da Vovalcool, poi resa in rovina da Reivaxelain.
 
 <details>
 <summary>Biomi in cui spawna</summary>
@@ -248,7 +248,7 @@ Insieme alla torre è una struttura cardine della storia della mod, essendo lega
 
 Presenta una costruzione da riparare in cui inserire il conduit.
 
-Creata da Reivax.
+Creata da Reivaxelain.
 
 <details>
 <summary>Biomi in cui spawna</summary>
@@ -281,7 +281,7 @@ Nella stiva è presente lo stesso circuito del laboratorio in versione più comp
 
 Essendo considerata una struttura extra non fa parte della quest del ricercatore.
 
-Creata da Reivax.
+Creata da Reivaxelain.
 
 <details>
 <summary>Biomi in cui spawna</summary>
