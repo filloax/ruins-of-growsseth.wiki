@@ -20,12 +20,12 @@ I vari dischi musicali della mod. Sono come i dischi vanilla, ma tenendo premuto
 - Sega di niente - Accampamento nella caverna
 - Oursteps - Crafting a partire da Pigstep
 - Abbandonati - Forgia
-- Tutti i giorgio e Ancora qui - Aeronave e Laboratorio
+- Tutti i Giorgio e Ancora qui - Aeronave e Laboratorio
 - La Missiva nell'Ombra - Torre
-- Il Tesoro di Caco caco - Chiesa e rovine del conduit
-- Odi et amo - Casa del miele
+- Il Tesoro di Caco Caco - Chiesa e rovine del conduit
+- Odi et Amo - Casa del miele
 - La Ballata del Respawn - In tutte le strutture sotto forma di frammento
-- Pesci strani - Chiesa e rovine del Conduit
+- Pesci Strani - Chiesa e rovine del Conduit
 - Elogio a Padre Mammonk - Casa del golem
 </details>
 
