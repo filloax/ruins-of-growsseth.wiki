@@ -12,23 +12,15 @@ Creata da Vovalcool.
 <details>
 <summary>Biomi in cui spawna</summary>
 
-`#minecraft:is_forest`
-
-`#minecraft:is_hill`
-
-`#minecraft:is_jungle`
-
-`#minecraft:is_savanna`
-
-`#minecraft:is_taiga,`
-
-`minecraft:plains`
-
-`minecraft:sunflower_plains`
-
-`minecraft:snowy_plains`
-
-`minecraft:ice_spikes`
+- `#minecraft:is_forest`
+- `#minecraft:is_hill`
+- `#minecraft:is_jungle`
+- `#minecraft:is_savanna`
+- `#minecraft:is_taiga,`
+- `minecraft:plains`
+- `minecraft:sunflower_plains`
+- `minecraft:snowy_plains`
+- `minecraft:ice_spikes`
 </details>
 
 <details>
@@ -58,7 +50,7 @@ Creata da Reivaxelain.
 <details>
 <summary>Biomi in cui spawna</summary>
 
-`minecraft:dripstone_caves`
+- `minecraft:dripstone_caves`
 </details>
 
 <details>
@@ -122,9 +114,8 @@ Creata da Reivaxelain.
 <details>
 <summary>Biomi in cui spawna</summary>
 
-`minecraft:frozen_peaks`,
-
-`minecraft:stony_peaks`
+- `minecraft:frozen_peaks`,
+- `minecraft:stony_peaks`
 </details>
 
 <details>
@@ -151,21 +142,14 @@ Creata da Reivaxelain.
 <details>
 <summary>Biomi in cui spawna</summary>
 
-`#minecraft:is_hill`,
-
-`#minecraft:is_savanna`,
-
-`minecraft:meadow`,
-
-`minecraft:forest`,
-
-`minecraft:flower_forest`,
-
-`minecraft:bamboo_jungle`,
-
-`minecraft:jungle`,
-
-`minecraft:plains`
+- `#minecraft:is_hill`,
+- `#minecraft:is_savanna`,
+- `minecraft:meadow`,
+- `minecraft:forest`,
+- `minecraft:flower_forest`,
+- `minecraft:bamboo_jungle`,
+- `minecraft:jungle`,
+- `minecraft:plains`
 </details>
 
 <details>
@@ -195,9 +179,8 @@ Casa creata intera da Vovalcool, poi resa in rovina da Reivaxelain.
 <details>
 <summary>Biomi in cui spawna</summary>
 
-`minecraft:meadow`,
-
-`minecraft:flower_forest`
+- `minecraft:meadow`,
+- `minecraft:flower_forest`
 </details>
 
 <details>
@@ -222,11 +205,9 @@ Creata da bb01.
 <details>
 <summary>Biomi in cui spawna</summary>
 
-`minecraft:taiga`,
-
-`minecraft:old_growth_pine_taiga`,
-
-`minecraft:old_growth_spruce_taiga`
+- `minecraft:taiga`,
+- `minecraft:old_growth_pine_taiga`,
+- `minecraft:old_growth_spruce_taiga`
 </details>
 
 <details>
@@ -253,9 +234,8 @@ Creata da Reivaxelain.
 <details>
 <summary>Biomi in cui spawna</summary>
 
-`minecraft:deep_ocean`,
-
-`minecraft:deep_cold_ocean`
+- `minecraft:deep_ocean`,
+- `minecraft:deep_cold_ocean`
 </details>
 
 <details>
@@ -286,21 +266,14 @@ Creata da Reivaxelain.
 <details>
 <summary>Biomi in cui spawna</summary>
 
-`#minecraft:is_hill`,
-
-`#minecraft:is_savanna`,
-
-`minecraft:meadow`,
-
-`minecraft:forest`,
-
-`minecraft:flower_forest`,
-
-`minecraft:bamboo_jungle`,
-
-`minecraft:jungle`,
-
-`minecraft:plains`
+- `#minecraft:is_hill`,
+- `#minecraft:is_savanna`,
+- `minecraft:meadow`,
+- `minecraft:forest`,
+- `minecraft:flower_forest`,
+- `minecraft:bamboo_jungle`,
+- `minecraft:jungle`,
+- `minecraft:plains`
 
 </details>
 
@@ -328,11 +301,9 @@ Creata da bb01.
 <details>
 <summary>Biomi in cui spawna</summary>
 
-`minecraft:deep_ocean`,
-
-`minecraft:deep_lukewarm_ocean`,
-
-`minecraft:deep_cold_ocean`
+- `minecraft:deep_ocean`,
+- `minecraft:deep_lukewarm_ocean`,
+- `minecraft:deep_cold_ocean`
 </details>
 
 <details>
