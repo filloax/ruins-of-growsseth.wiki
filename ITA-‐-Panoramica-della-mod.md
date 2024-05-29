@@ -38,7 +38,17 @@ Ha per impostazione predefinita una progressione simile a una quest, sbloccando 
 
 ### Oggetti e easter egg
 
-La mod include molti dischi musicali con musica dalla comunità di Cydonia&Chiara, specialmente da [Il Coro di Mammonk](https://www.youtube.com/@IlCoroDiMammonk/videos). I brani inclusi sono:
+La mod include molti dischi musicali con musica dalla comunità di Cydonia&Chiara, specialmente da [Il Coro di Mammonk](https://www.youtube.com/@IlCoroDiMammonk/videos). I brani attualmente inclusi sono:
+
+- Binobinooo
+- Giorgio Cubetti
+- Giorgio LoFi
+- Giorgio Finding Home
+- Giorgio Cub8bit
+- Abbandonati
+- Sega di Niente
+
+I dischi dei seguenti brani sono già implementati nella mod, ma per questioni di copyright l'audio non è ancora presente, e arriverà con uno dei primi aggiornamenti:
 
 - Ancora Qui
 - La Ballata Del Respawn
@@ -48,13 +58,6 @@ La mod include molti dischi musicali con musica dalla comunità di Cydonia&Chiar
 - Oursteps
 - Elogio a Padre Mammonk
 - Pesci Strani
-- Binobinooo
-- Giorgio Cubetti
-- Giorgio LoFi
-- Giorgio Finding Home
-- Giorgio Cub8bit
-- Abbandonati
-- Sega di Niente
 
 Alcuni dischi permettono tramite il crafting con schegge di ametista per trasformarli in versioni vocali.
 Altri oggetti includono uno schema per armatura, un coccio per vasi e un motivo per stendardo con il logo di Cydonia, più ricompense speciali per concludere la storia, in un modo o nell'altro.
