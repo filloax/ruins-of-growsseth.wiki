@@ -40,5 +40,5 @@ Quando ci si riavvicina fa il dialogo finale, aspetta un giorno, e una volta tri
 
 Al posto della tenda si troverà una cassa con dentro un diario di ringraziamento e il corno del ricercatore. Questo è l'unico modo di ottenere sia l'item che l'advancement collegato.
 
-La quest è finita, non tornerà mai più.
+La quest è finita, non tornerà mai più (a meno che non usi il comando /greset).
 </details>
