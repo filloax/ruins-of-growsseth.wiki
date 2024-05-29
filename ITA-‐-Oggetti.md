@@ -16,7 +16,7 @@ I vari dischi musicali della mod. Sono come i dischi vanilla, ma tenendo premuto
 <details>
 <summary>Strutture in cui si trovano</summary>
 
-- Binobino - Aeronave e Laboratorio
+- Binobinooo - Aeronave e Laboratorio
 - Sega di niente - Accampamento nella caverna
 - Oursteps - Crafting a partire da Pigstep
 - Abbandonati - Forgia
