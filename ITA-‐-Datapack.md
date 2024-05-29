@@ -8,7 +8,7 @@ Questa lingua dipende dall'opzione `serverLanguage` nel config principale della 
 
 ## Dialoghi del ricercatore
 
-Tutti i dialoghi del ricercatore sono inseriti tramite dati. Si trovano nella cartella *data/<minecraft/growsseth/ecc>/growsseth_researcher_dialogue/<en_us/it_it>/*, e sono in formato jsonc (json con commenti permessi). (In futuro se verranno aggiunti altri NPC verrà cambiata la cartella).
+Tutti i dialoghi del ricercatore sono inseriti tramite dati. Si trovano nella cartella *data/<minecraft/growsseth/ecc>/growsseth_researcher_dialogue/*, e sono in formato jsonc (json con commenti permessi). (In futuro se verranno aggiunti altri NPC verrà cambiata la cartella).
 
 Ogni file ha una struttura del genere:
 
@@ -282,3 +282,48 @@ ID icone di mappa di Growsseth, usati per `overrideMapIcon` nelle mappe.
 | "growsseth:icon_conduit_ruins" |
 | "growsseth:icon_conduit_church" |
 | "growsseth:icon_noteblock_lab" |
+
+## Template
+
+I testi contenuti nelle strutture e in alcune feature della mod (diari del ricercatore, alcuni scambi) sono anche essi configurati tramite datapack, principalmente per modificarli con più semplicità e permettere la localizzazione in più lingue in testi che altrimenti sarebbero fissi in quanto codificati nelle strutture.
+
+Al momento sono solo presenti template dei libri, ma sono pianificati anche template per i cartelli.
+
+### Template Libri
+
+I template libri sono situati nella cartella *data/<minecraft/growsseth/ecc>/growsseth_templates/book/<en_us/it_it>/*. I template possono essere piazzati in sottocartelle, e le cartelle *researcher_diary* e *structures* sono usate in modo speciale dalla mod. 
+
+In generale un template può essere collaudato con il comando `/booktemplate @p <ID>`, dove <ID> dipende al percorso. Per esempio, un template collocato in *data/growsseth/growsseth_templates/book/en_us/researcher_diary/golem_house.json* può essere ottenuto con `/booktemplate @p growsseth:researcher_diary/golem_house`. Si può usare anche `/booktemplate list` per ottenere un elenco dei template disponibili.
+
+La cartella **researcher_diary** viene usata per generare i diari che il Ricercatore piazza sul suo leggio quando un giocatore torna dall'aver scoperto una struttura. Il nome del file deve corrispondere al percorso del tag di una struttura della mod (per esempio, `#growsseth:abandoned_forge` diventa `abandoned_forge.json`), e il diario verrà piazzato dopo che il giocatore trova una struttura nel tag.
+
+La cartella **structures** viene usata per i libri dentro le strutture. Se viene piazzato un libro contenente solo una pagina, il cui testo inizia con **%%TEMPLATE%%**, verrà usato il resto della pagina come id del libro dentro la cartella. Pere sempio, piazzare in una cassa di una struttura un libro la cui unica pagina contiene *%%TEMPLATE%% enchant_tower* trasformerà il libro con il contenuto di *structures/enchant_tower.json*.
+
+Un file libro ha il formato seguente:
+
+```jsonc
+{
+    "name": "Diario bruciato", // Titolo, obbligatorio per libri firmati
+    "author": "Mario", // Autore, default a ??? se non impostato in libro firmato
+    "pages": [
+        // Testo semplice
+        "Ciao, questa è una pagina\nCosì sono andato a capo!",
+        
+        // Testo complesso, usa il formato testo JSON di mc: 
+        // https://minecraft.wiki/w/Raw_JSON_text_format
+        {
+            "type": "component",
+            // Dopo content va il testo complesso.
+            // Può essere un oggetto JSON o una lista JSON, seguite il formato della wiki!
+            "content": [
+                {
+                    "text": "Che strana scritta:\n\n\""
+                },
+                { "text": "Questo testo è in enchantese!", "font": "minecraft:alt" },
+                { "text": "\"\n\nStrana eh?" }
+            ]
+        },
+    ]
+}
+
+```
