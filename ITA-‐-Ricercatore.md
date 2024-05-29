@@ -50,3 +50,5 @@ Possiede i seguenti effetti unici (ottenibili altrimenti solo tramite comando):
 Se è aggressivo e riceve una freccia entro un cono di 90 gradi di fronte a sé la para.
 
 Se ucciso rilascia 25 punti esperienza (5 in più di un ravager, metà di un Wither) e droppa il pugnale non danneggiato a cui viene aggiunto l'incantesimo di Anatema V (non lo ha di base per bilanciamento, ma di lore dovrebbe averlo).
+
+Se l'opzione ricercatore singolo è attiva e lo si uccide sparirà dal mondo per sempre (o almeno finché non si userà il comando /greset e se ne spawnerà uno nuovo).
