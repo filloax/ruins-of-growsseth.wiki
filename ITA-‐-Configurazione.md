@@ -3,7 +3,7 @@ Qui vanno tutte le info sulle configurazioni applicabili alla mod e cosa fanno n
 Per comodità mostriamo direttamente il file di configurazione generato dalla mod con i commenti tradotti (le traduzioni sono quelle che appaiono nella gui di Resourceful Config).
 La categoria 'quest-spoiler' è stata spostata sotto perché contenente spoiler:
 
-```
+```json
 {
     "rconfig:version": 0,
     // Scegli tra 'it_it' e 'en_us'. Usata per i dialoghi degli npc, i diari del ricercatore e i libri delle strutture. Preimpostata a 'client', che selezionerà automaticamente la lingua a seconda di quella del client al primo avvio, o andrà di default a en_us nei server. Strutture già generate non saranno influenziate dall'impostazione. Altre lingue aggiungibili via datapack.
@@ -231,7 +231,7 @@ La categoria 'quest-spoiler' è stata spostata sotto perché contenente spoiler:
 <summary>Opzioni spoiler</summary>
 Nota: l'opzione di sopra "researcherSpeedup" permette di curare istantaneamente il ricercatore una volta zombificato.
 
-```
+```json
     "quest-spoiler": {
         /*
          * Moltiplicatore del prezzo degli scambi del ricercatore una volta curato. Influenza solo gli smeraldi.
