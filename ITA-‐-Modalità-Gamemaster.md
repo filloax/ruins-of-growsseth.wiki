@@ -1,14 +1,23 @@
-Qua si spiega come funzionano la modalità gamemaster e il sito di Egobalego at Home.
+Qua si spiega come funzionano la modalità gamemaster e la webapp di Egobalego at Home.
 
-Egobalego at Home è stato provato con Python 3.10 e 3.12, le dipendenze sono state freezate per evitare problemi futuri.
+Tra i download delle [Release](https://github.com/filloax/ruins-of-growsseth/releases/) della mod si può scaricare un particolare programma, chiamato Egobalego at Home.
 
-Scaricare dalle release il zip e aprire il file start-server-italian.bat. Aspettare (il primo lancio deve installare cose dentro la cartella del sito) e si aprirà nel browser la console. Da lì seguire l'help.
+Si tratta nient'altro che della cosiddetta "Console da Gamemaster", una webapp che permette a chiunque abbia ricevuto il consenso di prendere il controllo della mod nell'istanza di un altro giocaotre, e fare cose come controllare lo spawn delle strutture, i dialoghi e gli scambi del ricercatore, eseguire comandi e tanto altro!
 
-Si presume che chi legge sia una persona che vuole fare un'esperienza per una o più persone care, quindi è consigliato che configuri la mod al posto loro per evitare spoiler.
+Per utilizzarla è necessario prima di tutto avere [Python](https://www.python.org/downloads/) (i test sono stati eseguiti con Python 3.10 e 3.12, le dipendenze sono state congelate per evitare di avere problemi in futuro).
 
-Aprite il gioco per generare il file di configurazione ruins-of-growsseth.jsonc nella cartella dei config della vostra istanza moddata. Disattivate lo spawn di tutte le strutture dalla categoria structures. Andate nella sezione web e attivate la sincronizzazione web (prima opzione) e impostate l'URL del vostro server. Se pensate possa servirvi attivate l'impostazione comandi remoti per eseguire qualsiasi tipo di comando vanilla.
-Fatto, ora passate il file e fatelo mettere nella istanza del giocatore, e potete iniziare.
+Una volta fatto ciò, scaricate dalle release corrispondente alla versione della mod che volete usare il zip, estraete la cartelle contenuta al suo interno e lanciate lo script ```start-server-italian.bat```.
 
-Ricordate sempre di testare in un mondo di prova prima della sessione!
+Il primo avvio richiederà un po' di tempo, in quanto deve creare un ambiente virtuale di Python all'interno della cartella e installare le dipendenze per avviare la webapp.
+Una volta finito si aprirà nel browser la console, e da lì si possono seguire le guide delle varie pagine.
 
-Spawnare una struttura genera lo scambio della mappa corrispondente.
+Passando alla configurazione della mod per chi si connetterà all'endpoint, è consigliato che configuriate la mod al loro posto in modo da evitare che si becchino spoiler. Ecco quindi i passaggi da fare:
+
+- Aprite il gioco per generare il file di configurazione ```ruins-of-growsseth.jsonc``` nella cartella ```config``` della vostra istanza moddata.
+- Disattivate lo spawn di tutte le strutture dalla categoria ```structures```.
+- Andate nella sezione web, attivate la sincronizzazione web (prima opzione) e impostate l'URL del vostro server. Se pensate possa servirvi attivate anche l'impostazione comandi remoti per eseguire qualsiasi tipo di comando vanilla (si presume che la persona che si affida a voi abbia fiducia che non facciate danni).
+- Passate il file di config e fatelo mettere nella istanza di chi deve giocare, e potete finalmente iniziare!
+
+Nota importante: ricordate sempre di testare in un mondo di prova i vari eventi prima della sessione vera e propria!
+
+Altra nota importante: Spawnare una struttura genera lo scambio della mappa corrispondente.
