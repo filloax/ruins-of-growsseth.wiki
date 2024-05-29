@@ -4,4 +4,4 @@
 
 🇮🇹 Le pagine della wiki sono accessibili dalla sidebar a destra ->
 
-Note: the english wiki, just like most of the mod's texts, was machine translated from the italian texts, and will be rewritten for the 1.0 release of the mod!
+Note: the english wiki, just like most of the mod's texts, was machine translated from italian, and will be rewritten for the 1.0 release of the mod!
