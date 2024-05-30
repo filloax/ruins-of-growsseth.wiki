@@ -21,6 +21,9 @@ La mod è attualmente in Beta, potrebbero esserci dei problemi e la traduzione i
 
 ## Caratteristiche
 
+<details>
+<summary>Features</summary>
+
 Per tutti i dettagli visita la [Wiki](https://github.com/filloax/ruins-of-growsseth/wiki) (attualmente disponibile solo in italiano).
 
 ### Strutture
@@ -38,7 +41,7 @@ Ha per impostazione predefinita una progressione simile a una quest, sbloccando 
 
 ### Oggetti e easter egg
 
-La mod include molti dischi musicali con musica dalla comunità di Cydonia&Chiara, specialmente da [Il Coro di Mammonk](https://www.youtube.com/@IlCoroDiMammonk/videos). I brani attualmente inclusi sono:
+La mod include molti dischi musicali con musica dalla comunità di Cydonia&Chiara, specialmente da [Il Coro di Mammonk](https://www.youtube.com/@IlCoroDiMammonk). I brani attualmente inclusi sono:
 
 - Binobinooo
 - Giorgio Cubetti
@@ -75,8 +78,15 @@ La mod offre un preset del mondo, "Growsseth", che ha preimpostati il seed nella
 Utilizzando uno strumento web (che può essere scaricato dalla [pagina delle release](https://github.com/filloax/ruins-of-growsseth/releases) su GitHub), e abilitando nella mod le impostazioni collegate, la mod può essere controllata da un "gamemaster" esterno, che può controllare la generazione delle strutture, gli scambi del Ricercatore, inviare notifiche e altro.
 Questa funzione è disabilitata di default per motivi di sicurezza, ed è stata adattata dalla mod originale utilizzata nella run di Cydonia.
 
+</details>
+
 
 ## Informazioni di Configurazione
+
+<details>
+<summary>Configurazione</summary>
+
+Maggiori informazioni sulla wiki.
 
 La mod permette di disabilitare ogni struttura (incluse le case dei villaggi) e, in generale, di abilitare o disabilitare ogni sua parte. Si consiglia di utilizzare Mod Menu per una configurazione più semplice dall'interfaccia in gioco.
 
@@ -90,8 +100,9 @@ La mod permette di disabilitare ogni struttura (incluse le case dei villaggi) e,
 
 **Datapack**. Si possono configurare varie funzionalità della mod, come i dialoghi del Ricercatore, gli scambi e i testi delle strutture tramite datapack. Vedi la Wiki per ulteriori dettagli.
 
+</details>
 
-## Crediti
+## Credits
 
 Ruslan Fanclub:
 - Filloax (Lead Programmer)
