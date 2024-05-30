@@ -1,5 +1,3 @@
-Qui si fa una panoramica sugli oggetti inseriti dalla mod, con screenshot e funzionalità.
-
 ![2024-05-12_12 31 20](https://github.com/filloax/ruins-of-growsseth/assets/86307814/a4725664-1b0d-40ac-b336-1bb6fa93bcf3)
 
 La mod include vari item, che è possibile trovare nelle varie strutture o (se l'impostazione corrispondente è attiva) nel loot delle strutture vanilla.
