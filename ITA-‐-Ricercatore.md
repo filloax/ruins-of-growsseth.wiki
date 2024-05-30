@@ -43,8 +43,23 @@ Come per i normali Villager, il Ricercatore offre oggetti per smeraldi se ci si 
 
 La modalità di scambio impatta anche sul progresso della quest del ricercatore, e per esteso della mod. Le modalità sono le seguenti:
 
-| :-- |
+| Modalità                  | Quest | Descrizione                                                                                                                                                                                                  |
+| :------------------------ | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Progresso** *(default)* | ✔️  | Il ricercatore vende una mappa alla volta, e nuove mappe sono sbloccate per ogni struttura nuova trovata. Una scelta casuale di oggetti extra viene venduta in base alle strutture scoperte.                 |
+| **Casuale**               | ❌    | Il ricercatore vende un numero fisso (configurabile) di mappe per strutture scelte a caso, più un numero fisso (configurabile) di oggetti extra casuali. Ogni istanza del ricercatore vende oggetti diversi. |
+| **Progresso (Growsseth)** | ✔️  | Come Progresso, ma con un ordine fisso uguale alla serie di Cydonia. Attiva solo in modalità mondo Growsseth.
+**Gamemaster** | ✔️ | Gli scambi e la quest sono controllati dal Gamemaster    
 
+La quest menzionata è la storia della mod, e si attiverà man mano che il giocatore scopre strutture. Per altre info, andate nella [pagina spoiler](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Ricercatore-(spoiler)).
+
+Il modo in cui la configurazione impatta sulle modalità è il seguente, in ordine di priorità:
+
+- `webDataSync` (config. web) e `webTrades` attivo: _Gamemaster_
+- Mondo Growsseth: _Progresso (Growsseth)_
+- `singleResearcher` e `singleResearcherProgressTrades` attivi: _Progresso_
+- `Altrimenti: _Casuale_
+
+Se un giocatore "prende in prestito" il suo asino, aumenterà i prezzi finchè non viene riportato. Se gli vengono danneggiati gli strumenti di lavoro (leggio e tavolo), rifiuterà ogni scambio finchè non gli vengono ricostruiti.
 
 Questa funzionalità è modificabile tramite [datapack](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Datapack).
 
@@ -59,6 +74,41 @@ La particolarità principale del ricercatore, è in grado di rispondere a molti 
 <details>
 <summary>Dialoghi</summary>
 
+Il ricercatore ha numerosi dialoghi per varie situazioni, dette *eventi*. Per l'elenco completo degli eventi potete andare nella pagina [datapack](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Datapack).
+
+Il ricercatore saluterà all'arrivo di un giocatore, all'allontanarsi, in modo diverso in base all'orario e al tempo dall'ultimo incontro. Potrebbe trovare irritante fare avanti e indietro troppo spesso. Reagirà anche a combattimenti, morte, e alcune interazioni con l'asino. Ovviamente il progresso nella storia sarà indicato anche da dialoghi speciali.
+
+Diversi dialoghi sono unici e non ripetibili (generalmente quelli lunghi, come il primo saluto).
+
+Se viene usato un nametag su di lui, il nome visualizzato nei dialoghi verrà modificato, e reagirà. Su alcuni nomi "speciali" avrà commenti particolari a riguardo...
+
+<details>
+<summary>Nomi speciali</summary>
+
+(Not case sensitive)
+
+- Ricercatore
+- Franco
+- Folgo
+- Foldo
+- Palle
+- Sabaku
+- Lucio
+- Lionel
+- Julius
+- Nicolaos
+- Wazo
+- Efisio
+- Ruslan
+- Grumm
+- Dinnerbone
+- Jeb_
+- Toast
+- Johnny
+- Manfredo
+- ~~Synergo~~ (NYI)
+
+</details>
 
 Questa funzionalità è modificabile tramite [datapack](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Datapack).
 
