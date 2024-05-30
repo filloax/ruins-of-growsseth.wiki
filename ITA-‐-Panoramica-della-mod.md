@@ -24,7 +24,7 @@ La mod è attualmente in Beta, potrebbero esserci dei problemi e la traduzione i
 <details>
 <summary>Features</summary>
 
-Per tutti i dettagli visita la [Wiki](https://github.com/filloax/ruins-of-growsseth/wiki) (attualmente disponibile solo in italiano).
+Per tutti i dettagli visita la [Wiki](https://github.com/filloax/ruins-of-growsseth/wiki).
 
 ### Strutture
 
