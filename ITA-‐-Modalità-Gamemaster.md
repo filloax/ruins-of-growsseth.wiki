@@ -6,7 +6,7 @@ Per utilizzarla è necessario prima di tutto avere [Python](https://www.python.o
 
 Una volta fatto ciò, scaricate dalle release corrispondente alla versione della mod che volete usare il zip, estraete la cartelle contenuta al suo interno e lanciate (basta doppio click) lo script ```start-server-italian.bat```.
 
-Il primo avvio richiederà un po' di tempo, in quanto deve creare un ambiente virtuale di Python all'interno della cartella e installare le dipendenze per avviare la webapp.
+Il primo avvio richiederà un po' di tempo (per gli smanettoni: crea un ambiente virtuale di Python all'interno della cartella e installa le dipendenze per avviare la webapp).
 Una volta finito si aprirà nel browser la console, e da lì si possono seguire le guide delle varie pagine.
 
 Passando alla configurazione della mod per chi si connetterà all'endpoint, è consigliato che configuriate la mod al loro posto in modo da evitare che si becchino spoiler. Ecco quindi i passaggi da fare:
