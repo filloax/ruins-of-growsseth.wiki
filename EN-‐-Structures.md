@@ -1,5 +1,3 @@
-### Translation:
-
 Todo: Replace with better screenshots where needed.
 
 ## Researcher's Tent
