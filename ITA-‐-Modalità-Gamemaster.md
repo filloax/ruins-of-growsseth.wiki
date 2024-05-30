@@ -1,6 +1,6 @@
 Tra i download delle [Release](https://github.com/filloax/ruins-of-growsseth/releases/) della mod si può scaricare un particolare programma, chiamato Egobalego at Home.
 
-Si tratta nient'altro che della cosiddetta "Console da Gamemaster", una webapp che permette a chiunque abbia ricevuto il consenso di prendere il controllo della mod nell'istanza di un altro giocaotre, e fare cose come controllare lo spawn delle strutture, i dialoghi e gli scambi del ricercatore, eseguire comandi e tanto altro!
+Si tratta nient'altro che della cosiddetta "Console da Gamemaster", una webapp che permette a chiunque abbia ricevuto il consenso di prendere il controllo della mod nell'istanza di un altro giocatore, e fare cose come controllare lo spawn delle strutture, i dialoghi e gli scambi del ricercatore, eseguire comandi e tanto altro!
 
 Per utilizzarla è necessario prima di tutto avere [Python](https://www.python.org/downloads/) (i test sono stati eseguiti con Python 3.10 e 3.12, le dipendenze sono state congelate per evitare di avere problemi in futuro).
 
