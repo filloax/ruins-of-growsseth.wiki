@@ -97,6 +97,28 @@ Case zombie: da 0 a 1 cesoie, da 2 a 6 lingotti di ferro, da 0 a 3 semi di zucca
 In tutte e due le versioni: forse il disco Elogio a Padre Mammonk o un frammento per La Ballata del Respawn.
 </details>
 
+<details>
+<summary>Note e /locate</summary>
+Essendo una casa di villaggio e non una struttura a sè stante, non è possibile trovarla con /locate normalmente. Se la si vuole trovare con comandi, si può usare il comando [`/glocate`](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Comandi-mod#glocate), con uno di questi ID:
+
+
+| ID casa                                                | ID villaggio da cercare     |
+| :----------------------------------------------------- | :-------------------------- |
+| `growsseth:village/plains/plains_golem_house`          | `minecraft:village_plains`  |
+| `growsseth:village/plains/plains_golem_house_zombie`   | `minecraft:village_plains`  |
+| `growsseth:village/desert/desert_golem_house`          | `minecraft:village_desert`  |
+| `growsseth:village/desert/desert_golem_house_zombie`   | `minecraft:village_desert`  |
+| `growsseth:village/taiga/taiga_golem_house`            | `minecraft:village_taiga`   |
+| `growsseth:village/taiga/taiga_golem_house_zombie`     | `minecraft:village_taiga`   |
+| `growsseth:village/snowy/snowy_golem_house`            | `minecraft:village_snowy`   |
+| `growsseth:village/snowy/snowy_golem_house_zombie`     | `minecraft:village_snowy`   |
+| `growsseth:village/savanna/savanna_golem_house`        | `minecraft:village_savanna` |
+| `growsseth:village/savanna/savanna_golem_house_zombie` | `minecraft:village_savanna` |
+
+In modalità Gamemaster sono presenti varianti di questa casa come struttura standalone da poter piazzare.
+
+</details>
+
 <br><br>
 
 
