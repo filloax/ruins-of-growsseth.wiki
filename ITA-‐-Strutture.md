@@ -99,7 +99,7 @@ In tutte e due le versioni: forse il disco Elogio a Padre Mammonk o un frammento
 
 <details>
 <summary>Note e /locate</summary>
-Essendo una casa di villaggio e non una struttura a sè stante, non è possibile trovarla con /locate normalmente. Se la si vuole trovare con comandi, si può usare il comando [ `/glocate` ](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Comandi-mod#glocate), con uno di questi ID:
+Essendo una casa di villaggio e non una struttura a sè stante, non è possibile trovarla con /locate normalmente. Se la si vuole trovare con comandi, si può usare il comando [ /glocate ](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Comandi-mod#glocate), con uno di questi ID:
 
 
 | ID casa                                                | ID villaggio da cercare     |
