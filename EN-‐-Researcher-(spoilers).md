@@ -1,43 +1,49 @@
-Here you will find all the information about the researcher's quest, including how it progresses, how it can end, what you obtain, etc.
+## Beware of spoilers! Here you'll find details about the "main story" of the mod.
 
-Watch out for spoilers! For gamemaster mode triggers, see the guide on the website.
+For gamemaster mode triggers, see the guide on the website.
+
+## Beginning
 
 <details>
-<summary>Step 1</summary>
+<summary>Beginning</summary>
 
-When any player visits all but one of the (non-extra) structures (obtaining the respective advancements), the next time they encounter the researcher, he will have a dialogue about feeling tired.
+When any player visits all the structures (non-extra) except one, the next time they meet the Researcher, he will start a dialogue about feeling tired. This marks the beginning of the final quest.
+
+*(To make sure you have found the structures, check that you have obtained the Advancements)*
+
 </details>
 
-<br>
+## Interrupted Research
 
 <details>
-<summary>Step 2</summary>
+<summary>Interrupted Research</summary>
 
-When someone visits the final structure, the researcher zombifies and teleports to the basement under the tent (the trapdoor to which becomes uncovered). He also generates a farewell diary (also in the basement), which gives the player a clue about the igloos that contain the cure he was searching for.
+Once all the structures have been discovered, the Researcher will no longer be present in the tent, but the hatch to the basement under the tent will be uncovered. Inside the basement, the Researcher will be found, now zombified. A diary left on the lectern will provide information on possible courses of action, and the final outcome depends on the player's actions.
+
+If the Zombie Researcher is killed, the quest ends and he drops his **Researcher's Dagger** and the **Researcher's Horn**, a special commemorative goat horn.
+
+If he is cured, after the surprise of awakening, he will be happy to sell discounted items to the player, and the quest progresses to the final phase.
+
 </details>
 
-<br>
+## Finale
 
 <details>
-<summary>Step 3</summary>
+<summary>Finale</summary>
 
-If you kill the zombie researcher, you can obtain his dagger, resulting in a "bad end." If you cure him, he thanks the player, and once one of the following conditions is triggered:
+After a quick Soulsian exit (read: any of chunk de-loading and reloading, world reloading, no player within 8 chunks, 5 days of waiting), the Researcher will return to the tent with one last dialogue and the sale of _all_ the mod's items at a discounted price.
 
-- All players move at least 8 chunks away from him;
-- He is reloaded by the game (related to the chunk he is in);
-- 5 days pass (mainly for servers with many players);
+After one day and another reload (or the same conditions as above), the Researcher will leave, taking the tent with him but leaving a chest with final gifts.
 
-he climbs out of the basement and waits for someone to approach.
+After the quest ends, the Researcher will no longer be found in the world (except for the command [`/greset`](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Comandi-mod#greset)).
+
 </details>
 
-<br>
+## Trivia
 
 <details>
-<summary>Step 4</summary>
+<summary>Trivia</summary>
 
-When someone approaches, he initiates the final dialogue, waits a day, and once one of the previously mentioned conditions is triggered, he leaves, taking the tent and donkey with him (the other tents will still be available in the world and continue to spawn, but they will be uninhabited).
+Originally, this was supposed to be the end of the Researcher in the Cydonia run, with the aim of teaching him how to create the weakness potion to cure Villagers, but he figured it out on his own, so it became cut content.
 
-In place of the tent, a chest will appear containing a thank you diary and the researcher's horn. This is the only way to obtain both the item and the associated advancement.
-
-The quest is now complete, and he will never return (unless you use the command /greset).
 </details>
