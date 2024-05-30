@@ -188,9 +188,7 @@ If in trouble, he uses the following items while slowing down, in order of prior
 
 - **Ender pearl** to return to the tent, when the conditions mentioned above apply
 - **Jump Potion II**, when the enemy is at least two blocks higher than him and within 4 blocks
-- **Turtle Master Potion II**, when blocked for more than two seconds during combat (see details above
-
-)
+- **Turtle Master Potion II**, when blocked for more than two seconds during combat (see details above)
 - **Water Breathing**, when taking drowning damage
 - **Fire Resistance**, when taking fire or lava damage
 - **Regeneration II**, when not at full HP
