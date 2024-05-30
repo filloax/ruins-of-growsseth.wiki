@@ -8,10 +8,12 @@
     </td>
     </tr>
 </thead>
+
+
 <tbody>
     <tr>
     <td colspan="2">
-    img
+    ![2024-05-12_13 08 23 - Copia](https://github.com/filloax/ruins-of-growsseth/assets/3884952/f48013d6-f969-48d5-8d70-cc3436171a40)
     </td>
     </tr>
     <tr>
