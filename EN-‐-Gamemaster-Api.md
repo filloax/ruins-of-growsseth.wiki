@@ -4,7 +4,7 @@ When web synchronization is active and configured, the mod requests a JSON file 
 
 Note: The web app "Egobalego at Home" automatically generates the JSON, this page is only useful if someone wants to create it manually to upload it to custom endpoints (or by using the script in egobalego-no-gui inside the tools folder).
 
-```
+```jsonc
 [
 
     /* Base Template (these parameters are mandatory regardless of the type): */
