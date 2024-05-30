@@ -14,7 +14,7 @@ In ultimo, la mod include una *console da Gamemaster*, per "masterare" la run di
 alla run di Cydonia, con spawn di strutture, modifiche agli scambi, invio notifiche e altro.
 
 <b><span style="font-size: 1.1em; color: yellow">
-La mod è attualmente in Beta, potrebbero esserci dei problemi e la traduzione in inglese potrebbe essere imprecisa. Per ulteriori info vedi [Beta / Problemi Noti / Futuro](./ITA-‐-Beta-Problemi_Noti_Futuro.md)
+La mod è attualmente in Beta, potrebbero esserci dei problemi e la traduzione in inglese potrebbe essere imprecisa. Per ulteriori info vedi [Beta / Problemi Noti / Futuro](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Beta-Problemi-Noti-Futuro)
 </span></b>
 
 <img alt="screen torre" src="https://cdn.modrinth.com/data/cached_images/3ef6a4b40d0304e5b4a7b745af86939fe275f35c.webp" width="350">
