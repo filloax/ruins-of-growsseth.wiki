@@ -4,7 +4,7 @@ Quando la sincronizzazione web è attiva e configurata la mod chiede ogni tot te
 
 Nota: La webapp "Egobalego at Home" si occupa in automatico della generazione del JSON, questa pagina serve solo in caso qualcuno voglia crearlo a mano per caricarlo su endpoint personalizzati (o usando direttamente lo script che sta in egobalego-no-gui dentro la cartella tools).
 
-```json
+```jsonc
 [
 
     /* Template di partenza (questi parametri sono obbligatori a prescindere dal tipo): */
