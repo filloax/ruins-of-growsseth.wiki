@@ -76,7 +76,7 @@ La particolarità principale del ricercatore, è in grado di rispondere a molti 
 
 Il ricercatore ha numerosi dialoghi per varie situazioni, dette *eventi*. Per l'elenco completo degli eventi potete andare nella pagina [datapack](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Datapack).
 
-Il ricercatore saluterà all'arrivo di un giocatore, all'allontanarsi, in modo diverso in base all'orario e al tempo dall'ultimo incontro. Potrebbe trovare irritante fare avanti e indietro troppo spesso. Reagirà anche a combattimenti, morte, e alcune interazioni con l'asino. Ovviamente il progresso nella storia sarà indicato anche da dialoghi speciali.
+Il ricercatore saluterà all'arrivo di un giocatore, all'allontanarsi e in modo diverso in base all'orario e al tempo dall'ultimo incontro. Potrebbe trovare irritante fare avanti e indietro troppo spesso. Reagirà anche a combattimenti, morte, e alcune interazioni con l'asino. Ovviamente il progresso nella storia sarà indicato anche da dialoghi speciali.
 
 Diversi dialoghi sono unici e non ripetibili (generalmente quelli lunghi, come il primo saluto).
 
