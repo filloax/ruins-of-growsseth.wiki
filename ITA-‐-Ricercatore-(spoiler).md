@@ -1,44 +1,50 @@
-Qui ci vanno tutte le info sulla quest del ricercatore, come avanza, come può finire, cosa si ottiene ecc.
+Occhio agli spoiler! Qua troverete i dettagli sulla "storia principale" della mod.
 
-Occhio agli spoiler! Per i trigger della modalità gamemaster vedere la guida nel sito.
+Per i trigger della modalità gamemaster vedere la guida nel sito.
+
+## Inizio
 
 <details>
-<summary>Step 1</summary>
+<summary>Inizio</summary>
 
-Quando un giocatore qualsiasi visita tutte le strutture (non extra) tranne una (ottenendo i rispettivi advancement) la volta successiva in cui si incontra il ricercatore farà un dialogo sul sentirsi stanco.
+Quando un giocatore qualsiasi visita tutte le strutture (non extra) tranne una, la volta successiva in cui si incontra il ricercatore farà un dialogo sul sentirsi stanco. Questo segna l'inizio della quest finale.
+
+*(Per essere sicuri di aver trovato le strutture, verificate di avere ottenuto gli Advancement)*
+
 </details>
 
-<br>
+## Ricerca interrotta
 
 <details>
-<summary>Step 2</summary>
+<summary>Ricerca interrotta</summary>
 
-Quando qualcuno fa anche l'ultima struttura il ricercatore si zombifica e si teletrasporta nello scantinato sotto la tenda (la cui botola viene scoperta), e genera un diario di addio (sempre nello scantinato) che dà al giocatore un indizio sugli igloo che contengono la risposta alla cura che tanto cercava.
+Una volta scoperte tutte le strutture, il Ricercatore non sarà più presente nella tenda, ma la botola per lo scantinato sotto la tenda sarà scoperta
+e dentro allo scantinato si troverà il Ricercatore, ora zombificato. Un diario lasciato sul leggio darà informazioni su possibili strade per il da farsi, e l'esito finale dipende dalle azioni del giocatore.
+
+Se il Ricercatore Zombie viene ucciso, la quest finisce e droppa il suo **Pugnale del Ricercatore**, e il **Corno del Ricercatore**, uno speciale corno di capra commemorativo.
+
+Se viene curato, dopo la sorpresa del risveglio sarà lieto di vendere oggetti scontati al giocatore, e si progredisce verso la fase finale.
+
 </details>
 
-<br>
+## Finale
 
 <details>
-<summary>Step 3</summary>
+<summary>Ricerca interrotta</summary>
 
-Se si uccide il ricercatore zombie si può ottenere il suo pugnale, e fa da "bad end".
-Se lo si cura ringrazia il giocatore, e una volta triggerata almeno una di queste condizioni:
+Dopo un Soulsiano quick-exit (leggasi: una qualunque tra chunk de-caricato e ricaricato, mondo ricaricato, nessun giocatore entro 8 chunk, 5 giorni di attesa), il Ricercatore tornerà sulla tenda, con un ultimo dialogo e la vendita di _tutti_ gli oggetti della mod ad un prezzo scontato.
 
-- tutti i giocatori si allontanano almeno a 8 chunk di distanza da lui;
-- viene ricaricato dal gioco (legato al chunk in cui si trova);
-- passano 5 giorni (principalmente per server pieni di gente);
+Dopo un giorno, e un altro reload (oppure le stesse condizioni di cui sopra), il Ricercatore se ne andrà, portando con sè la tenda ma lasciando una cassa con dei doni finali.
 
-sale dallo scantinato e aspetta che qualcuno si avvicini.
+Dopo la fine della quest, il Ricercatore non sarà più trovabile nel mondo (salvo per il comando [`/greset`](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Comandi-mod#greset)).
+
 </details>
 
-<br>
+## Curiosità
 
 <details>
-<summary>Step 4</summary>
+<summary>Curiosità</summary>
 
-Quando ci si riavvicina fa il dialogo finale, aspetta un giorno, e una volta triggerata una delle condizioni citate nello step precedente se ne va portandosi via la tenda e l'asino (le altre tende saranno ancora disponibili nel mondo e continueranno a spawnare, ma saranno disabitate).
+Originalmente questa doveva essere la fine del Ricercatore nella run di Cydonia, con lo scopo di fargli imparare la creazione della pozione di debolezza per curare i Villager, ma ci è arrivato da solo, quindi è diventata cut content.
 
-Al posto della tenda si troverà una cassa con dentro un diario di ringraziamento e il corno del ricercatore. Questo è l'unico modo di ottenere sia l'item che l'advancement collegato.
-
-La quest è finita, non tornerà mai più (a meno che non usi il comando /greset).
 </details>
