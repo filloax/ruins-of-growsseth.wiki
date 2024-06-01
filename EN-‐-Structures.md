@@ -121,7 +121,7 @@ Created by Reivaxelain.
 <summary>Loot</summary>
 Chests along the ascent (there are 2): 1 book with random enchantments between levels 20 and 30, from 0 to 2 experience bottles, from 1 to 5 books, from 6 to 15 lapis lazuli.
 
-Chest at the top: 2 diamonds (so you can craft the table with obsidian), 1 iron sword with 50 durability and random enchantments between level 30 and 40, 1 Growsseth forging schematic, from 1 to 5 books, from 6 to 15 lapis lazuli, perhaps the disc "The Missive in the Shadow" or a fragment for "The Respawn Ballad."
+Chest at the top: 2 diamonds (so you can craft the table with obsidian), 1 iron sword with 50 durability and random enchantments between level 30 and 40, from 1 to 5 books, from 6 to 15 lapis lazuli, perhaps the disc "The Missive in the Shadow" or a fragment for "The Respawn Ballad."
 </details>
 
 <br><br>
@@ -154,7 +154,7 @@ Created by Reivaxelain.
 
 <details>
 <summary>Loot</summary>
-From 1 to 2 Growsseth forging schematics (for the smithing table), 2 books with random enchantments between levels 10 and 20 (for the anvil or grindstone), from 1 to 3 iron swords, from 10 to 20 iron ingots, perhaps the disc "Abandoned" or a fragment for "The Respawn Ballad."
+1 Growsseth forging schematic (for the smithing table), 2 books with random enchantments between levels 10 and 20 (for the anvil or grindstone), from 1 to 3 iron swords, from 10 to 20 iron ingots, perhaps the disc "Abandoned" or a fragment for "The Respawn Ballad."
 </details>
 
 <details>
