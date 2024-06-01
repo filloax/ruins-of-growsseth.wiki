@@ -143,7 +143,7 @@ Creata da Reivaxelain.
 <summary>Loot</summary>
 Casse lungo la salita (sono 2): 1 libro con incantesimi random tra i livelli 20 e 30, da 0 a 2 ampolle di esperienza, da 1 a 5 libri, da 6 a 15 lapislazzuli.
 
-Cassa in cima: 2 diamanti (così con l'ossidiana si può craftare il tavolo), 1 spada di ferro con 50 durabilità e incantesimi random tra il livello 30 e il 40, 1 schema di forgiatura di Growsseth, da 1 a 5 libri, da 6 a 15 lapislazzuli, forse il disco La Missiva nell'Ombra o un frammento per La Ballata del Respawn.
+Cassa in cima: 2 diamanti (così con l'ossidiana si può craftare il tavolo), 1 spada di ferro con 50 durabilità e incantesimi random tra il livello 30 e il 40, da 1 a 5 libri, da 6 a 15 lapislazzuli, forse il disco La Missiva nell'Ombra o un frammento per La Ballata del Respawn.
 </details>
 
 <br><br>
@@ -176,7 +176,7 @@ Creata da Reivaxelain.
 
 <details>
 <summary>Loot</summary>
-Da 1 a 2 schemi di forgiatura di Growsseth (per il banco da forgiatura), 2 libri con incantesimi di livello random tra 10 e 20 (per l'incudine o la mola), da 1 a 3 spade di ferro, da 10 a 20 lingotti di ferro, forse il disco Abbandonati o un frammento per La Ballata del Respawn.
+1 schema di forgiatura di Growsseth (per il banco da forgiatura), 2 libri con incantesimi di livello random tra 10 e 20 (per l'incudine o la mola), da 1 a 3 spade di ferro, da 10 a 20 lingotti di ferro, forse il disco Abbandonati o un frammento per La Ballata del Respawn.
 </details>
 
 <details>
