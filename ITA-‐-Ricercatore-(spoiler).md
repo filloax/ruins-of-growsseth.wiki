@@ -30,7 +30,7 @@ Se viene curato, dopo la sorpresa del risveglio sarà lieto di vendere oggetti s
 ## Finale
 
 <details>
-<summary>Ricerca interrotta</summary>
+<summary>Finale</summary>
 
 Dopo un Soulsiano quick-exit (leggasi: una qualunque tra chunk de-caricato e ricaricato, mondo ricaricato, nessun giocatore entro 8 chunk, 5 giorni di attesa), il Ricercatore tornerà sulla tenda, con un ultimo dialogo e la vendita di _tutti_ gli oggetti della mod ad un prezzo scontato.
 
