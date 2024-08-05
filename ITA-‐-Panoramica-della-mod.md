@@ -50,17 +50,17 @@ La mod include molti dischi musicali con musica dalla comunità di Cydonia&Chiar
 - Giorgio Cub8bit
 - Abbandonati
 - Sega di Niente
-
-I dischi dei seguenti brani sono già implementati nella mod, ma per questioni di copyright l'audio non è ancora presente, e arriverà con uno dei primi aggiornamenti:
-
-- Ancora Qui
 - La Ballata Del Respawn
-- Il Tesoro Di CacoCaco
 - La Missiva Nell'Ombra
 - Odi et Amo
 - Oursteps
 - Elogio a Padre Mammonk
 - Pesci Strani
+
+I dischi dei seguenti brani sono già implementati nella mod, ma per questioni di copyright l'audio non è ancora presente, e arriverà con uno dei primi aggiornamenti:
+
+- Ancora Qui
+- Il Tesoro Di CacoCaco
 
 Alcuni dischi permettono tramite il crafting con schegge di ametista per trasformarli in versioni vocali.
 Altri oggetti includono uno schema per armatura, un coccio per vasi e un motivo per stendardo con il logo di Cydonia, più ricompense speciali per concludere la storia, in un modo o nell'altro.
