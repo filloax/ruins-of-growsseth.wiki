@@ -49,6 +49,7 @@ Gli eventi possono essere uno tra i seguenti, al momento della scrittura (27 mag
 | **playerArriveSoon**     | Arrivo del giocatore entro 10 secondi dall'ultimo saluto (prioritario).                |                 |
 | **playerLeaveSoon**      | Uscita del giocatore dal range dopo un  **playerArriveSoon**.                          |                 |
 | **playerArriveLongTime** | Arrivo del giocatore oltre 6 ore (in tempo di gioco) dall'ultimo saluto (prioritario). |                 |
+| **playerArriveNewLocation** | Primo arrivo del giocatore ad una nuova tenda. |                 |
 | **tickNearPlayer**       | Triggera appena il giocatore sia vicino all'NPC, anche se già salutato.                |                 |
 | **hitByPlayer**          | Dopo essere colpito dal giocatore.                                                     |                 |
 | **lowHealth**            | Quando la vita scende sotto un tot.                                                    |                 |
