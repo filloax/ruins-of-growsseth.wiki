@@ -28,12 +28,14 @@ I vari dischi musicali della mod. Sono come i dischi vanilla, ma tenendo premuto
 - Elogio a Padre Mammonk - Casa del golem
 </details>
 
-I dischi del Coro di Mammonk sono ottenibili (inclusi i frammenti di Ballata del Respawn) ma non funzionano ancora, saranno disponibili in una delle prime versioni dopo il lancio della beta!
+il disco "Ancora Qui" è al momento ottenibile ma senza audio, il quale sarà disponibile in futuro.
 
 ### Schema di forgiatura
+
 Trovabile nella forgia e nella torre del mago, permette di avere il simbolo di Growsseth sulla propria armatura.
 
 ### Motivo per stendardo
+
 Permette di avere il simbolo del regno sui propri stendardi. Ottenibile solo come scambio dal ricercatore.
 
 ### Oggetti spoiler
@@ -51,8 +53,9 @@ Permette di avere il simbolo del regno sui propri stendardi. Ottenibile solo com
 
 Se attiva l'impostazione apposita (categoria "misc") gli oggetti della mod spawneranno anche nelle strutture vanilla:
 - Cocci: sabbia e ghiaia sospetta di strutture subacquee;
-- Dischi Missiva nell'ombra e Abbandonati nelle città antiche;
+- Dischi Missiva nell'Ombra e Abbandonati nelle città antiche;
 - Gli altri dischi nelle strutture in cui spawnano quelli vanilla, quindi in dungeon, magioni e fortezze;
+- Frammenti della Ballata del Respawn nelle End Cities;
 - Schema di forgiatura: città antiche (per il materiale);
 - Banner: portali del nether;
 - Oggetti spoiler: fortezza.
