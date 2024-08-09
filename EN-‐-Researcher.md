@@ -65,7 +65,7 @@ This functionality can be modified via [datapack](https://github.com/filloax/rui
 
 ## Behavior
 
-During the day, he roams up to 15 blocks away from the spawn point. At night, he returns to the tent.
+During the day, he roams up to 15 blocks away from the spawn point. At night, he returns to the tent. His leather boots allow him to climb powder snow and walk on it.
 
 ### Dialogues
 
