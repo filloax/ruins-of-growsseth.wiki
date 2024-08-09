@@ -28,6 +28,8 @@ The various music discs of the mod. They are like vanilla discs, but holding Shi
 - Elogio a Padre Mammonk - Golem House
 </details>
 
+"Ancora Qui" music disc is obtainable but without audio, which will be added in the future.
+
 ### Forging Template
 
 Found in the forge and the wizard's tower, it allows you to have the Growsseth symbol on your armor.
@@ -52,7 +54,7 @@ If the appropriate setting is enabled (category "misc"), the mod items will also
 - Shards: Suspicious sand and gravel in underwater structures;
 - Discs Missiva nell'ombra and Abbandonati in ancient cities;
 - Other discs in structures where vanilla ones spawn, such as dungeons, mansions, and fortresses;
-- "Ballata del Respawn" fragments in End Cities;
+- "Ballata del Respawn" disc fragments in End Cities;
 - Forging template: Ancient cities (for the material);
 - Banner: Nether portals;
 - Spoiler items: Fortress.
