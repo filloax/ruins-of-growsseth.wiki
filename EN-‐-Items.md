@@ -52,6 +52,7 @@ If the appropriate setting is enabled (category "misc"), the mod items will also
 - Shards: Suspicious sand and gravel in underwater structures;
 - Discs Missiva nell'ombra and Abbandonati in ancient cities;
 - Other discs in structures where vanilla ones spawn, such as dungeons, mansions, and fortresses;
+- "Ballata del Respawn" fragments in End Cities;
 - Forging template: Ancient cities (for the material);
 - Banner: Nether portals;
 - Spoiler items: Fortress.
