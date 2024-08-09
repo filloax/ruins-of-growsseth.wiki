@@ -65,7 +65,8 @@ Questa funzionalità è modificabile tramite [datapack](https://github.com/fillo
 
 ## Comportamento
 
-Di giorno se ne va in giro allontanandosi fino a 15 blocchi dal punto di spawn. Di notte torna dentro la tenda.
+Di giorno se ne va in giro allontanandosi fino a 15 blocchi dal punto di spawn, mentre di notte torna dentro la tenda.
+Grazie ai suoi stivali è in grado di risalire la neve polverosa e camminarci sopra.
 
 ### Dialoghi
 
