@@ -1,6 +1,10 @@
 La mod aggiunge diversi comandi, utili per debuggare le sue funzioni o alternativi 
 a comandi vanilla con compatibilità aggiunta per funzionalità della mod.
 
+### Gmaster
+
+Todo
+
 
 ### Glocate
 
