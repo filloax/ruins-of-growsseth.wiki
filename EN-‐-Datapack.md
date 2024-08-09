@@ -45,6 +45,7 @@ The events can be one of the following, at the time of writing (May 27, 2024):
 | **playerArriveSoon** | Player arrives within 10 seconds of the last greeting (priority). |                 |
 | **playerLeaveSoon**  | Player leaves range after a **playerArriveSoon**.                |                 |
 | **playerArriveLongTime** | Player arrives over 6 hours (in-game time) from the last greeting (priority). |         |
+| **playerArriveNewLocation** | Player arrives for the first time to a new tent. |         |
 | **tickNearPlayer**   | Trigger as soon as the player is near the NPC, even if already greeted. |            |
 | **hitByPlayer**      | After being hit by the player.                                    |                 |
 | **lowHealth**        | When health falls below a certain amount.                         |                 |
