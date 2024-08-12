@@ -10,7 +10,7 @@ Todo
 
 `/glocate structure <structure> [timeout] [notify=true]`
 
-Simile a `/locate structure <structuer>`, ma permette di impostare un timeout in secondi dopo
+Simile a `/locate structure <structure>`, ma permette di impostare un timeout in secondi dopo
 il quale la ricerca sarà interrotta. Inoltre, esegue in parallelo al server, senza bloccarlo come
 `/locate`. Se `notify` è impostato, allora verranno scritti in chat aggiornamenti sul progresso.
 
