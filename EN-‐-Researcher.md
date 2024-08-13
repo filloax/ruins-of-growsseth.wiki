@@ -33,13 +33,13 @@ The Researcher is the only Entity added by the mod and serves as the central poi
 
 Numerous interactions are possible, which are explained below.
 
-It can be found in the [researcher’s tent](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Strutture#la-tenda-del-ricercatore), along with its faithful donkey.
+It can be found in the [researcher’s tent](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Structures#researchers-tent), along with its faithful donkey.
 
-By default (based on the [**singleResearcher**](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Configurazione) setting), all Researchers in the game world share the same memory, representing the idea of the same character moving around.
+By default (based on the [**singleResearcher**](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Config) setting), all Researchers in the game world share the same memory, representing the idea of the same character moving around.
 
 ## Trades
 
-Like normal Villagers, the Researcher offers items for emeralds if interacted with. His trades are different for each player and depend on various [mod settings](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Configurazione).
+Like normal Villagers, the Researcher offers items for emeralds if interacted with. His trades are different for each player and depend on various [mod settings](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Config).
 
 The trading mode also affects the progress of the researcher's quest and, by extension, the mod. The modes are as follows:
 
@@ -50,7 +50,7 @@ The trading mode also affects the progress of the researcher's quest and, by ext
 | **Progress (Growsseth)**  | ✔️    | Like Progress, but with a fixed order similar to the Cydonia series. Activated only in Growsseth world mode.                                                                                                  |
 | **Gamemaster**            | ✔️    | Trades and the quest are controlled by the Gamemaster.                                                                                                                                                        |
 
-The mentioned quest is the story of the mod and will activate as the player discovers structures. For more info, go to the [spoiler page](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Ricercatore-(spoiler)).
+The mentioned quest is the story of the mod and will activate as the player discovers structures. For more info, go to the [spoiler page](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Researcher-(spoilers)).
 
 How the configuration impacts the modes is as follows, in order of priority:
 
@@ -61,7 +61,7 @@ How the configuration impacts the modes is as follows, in order of priority:
 
 If a player "borrows" his donkey, prices will increase until it is returned. If his work tools (lectern and table) are damaged, he will refuse to trade until they are rebuilt.
 
-This functionality can be modified via [datapack](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Datapack).
+This functionality can be modified via [datapack](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Datapack).
 
 ## Behavior
 
@@ -74,7 +74,7 @@ The main feature of the researcher is his ability to respond to many triggers wi
 <details>
 <summary>Dialogues</summary>
 
-The researcher has numerous dialogues for various situations, called *events*. For a complete list of events, you can go to the [datapack page](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Datapack).
+The researcher has numerous dialogues for various situations, called *events*. For a complete list of events, you can go to the [datapack page](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Datapack).
 
 The researcher will greet a player upon arrival and departure, differently depending on the time and the time since the last encounter. He might find it annoying if approached too often. He will also react to fights, death, and some interactions with the donkey. Obviously, progress in the story will also be indicated by special dialogues.
 
@@ -110,7 +110,7 @@ If a nametag is used on him, the name displayed in dialogues will be changed, an
 
 </details>
 
-This functionality can be modified via [datapack](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Datapack).
+This functionality can be modified via [datapack](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Datapack).
 
 </details>
 
@@ -125,7 +125,7 @@ Each time a player returns to a Researcher after discovering a new structure, th
 
 *Currently only works in single Researcher mode.*
 
-This functionality can be modified via [datapack](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Datapack).
+This functionality can be modified via [datapack](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Datapack).
 
 </details>
 
@@ -200,9 +200,9 @@ If in trouble, he uses the following items while slowing down, in order of prior
 <summary>Drops</summary>
 
 When killed, he drops 25 experience points (5 more than a ravager, half of a Wither) and drops the undamaged dagger with the added Smite V enchantment*.
-If the single researcher option is active, once killed, he will disappear from the world forever (or at least until the [`/greset`](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Comandi-mod#greset) command is used).
+If the single researcher option is active, once killed, he will disappear from the world forever (or at least until the [`/greset`](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Mod-commands#greset) command is used).
 
-*\*Why doesn't he have it when he possesses it? He could defeat 3 withers alone, that's why.*
+*\*Why doesn't he have it when he is holding it? He could defeat 3 withers by himself, that's why.*
 
 </details>
 
