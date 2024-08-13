@@ -6,12 +6,10 @@ La mod come detto nella pagina è in **beta**, ma è perlopiù completa per le f
 - Opzioni per rendere i vari testi "indipendenti" da Growsseth di flavor e più vicini a Minecraft base
 - Reworkare alcuni testi delle strutture per essere fruibili in modo propriamente autonomo senza rimandi al sito/run originale
 - Migliore gestione di molteplici Entity Ricercatore nel mondo (teletrasporto tra tende con animazione)
-- Icone strutture sull'item mappa nell'inventario
 - Altri trigger di dialoghi per il Ricercatore
 - Migliorare il comportamento multiplayer
-- Altri advancement (esplorazione di tutte le strutture)
 
-I dischi del [Coro di Mammonk](https://www.youtube.com/@IlCoroDiMammonk) non sono ancora tutti disponibili mentre ultimiamo le ultime modifiche, ma saranno disponibili in una delle prime patch dopo il lancio della Beta.
+Il disco Ancora Qui del [Coro di Mammonk](https://www.youtube.com/@IlCoroDiMammonk) non è ancora disponibile, ma dovrebbe diventarlo in futuro.
 
 ### Problemi noti
 
