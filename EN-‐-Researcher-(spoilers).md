@@ -35,7 +35,7 @@ After a quick Soulsian exit (read: any of chunk de-loading and reloading, world 
 
 After one day and another reload (or the same conditions as above), the Researcher will leave, taking the tent with him but leaving a chest with final gifts.
 
-After the quest ends, the Researcher will no longer be found in the world (except for the command [`/greset`](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Comandi-mod#greset)).
+After the quest ends, the Researcher will no longer be found in the world (except for the command [`/greset`](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Mod-commands#greset)).
 
 </details>
 
