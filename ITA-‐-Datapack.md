@@ -77,11 +77,11 @@ Gli eventi possono essere uno tra i seguenti, al momento della scrittura (27 mag
 
 Il seguente evento è spoiler sulla quest del ricercatore:
 <details>
-  <summary>Spoiler warning</summary>
+  <summary>Mostra spoiler</summary>
 
 | Evento                        | Descrizione                                                                           |
 | :---------------------------- | :------------------------------------------------------------------------------------ |
-| **borrowDonkeyHealed**              | Asino preso in prestito dopo aver curato il ricercatore alla fine della quest.
+| **borrowDonkeyHealed**        | Asino preso in prestito dopo aver curato il ricercatore alla fine della quest.        |
 </details>
 
 #### Evento Shared
