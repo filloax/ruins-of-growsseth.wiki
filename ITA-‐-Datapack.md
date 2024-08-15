@@ -75,6 +75,15 @@ Gli eventi possono essere uno tra i seguenti, al momento della scrittura (27 mag
 | **killPlayer**                | Quando uccide il giocatore che lo ha aggredito.                                  |           |
 | **playerArriveAfterKilled**   | Come playerArrive, ma solo una volta all'arrivo di un giocatore che ha ucciso.   |           |
 
+Il seguente evento è spoiler sulla quest del ricercatore:
+<details>
+  <summary>Spoiler warning</summary>
+
+| Evento                        | Descrizione                                                                           |
+| :---------------------------- | :------------------------------------------------------------------------------------ |
+| **borrowDonkeyHealed**              | Asino preso in prestito dopo aver curato il ricercatore alla fine della quest.
+</details>
+
 #### Evento Shared
 
 `shared` è speciale, e contiene dialoghi che possono essere riutilizzati nell'elenco dei dialoghi degli eventi in questo modo:
