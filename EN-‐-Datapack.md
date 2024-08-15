@@ -71,6 +71,15 @@ The events can be one of the following, at the time of writing (May 27, 2024):
 | **killPlayer**               | When it kills the player who attacked it.                                        |           |
 | **playerArriveAfterKilled**  | Like **playerArrive**, but only once upon arrival of a player who killed it.     |           |
 
+The following event contains spoilers about the researcher's quest:
+<details>
+  <summary>Show spoiler</summary>
+
+| Evento                        | Descrizione                                                                           |
+| :---------------------------- | :------------------------------------------------------------------------------------ |
+| **borrowDonkeyHealed**        | Donkey borrowed after curing the researcher at the end of the quest.                  |
+</details>
+
 #### Shared Event
 
 `shared` is special and contains dialogues that can be reused in the dialogue event lists in this way:
