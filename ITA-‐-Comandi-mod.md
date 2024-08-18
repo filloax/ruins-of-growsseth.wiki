@@ -19,7 +19,11 @@ il quale la ricerca sarà interrotta. Inoltre, esegue in parallelo al server, se
 Come sopra, ma permette di specificare un ID per un pezzo di jigsaw da cercare. Per esempio, se si cerca
 un villaggio del deserto contenente una casa del golem, si scriverà:
 
-`/glocate jigsawStructure minecraft:village_desert growsseth:village/desert/desert_golem_house`
+  `/glocate jigsawStructure minecraft:village_desert growsseth:village/desert/desert_golem_house`
+
+`/glocate stop`
+
+Ferma esecuzioni in corso di *glocate*, nello specifico tutte quelle lanciate dal giocatore che esegue il comando.
 
 ### Gplace
 
