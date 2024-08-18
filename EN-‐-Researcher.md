@@ -35,7 +35,7 @@ Numerous interactions are possible, which are explained below.
 
 It can be found in the [researcher’s tent](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Structures#researchers-tent), along with its faithful donkey.
 
-By default (based on the [**singleResearcher**](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Config) setting), all Researchers in the game world share the same memory, representing the idea of the same character moving around.
+By default (based on the [**singleResearcher**](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Config) setting), all Researchers in the game world share the same memory for dialogues and other progress, with the idea that they represent the same character moving around.
 
 ## Trades
 
@@ -47,7 +47,7 @@ The trading mode also affects the progress of the researcher's quest and, by ext
 | :------------------------ | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **Progress** *(default)*  | ✔️    | The researcher sells one map at a time, and new maps are unlocked for each new structure found. A random selection of extra items is sold based on discovered structures.                                    |
 | **Random**                | ❌    | The researcher sells a fixed (configurable) number of maps for randomly chosen structures, plus a fixed (configurable) number of random extra items. Each instance of the researcher sells different items.  |
-| **Progress (Growsseth)**  | ✔️    | Like Progress, but with a fixed order similar to the Cydonia series. Activated only in Growsseth world mode.                                                                                                  |
+| **Progress (Growsseth)**  | ✔️    | Like Progress, but with a fixed order similar to the series by Cydonia. Activated only in Growsseth world mode.                                                                                                  |
 | **Gamemaster**            | ✔️    | Trades and the quest are controlled by the Gamemaster.                                                                                                                                                        |
 
 The mentioned quest is the story of the mod and will activate as the player discovers structures. For more info, go to the [spoiler page](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Researcher-(spoilers)).
@@ -61,7 +61,7 @@ How the configuration impacts the modes is as follows, in order of priority:
 
 If a player "borrows" his donkey, prices will increase until it is returned. If his work tools (lectern and table) are damaged, he will refuse to trade until they are rebuilt.
 
-This functionality can be modified via [datapack](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Datapack).
+Available trades can be modified via [datapack](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Datapack).
 
 ## Behavior
 
@@ -110,7 +110,7 @@ If a nametag is used on him, the name displayed in dialogues will be changed, an
 
 </details>
 
-This functionality can be modified via [datapack](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Datapack).
+Dialogue logic and text can be modified via [datapack](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Datapack).
 
 </details>
 
@@ -121,7 +121,7 @@ The researcher will have more to say about discovered structures.
 <details>
 <summary>Journal</summary>
 
-Each time a player returns to a Researcher after discovering a new structure, the Researcher will leave a book with text about it on his lectern.
+Each time a player returns to a Researcher after discovering a new structure, the Researcher will leave a book about it on his lectern.
 
 *Currently only works in single Researcher mode.*
 
@@ -143,13 +143,13 @@ If the player is in creative mode, the world difficulty is peaceful, or the immo
 He is hostile, in order, to:
 
 - Players who made him angry
-- The last mob that attacked him *(if the setting allowing interaction with mobs is active)*
+- The last mob that attacked him *(if the config setting allowing interaction with mobs is active)*
 - Mobs of certain categories *(Zombies, skeletons, and all types of raiders + vex)* targeting him
-- Mobs of the above categories EVEN IF they are not targeting him within 10 blocks of him *(if a specific setting is active)*
+- Mobs of the above categories EVEN IF they are not targeting him within 10 blocks of him *(configurable)*
 
 When aggressive, he will refuse trades or name tags and will have limited dialogues.
 
-If aggressive and hit by an arrow within a 90-degree cone in front of him, he will parry it.
+If aggressive and hit by an arrow within a 90° cone in front of him, he will parry it.
 
 </details>
 
@@ -162,7 +162,7 @@ He has the following unique effects:
 
 - Serenity: active when not aggressive, takes 1 point of damage from any source *(except void, /kill command, and players in creative mode)*;
 - Fighting Spirit: active when aggressive, takes 35% less damage from any source *(to balance magical damage, applied before any other calculation and bypassed by void damage and /kill command)*;
-- Justice: when fighting mobs or being cheesed, he regenerates one heart per second *(various levels exist that function like regeneration)*.
+- Justice: when fighting mobs or being cheesed, he regenerates one heart per second *(various levels exist similar to regeneration)*.
 
 </details>
 
@@ -202,7 +202,7 @@ If in trouble, he uses the following items while slowing down, in order of prior
 When killed, he drops 25 experience points (5 more than a ravager, half of a Wither) and drops the undamaged dagger with the added Smite V enchantment*.
 If the single researcher option is active, once killed, he will disappear from the world forever (or at least until the [`/greset`](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Mod-commands#greset) command is used).
 
-*\*Why doesn't he have it when he is holding it? He could defeat 3 withers by himself, that's why.*
+*\*Why doesn't he have this echnantment when he is holding it? He could defeat 3 withers by himself, that's why.*
 
 </details>
 
@@ -211,12 +211,12 @@ If the single researcher option is active, once killed, he will disappear from t
 <details>
 <summary>Attributes and Parameters</summary>
 
-- 40 maximum health points (20 hearts)
+- 40 maximum hit points (20 hearts)
 - 10 armor points and 0 toughness points
 - 0.6 movement speed when roaming and returning to the tent (normal villagers have 0.5)
 - 0.7 movement speed when aggressive, which increases by 30% for 3 seconds each time he takes damage
 - 20 blocks of follow range (beyond which he stops chasing hostile mobs)
-- 13 base attack points (plus the dagger's damage)
+- 13 base damage (plus the dagger's damage)
 - 0.7 blocks of initial attack range (for reference: other mobs have 0.828)
 
 </details>
