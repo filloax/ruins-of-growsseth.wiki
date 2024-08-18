@@ -301,7 +301,7 @@ I testi contenuti nelle strutture e in alcune feature della mod (diari del ricer
 
 ### Template Libri
 
-I template libri sono situati nella cartella *data/<minecraft/growsseth/ecc>/growsseth_templates/book/<en_us/it_it>/*. I template possono essere piazzati in sottocartelle, e le cartelle *researcher_diary* e *structures* sono usate in modo speciale dalla mod. 
+I template libri sono situati nella cartella *data/<minecraft/growsseth/ecc>/growsseth_templates/book/<en_us/it_it>/*. I template possono essere piazzati in sottocartelle, e le cartelle *researcher_diary* e *structures* sono usate in modo speciale dalla mod.
 
 In generale un template può essere collaudato con il comando `/booktemplate @p <ID>`, dove <ID> dipende al percorso. Per esempio, un template collocato in *data/growsseth/growsseth_templates/book/en_us/researcher_diary/golem_house.json* può essere ottenuto con `/booktemplate @p growsseth:researcher_diary/golem_house`. Si può usare anche `/booktemplate list` per ottenere un elenco dei template disponibili.
 
@@ -339,4 +339,6 @@ Un file libro ha il formato seguente:
 
 ### Template Cartelli
 
-todo
+I template cartelli sono situati nella cartella *data/<minecraft/growsseth/ecc>/growsseth_templates/sign/<en_us/it_it>/*.
+
+continua...
