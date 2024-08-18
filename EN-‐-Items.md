@@ -4,9 +4,9 @@ The mod includes various items, which can be found in various structures or (if 
 
 From left to right in the screenshot, they are:
 
-### Pot Shards
+### Pot Sherds
 
-Found in the suspicious sand of marine structures (church and Conduit ruins), they allow you to craft pots with the corresponding image.
+Found in the suspicious sand/gravel of marine structures (church and Conduit ruins), they allow you to craft pots with the corresponding image.
 
 ### Music Discs
 
@@ -32,27 +32,27 @@ The various music discs of the mod. They are like vanilla discs, but holding Shi
 
 ### Forging Template
 
-Found in the forge and the wizard's tower, it allows you to have the Growsseth symbol on your armor.
+Found in the Abandoned Forge and the Enchanter's Tower, it allows to have the Growsseth armor trim.
 
 ### Banner Pattern
 
-Allows you to have the kingdom's symbol on your banners. Obtainable only through trade with the researcher.
+Allows you to have Growsseth's symbol on your banners. Obtainable only through trade with the researcher.
 
 ### Spoiler Items
 
 <details>
 <summary>Show spoilers</summary>
 
-- Killing the researcher allows you to obtain his dagger, which has 5 attack points (2 less than a diamond sword), 2.5 attack speed points (0.9 points more than a sword), but reduces the weapon's range by half a block compared to normal, making it a high DPS weapon but difficult to use. It behaves like a sword but does not sweep (and therefore Sweeping Edge cannot be applied) and Knockback cannot be applied either. On the other hand, it supports the new 1.21 enchantment Breach (which is not yet obtainable in-game).
+- Killing the researcher allows you to obtain his dagger, which has 5 damage (2 less than a diamond sword), 2.5 attack speed (0.9 points more than a sword), but reduces the weapon's range by half a block compared to normal, making it a high DPS weapon but difficult to use. It behaves like a sword but does not sweep, also blocking Sweeping Edge enchantment and Knockback. On the other hand, it supports the new 1.21 enchantment Breach.
 
-- Completing the researcher’s quest allows you to obtain (when he leaves) a goat horn with the famous sound "Researchers' Call" (also called "Magic Binobinooo"), which has no particular effect but is nice. The sound effect was made by Simone Russo.
+- Completing the researcher’s quest allows you to obtain a goat horn with the a special sound effect (credits to Simone Russo). It has no other additional effects.
 </details>
 
 ## Loot in Vanilla Structures
 
 If the appropriate setting is enabled (category "misc"), the mod items will also spawn in vanilla structures:
-- Shards: Suspicious sand and gravel in underwater structures;
-- Discs Missiva nell'ombra and Abbandonati in ancient cities;
+- Sherds: Suspicious sand and gravel in underwater structures;
+-  Missiva nell'ombra and Abbandonati discs in ancient cities;
 - Other discs in structures where vanilla ones spawn, such as dungeons, mansions, and fortresses;
 - "Ballata del Respawn" disc fragments in End Cities;
 - Forging template: Ancient cities (for the material);
