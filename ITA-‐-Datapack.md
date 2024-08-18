@@ -299,8 +299,6 @@ ID icone di mappa di Growsseth, usati per `overrideMapIcon` nelle mappe.
 
 I testi contenuti nelle strutture e in alcune feature della mod (diari del ricercatore, alcuni scambi) sono anche essi configurati tramite datapack, principalmente per modificarli con più semplicità e permettere la localizzazione in più lingue in testi che altrimenti sarebbero fissi in quanto codificati nelle strutture.
 
-Al momento sono solo presenti template dei libri, ma sono pianificati anche template per i cartelli.
-
 ### Template Libri
 
 I template libri sono situati nella cartella *data/<minecraft/growsseth/ecc>/growsseth_templates/book/<en_us/it_it>/*. I template possono essere piazzati in sottocartelle, e le cartelle *researcher_diary* e *structures* sono usate in modo speciale dalla mod. 
@@ -338,3 +336,7 @@ Un file libro ha il formato seguente:
     ]
 }
 ```
+
+### Template Cartelli
+
+todo
