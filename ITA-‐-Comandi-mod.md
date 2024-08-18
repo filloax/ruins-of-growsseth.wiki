@@ -9,7 +9,7 @@ Permette a admin di un server di configurare la [modalità Gamemaster](https://g
 
   Scrive in console questo messaggio di aiuto
   
-  > Permette di configurare il server per connettersi ad una console gamemaster di Ruins of Growsseth e abilitare la §5modalità gamemaster.
+  > Permette di configurare il server per connettersi ad una console gamemaster di Ruins of Growsseth e abilitare la *modalità gamemaster*.
   > **Assicurati di connettersi solo a fonti fidate, perché potranno eseguire comandi a distanza e altro!**
   > Per maggiori informazioni, guarda le guide della console gamemaster, e la wiki (anche in italiano) a [indirizzo]
 
