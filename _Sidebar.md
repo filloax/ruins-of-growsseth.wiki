@@ -1,6 +1,7 @@
 ## [Home](https://github.com/filloax/ruins-of-growsseth/wiki/Home)
 
 ## EN:
+* [Beta - Known Issues - TODO](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Beta---Known-Issues---TODO)
 * [Mod Structures](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Structures)
 * [Researcher](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Researcher)
   * [Researcher (spoilers)](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Researcher-(spoilers))
