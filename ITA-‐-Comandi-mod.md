@@ -3,27 +3,50 @@ a comandi vanilla con compatibilità aggiunta per funzionalità della mod.
 
 ### Gmaster
 
-Todo
+Permette a admin di un server di configurare la [modalità Gamemaster](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Modalit%C3%A0-Gamemaster), come alternativa al menu di configurazione della mod.
 
+- `/gmaster help`
+
+  Scrive in console questo messaggio di aiuto
+  
+  > Permette di configurare il server per connettersi ad una console gamemaster di Ruins of Growsseth e abilitare la §5modalità gamemaster.
+  > **Assicurati di connettersi solo a fonti fidate, perché potranno eseguire comandi a distanza e altro!**
+  > Per maggiori informazioni, guarda le guide della console gamemaster, e la wiki (anche in italiano) a [indirizzo]
+
+- `/gmaster status`
+
+  Mostra lo stato (attivo/disattivato) della modalità Gamemaster, l'URL a cui si connette, e l'orario dell'ultima comunicazione con il server.
+
+- `/gmaster reload`
+
+  Ricarica i dati se la modalità Gamemaster è attiva, precedentemente `/reloadremote`.
+
+- `/gmaster enable|disable`
+
+  Attiva e disattiva la modalità Gamemaster.
+
+- `/gmaster url <url>`
+
+  Imposta l'indirizzo a cui la mod si connetterà per la modalità Gamemaster.
 
 ### Glocate
 
-`/glocate structure <structure> [timeout] [notify=true]`
+- `/glocate structure <structure> [timeout] [notify=true]`
 
-Simile a `/locate structure <structure>`, ma permette di impostare un timeout in secondi dopo
-il quale la ricerca sarà interrotta. Inoltre, esegue in parallelo al server, senza bloccarlo come
-`/locate`. Se `notify` è impostato, allora verranno scritti in chat aggiornamenti sul progresso.
+  Simile a `/locate structure <structure>`, ma permette di impostare un timeout in secondi dopo
+  il quale la ricerca sarà interrotta. Inoltre, esegue in parallelo al server, senza bloccarlo come
+  `/locate`. Se `notify` è impostato, allora verranno scritti in chat aggiornamenti sul progresso.
 
-`/glocate jigsawStructure <structure> <jigsawId> [timeout] [notify=true]`
+- `/glocate jigsawStructure <structure> <jigsawId> [timeout] [notify=true]`
 
-Come sopra, ma permette di specificare un ID per un pezzo di jigsaw da cercare. Per esempio, se si cerca
-un villaggio del deserto contenente una casa del golem, si scriverà:
+  Come sopra, ma permette di specificare un ID per un pezzo di jigsaw da cercare. Per esempio, se si cerca
+  un villaggio del deserto contenente una casa del golem, si scriverà:
 
   `/glocate jigsawStructure minecraft:village_desert growsseth:village/desert/desert_golem_house`
 
-`/glocate stop`
+- `/glocate stop`
 
-Ferma esecuzioni in corso di *glocate*, nello specifico tutte quelle lanciate dal giocatore che esegue il comando.
+  Ferma esecuzioni in corso di *glocate*, nello specifico tutte quelle lanciate dal giocatore che esegue il comando.
 
 ### Gplace
 
@@ -38,13 +61,13 @@ Se usato su strutture non della mod, questo comando sarà uguale a `/place`.
 
 ## Booktemplate
 
-`/booktemplate @p idlibro`
+- `/booktemplate @p idlibro`
 
-Fornisce al giocatore specificato un libro contenente il [template libro](./ITA---Datapack.md) specificato.
+  Fornisce al giocatore specificato un libro contenente il [template libro](./ITA---Datapack.md) specificato.
 
-`/booktemplate list`
+- `/booktemplate list`
 
-Elenca gli ID di tutti i template libro disponibili.
+  Elenca gli ID di tutti i template libro disponibili.
 
 ## Givestructmap
 
@@ -61,12 +84,6 @@ Se c'è un Ricercatore entro 25 blocchi, gli fa piazzare un diario sul leggio co
 contenuto specificato, le cui pagine sono separate dalla stringa '==='. Usa contenuto e titolo default
 se non specificati.
 
-## Reloadremote
-
-`/reloadremote`
-
-Se la modalità GM è attiva e si è connessi a un Gamemaster, ricarica i dati dal server Gamemaster manualmente.
-
 ## Greset
 
 `/greset researcher|structures|all`
@@ -81,27 +98,26 @@ Resetta dati della mod. Se passato *researcher*, resetta tutti i dati permanenti
 <details>
 <summary>Spoiler</summary>
 
-`/gquest <ent @e|researcher> info`
+- `/gquest <ent @e|researcher> info`
 
-Mostra dati e progresso attuale della quest finale del ricercatore. 
+  Mostra dati e progresso attuale della quest finale del ricercatore. 
 
-`researcher` usa il ricercatore più vicino come abbreviazione di '@e[type=growsseth:researcher,limit=1,sort=nearest]`.
+- `researcher` usa il ricercatore più vicino come abbreviazione di '@e[type=growsseth:researcher,limit=1,sort=nearest]`.
 
-`/gquest <ent @e|researcher> stage <stageId>`
+  `/gquest <ent @e|researcher> stage <stageId>`
 
-Porta la quest allo stage specificato, possibilmente saltando delle fasi. Le possibilità sono:
+  Porta la quest allo stage specificato, possibilmente saltando delle fasi. Le possibilità sono:
 
-| Stage quest ricercatore |
-| :---------------------- |
-| start |
-| zombie |
-| healed |
-| wait |
-| home |
-| ending |
+  | Stage quest ricercatore |
+  | :---------------------- |
+  | start |
+  | zombie |
+  | healed |
+  | wait |
+  | home |
+  | ending |
 
+- `/gquest <ent @e|researcher> back`
+
+  Riporta la quest allo stage precedente.
 </details>
-
-`/gquest <ent @e|researcher> back`
-
-Riporta la quest allo stage precedente.
