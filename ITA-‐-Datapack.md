@@ -319,7 +319,7 @@ Un file libro ha il formato seguente:
         // Testo semplice
         "Ciao, questa è una pagina\nCosì sono andato a capo!",
         
-        // Testo complesso, usa il formato testo JSON di mc: 
+        // Testo complesso, usa il formato testo JSON di MC:
         // https://minecraft.wiki/w/Raw_JSON_text_format
         {
             "type": "component",
@@ -339,6 +339,39 @@ Un file libro ha il formato seguente:
 
 ### Template Cartelli
 
-I template cartelli sono situati nella cartella *data/<minecraft/growsseth/ecc>/growsseth_templates/sign/<en_us/it_it>/*.
+I template cartelli sono situati nella cartella *data/<minecraft/growsseth/ecc>/growsseth_templates/sign/<en_us/it_it>/*. Sono supportati sia i cartelli normali che le insegne.
 
-continua...
+Per impostare un template in un cartello di una struttura bisogna mettere **%TEMPLATE%** (è diverso dai libri per starci nelle insegne) nella prima riga della faccia o delle facce in cui lo si vuole inserire, e l'id nelle righe seguenti (se su più righe vengono concatenate).
+
+L'ordine di lettura dell'id va dalla seconda alla quarta riga, quindi, per esempio, un cartello con le seguenti righe sul retro:
+```
+"%TEMPLATE%"
+""
+"church_"
+"1"
+```
+caricherà il template "church_1" sul retro del cartello quando la struttura verrà generata.
+
+I template hanno il formato seguente:
+
+```jsonc
+{
+    "entries": [
+        // Testo semplice
+        "Prova 1",
+        // Riga vuota
+        "",
+        // Testo complesso, come per i libri usa il formato testo JSON di MC:
+        {
+            "type": "component",
+            "content": {"font":"minecraft:alt", "text":"Enchantese"}
+        }
+        // La riga restante rimarrà vuota
+    ],
+    "glowing": true,    // Se presente, la faccia del cartello avrà l'effetto di bioluminescenza
+    "color": "red"      // Il colore del testo nella faccia del cartello, i colori disponibili sono:
+                        // "white", "orange", "magenta", "light_blue", "yellow", "lime", "pink", "gray", "light_gray", "cyan", "purple", "blue", "brown", "green", "red", "black"
+}
+```
+
+Nota: se si vuole rendere i cartelli non modificabili bisognerà incerarli ingame a mano prima di salvare la struttura.
