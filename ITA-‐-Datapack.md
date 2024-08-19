@@ -369,7 +369,7 @@ I template hanno il formato seguente:
         // La riga restante rimarrà vuota
     ],
     "glowing": true,    // Se presente, la faccia del cartello avrà l'effetto di bioluminescenza
-    "color": "red"      // Il colore del testo nella faccia del cartello, i colori disponibili sono:
+    "color": "red"      // Il colore del testo nella faccia del cartello (se assente sarà nero), i colori disponibili sono:
                         // "white", "orange", "magenta", "light_blue", "yellow", "lime", "pink", "gray", "light_gray", "cyan", "purple", "blue", "brown", "green", "red", "black"
 }
 ```
