@@ -332,3 +332,44 @@ A book file has the following format:
     ]
 }
 ```
+
+###Sign Templates
+
+The sign templates are located in the folder data/<minecraft/growsseth/etc>/growsseth_templates/sign/<en_us/it_it>/. Both regular signs and signboards are supported.
+
+To set a template on a sign within a structure, place %TEMPLATE% (this is different from books to fit on signboards) on the first line of the face or faces where you want to insert it, and the ID on the following lines (if the ID spans multiple lines, they are concatenated to form the complete ID).
+
+The ID is read from the second to the fourth line. For example, a sign with the following lines on the back:
+
+```
+"%TEMPLATE%"
+""
+"church_"
+"1"
+```
+
+will load the template "church_1" on the back of the sign when the structure is generated.
+
+The templates have the following format:
+
+```jsonc
+{
+    "entries": [
+        // Simple text
+        "Test 1",
+        // Blank line
+        "",
+        // Complex text, as with books, uses MC's JSON text format:
+        {
+            "type": "component",
+            "content": {"font":"minecraft:alt", "text":"Enchantese"}
+        }
+        // The remaining line will stay blank
+    ],
+    "glowing": true,    // If present, the sign face will have a glowing effect
+    "color": "red"      // The color of the text on the sign face (if absent, it will be black). The available colors are:
+                        // "white", "orange", "magenta", "light_blue", "yellow", "lime", "pink", "gray", "light_gray", "cyan", "purple", "blue", "brown", "green", "red", "black"
+}
+```
+
+Note: If you want to make the signs unmodifiable, you must wax them in-game before saving the structure.
