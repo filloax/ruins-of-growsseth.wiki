@@ -337,7 +337,7 @@ A book file has the following format:
 
 The sign templates are located in the folder data/<minecraft/growsseth/etc>/growsseth_templates/sign/<en_us/it_it>/. Both regular signs and signboards are supported.
 
-To set a template on a sign within a structure, place **%TEMPLATE%** (this is different from books to fit on signboards) on the first line of the face or faces where you want to insert it, and the ID on the following lines (if the ID spans multiple lines, they are concatenated to form the complete ID).
+To set a template on a sign within a structure, write **%TEMPLATE%** (this is different from books to fit on signboards) on the first line of the face or faces where you want to insert it, and the ID on the following lines (if the ID spans multiple lines, they are concatenated to form the complete ID).
 
 The ID is read from the second to the fourth line. For example, a sign with the following lines on the back:
 
@@ -362,7 +362,7 @@ The templates have the following format:
         // Complex text, as with books, uses MC's JSON text format:
         {
             "type": "component",
-            "content": {"font":"minecraft:alt", "text":"Enchantese"}
+            "content": {"font":"minecraft:alt", "text":"Enchant language"}
         }
         // The remaining line will stay blank
     ],
@@ -372,4 +372,4 @@ The templates have the following format:
 }
 ```
 
-Note: If you want to make the signs unmodifiable, you must wax them in-game before saving the structure.
+Note: If you want to make the signs uneditable, you must wax them in-game before saving the structure.
