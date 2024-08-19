@@ -333,7 +333,7 @@ A book file has the following format:
 }
 ```
 
-###Sign Templates
+### Sign Templates
 
 The sign templates are located in the folder data/<minecraft/growsseth/etc>/growsseth_templates/sign/<en_us/it_it>/. Both regular signs and signboards are supported.
 
