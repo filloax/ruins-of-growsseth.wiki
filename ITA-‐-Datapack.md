@@ -341,7 +341,7 @@ Un file libro ha il formato seguente:
 
 I template cartelli sono situati nella cartella *data/<minecraft/growsseth/ecc>/growsseth_templates/sign/<en_us/it_it>/*. Sono supportati sia i cartelli normali che le insegne.
 
-Per impostare un template in un cartello di una struttura bisogna mettere **%TEMPLATE%** (è diverso dai libri per starci nelle insegne) nella prima riga della faccia o delle facce in cui lo si vuole inserire, e l'id nelle righe seguenti (se su più righe vengono concatenate).
+Per impostare un template in un cartello di una struttura bisogna mettere **%TEMPLATE%** (è diverso dai libri per starci nelle insegne) nella prima riga della faccia o delle facce in cui lo si vuole inserire, e l'id nelle righe seguenti (se su più righe vengono concatenate per formare l'id completo).
 
 L'ordine di lettura dell'id va dalla seconda alla quarta riga, quindi, per esempio, un cartello con le seguenti righe sul retro:
 ```
