@@ -1,4 +1,4 @@
-Here is an explanation on how to set up the JSON data format for the mod that is sent via the gamemaster mode.
+Here is an explanation on how to set up the JSON data format for the mod that is sent via the [gamemaster mode](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Gamemaster-Mode).
 
 When web synchronization is active and configured, the mod requests a JSON file from the set endpoint every so often (or manually with the /reloadremote command) in the following format (updated to version 2 of the API).
 
