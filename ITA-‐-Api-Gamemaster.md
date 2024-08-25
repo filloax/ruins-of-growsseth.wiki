@@ -122,3 +122,5 @@ Quando la sincronizzazione web (cioè la [modalità gamemaster](https://github.c
     }
 ]
 ```
+
+Nota: quando il JSON fa riferimento alla "documentazione" si riferisce alle [guide](https://github.com/filloax/ruins-of-growsseth/tree/dev/1.21.0/tools/egobalego-at-home/templates/content/it_it) della webapp Egobalego at Home.
