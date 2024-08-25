@@ -202,7 +202,7 @@ If in trouble, he uses the following items while slowing down, in order of prior
 When killed, he drops 25 experience points (5 more than a ravager, half of a Wither) and drops the undamaged dagger with the added Smite V enchantment*.
 If the single researcher option is active, once killed, he will disappear from the world forever (or at least until the [`/greset`](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Mod-commands#greset) command is used).
 
-*\*Why doesn't he have this echnantment when he is holding it? He could defeat 3 withers by himself, that's why.*
+*\*Why doesn't he have this enchantment when he is holding it? He could defeat 3 withers by himself, that's why.*
 
 </details>
 
