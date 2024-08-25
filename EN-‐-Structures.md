@@ -52,7 +52,7 @@ Created by Reivaxelain.
 
 <details>
 <summary>Loot</summary>
-1-2 mushroom stews, 2-3 bowls, 4-9 brown mushrooms, 4-9 red mushrooms, 3-6 raw iron, 3-6 raw copper, chance for the disc "Sega di Niente" or a fragment for the disc "Ballata del Respawn."
+1-2 mushroom stews, 2-3 bowls, 4-9 brown mushrooms, 4-9 red mushrooms, 3-6 raw iron, 3-6 raw copper, chance for the disc "Sega di Niente" or a fragment for the disc "Ballata del Respawn".
 </details>
 
 <br><br>
@@ -91,7 +91,7 @@ Normal houses: 1 pair of shears, 18 iron ingots, 3-8 pumpkin seeds, 1-4 pumpkin 
 
 Zombie houses: 0-1 pair of shears, 2-6 iron ingots, 0-3 pumpkin seeds.
 
-In both versions: chance for the disc "Elogio a Padre Mammonk" or a fragment for the disc "Ballata del Respawn"
+In both versions: chance for the disc "Elogio a Padre Mammonk" or a fragment for the disc "Ballata del Respawn".
 </details>
 
 <br><br>
@@ -119,7 +119,7 @@ Created by Reivaxelain.
 <summary>Loot</summary>
 Chests along the ascent (there are 2): 1 book with random enchantments between levels 20 and 30, 0-2 experience bottles, 1-5 books, 6-15 lapis lazuli.
 
-Chest at the top: 2 diamonds (so you can craft the table with obsidian), 1 iron sword with 50 durability and random enchantments between level 30 and 40, 1-5 books, 6-15 lapis lazuli, chance for the disc "Missiva nell'Ombra" or a fragment for the disc "Ballata del Respawn"
+Chest at the top: 2 diamonds (so you can craft the table with obsidian), 1 iron sword with 50 durability and random enchantments between level 30 and 40, 1-5 books, 6-15 lapis lazuli, chance for the disc "Missiva nell'Ombra" or a fragment for the disc "Ballata del Respawn".
 </details>
 
 <br><br>
@@ -152,7 +152,7 @@ Created by Reivaxelain.
 
 <details>
 <summary>Loot</summary>
-1 Growsseth forging schematic (for the smithing table), 2 books with random enchantments between levels 10 and 20 (for the anvil or grindstone), 1-3 iron swords, 10-20 iron ingots, chance for the disc "Abbandonati" or a fragment for the disc "Ballata del Respawn"
+1 Growsseth forging schematic (for the smithing table), 2 books with random enchantments between levels 10 and 20 (for the anvil or grindstone), 1-3 iron swords, 10-20 iron ingots, chance for the disc "Abbandonati" or a fragment for the disc "Ballata del Respawn".
 </details>
 
 <details>
@@ -187,7 +187,7 @@ Created by Reivaxelain.
 
 <details>
 <summary>Loot</summary>
-1-2 Growsseth forging schematics (for the forging bench), 2 books with random level enchantments between 10 and 20 (for the anvil or grindstone), 1-3 iron swords, 10-20 iron ingots, chance for the disc "Abbandonati" or a fragment for the disc "Ballata del Respawn"
+1-2 Growsseth forging schematics (for the forging bench), 2 books with random level enchantments between 10 and 20 (for the anvil or grindstone), 1-3 iron swords, 10-20 iron ingots, chance for the disc "Abbandonati" or a fragment for the disc "Ballata del Respawn".
 </details>
 
 <details>
@@ -218,7 +218,7 @@ House entirely created by Vovalcool, then tweaked into ruins by Reivaxelain.
 
 <details>
 <summary>Loot</summary>
-Chest: 1 flint and steel, 1 shears, 1-3 empty bottles, 4-8 glass blocks, 1-2 candles, 4-8 strings, chance for the "Odi et Amo" disc or a fragment for the disc "Ballata del Respawn"
+Chest: 1 flint and steel, 1 shears, 1-3 empty bottles, 4-8 glass blocks, 1-2 candles, 4-8 strings, chance for the "Odi et Amo" disc or a fragment for the disc "Ballata del Respawn".
 
 Barrels (there are 4): 14-20 honeycombs, 1-3 bottles of honey.
 </details>
@@ -245,7 +245,7 @@ Created by bb01.
 
 <details>
 <summary>Loot</summary>
-Upstairs chests: 3-6 rotten flesh, 2-4 poisonous potatoes, 3-6 cobwebs, 1-3 among the discs variations of "Giorgio", "Binobinooo", and "Ancora Qui", and maybe a fragment for "Ballata del Respawn"
+Upstairs chests: 3-6 rotten flesh, 2-4 poisonous potatoes, 3-6 cobwebs, 1-3 among the discs variations of "Giorgio", "Binobinooo", and "Ancora Qui", and maybe a fragment for "Ballata del Respawn".
 
 Basement chests: 1-2 repeaters, 2-4 redstone torches, 5-7 redstone dusts, 3-5 sticks, 1-3 red wool, 1-3 white wool, 1-3 strings, 5-8 amethyst shards.
 </details>
@@ -312,7 +312,7 @@ Created by Reivaxelain.
 
 <details>
 <summary>Loot</summary>
-Chest: 2-3 mod music discs, 10-20 redstone dust, 1-2 empty maps, 1 compass, 1-3 among the variations of Giorgio, Binobinooo, and Ancora Qui discs, and chance for a fragment for Ballata del Respawn
+Chest: 2-3 mod music discs, 10-20 redstone dust, 1-2 empty maps, 1 compass, 1-3 among the variations of Giorgio, Binobinooo, and Ancora Qui discs, and chance for a fragment for the disc "Ballata del Respawn".
 
 Barrels: 0-10 among water bottles, sandwiches, cooked steaks, and cooked porkchops (only one type of item per barrel).
 </details>
@@ -341,7 +341,7 @@ Created by bb01.
 
 <details>
 <summary>Loot</summary>
-Chests: 1-2 nautilus shells (to foreshadow the conduit), 0-1 fishing rods with random enchantments, 3-4 prismarine blocks (to rebuild the structure), 3-6 prismarine shards, 2-4 sea lanterns, 3-6 prismarine crystals, 1-4 salmon, 1-3 dried kelp blocks, perhaps one of the discs between Caco Caco and Pesci Strani or a fragment for Ballata del Respawn
+Chests: 1-2 nautilus shells (to foreshadow the conduit), 0-1 fishing rods with random enchantments, 3-4 prismarine blocks (to rebuild the structure), 3-6 prismarine shards, 2-4 sea lanterns, 3-6 prismarine crystals, 1-4 salmon, 1-3 dried kelp blocks, perhaps one of the discs between Caco Caco and Pesci Strani or a fragment for the disc "Ballata del Respawn".
 
 In the suspicious gravel: 50% chance to find the mod fragments, or otherwise vanilla sherds, iron axe, emerald, cod, coal, gold nugget.
 </details>
