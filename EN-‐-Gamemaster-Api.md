@@ -124,3 +124,5 @@ When web synchronization is active and configured, the mod requests a JSON file 
     }
 ]
 ```
+
+Note: when the JSON refers to the "documentation", it is referring to the [guides](https://github.com/filloax/ruins-of-growsseth/tree/dev/1.21.0/tools/egobalego-at-home/templates/content/en_us) from the Egobalego at Home webapp.
