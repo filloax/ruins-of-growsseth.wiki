@@ -66,7 +66,7 @@ When web synchronization is active and configured, the mod requests a JSON file 
 
     /* Communication Templates: */
     {
-        // Researcher's dialogue for the next time approached
+        // Researcher's dialogue for the next time he is approached
         "id": "5",
         "type": "dialogue",
         "content": "",          // Dialogue content (use \n to split messages in chat, see documentation for more)
@@ -76,7 +76,7 @@ When web synchronization is active and configured, the mod requests a JSON file 
         // On-screen notification
         "id": "6",
         "type": "toast",
-        "icon": "namespace:item_id",    // OPTIONAL: notification icon (notifications without an icon will have an exclamation mark and blue background)
+        "icon": "namespace:item_id",    // OPTIONAL: notification icon (notifications without an icon will have an exclamation mark as icon and a blue background)
         "title": "",                    // Notification title
         "content": "",                  // Notification body
         "active": false
@@ -95,7 +95,7 @@ When web synchronization is active and configured, the mod requests a JSON file 
         "id": "8",
         "type": "structureBook",
         "structure": "namespace:structure_id",      // The structure for which the book is to be replaced
-        "content": "",          // Book content (see documentation for format)
+        "content": "",          // Book content (see documentation for the format)
         "active": false
     },
 
@@ -104,7 +104,7 @@ When web synchronization is active and configured, the mod requests a JSON file 
         // Actual game commands
         "id": "9",
         "type": "command",
-        "content": "",          // Command content without "/" at the start
+        "content": "",          // Command without "/" at the start
         "active": false
     },
     {
