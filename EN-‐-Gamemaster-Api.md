@@ -2,7 +2,7 @@ Here is an explanation on how to set up the JSON data format for the mod that is
 
 When web synchronization is active and configured, the mod requests a JSON file from the set endpoint every so often (or manually with the /reloadremote command) in the following format (updated to version 2 of the API).
 
-Note: The web app "Egobalego at Home" automatically generates the JSON, this page is only useful if someone wants to create it manually to upload it to custom endpoints (or by using the script in egobalego-no-gui inside the tools folder).
+**Note: The web app "Egobalego at Home" automatically generates the JSON, this page is only useful if someone wants to create it manually to upload it to custom endpoints** (or by using the script in egobalego-no-gui inside the tools folder).
 
 ```jsonc
 [
