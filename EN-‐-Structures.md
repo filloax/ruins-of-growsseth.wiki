@@ -203,7 +203,7 @@ The painting hides a secret...
 
 ![beekeeper_house](https://github.com/filloax/ruins-of-growsseth/assets/86307814/3e1e09cc-7ea3-4e07-8389-c84de148c8c8)
 
-A ruined cottage that can be found in flowered forests and meadows. The homeowner, now a zombie, continues steadfastlyto take care of his bees (cannot burn like normal zombies, has a hidden stone button under the hat).
+A ruined cottage that can be found in flowered forests and meadows. The homeowner, now a zombie, continues steadfastly to take care of his bees (cannot burn like normal zombies, has a hidden stone button under the hat).
 
 This structure exists to teach everything about beekeeping in the game and the things connected to it (candles, campfires, etc.).
 
@@ -279,7 +279,7 @@ Chests above the seabed (there are 3): 1-2 nautilus shells, 3-6 prismarine brick
 
 In the suspicious gravel: a 50% chance to find the mod sherds; otherwise, gravel loot consists of various vanilla sherds, an iron axe, and the following: emerald, cod, coal, gold nugget.
 
-Hidden treasure: 1 heart of the sea, 1 trident with 50 durability, curse of vanishing, and enchantments from level 25-35, from 1-2 enchanted golden apples, 3-5 diamonds, 10-20 gold ingots (5-10 with two rolls to fill the chest more), 5-10 prismarine shards, 5-10 prismarine crystals, chance for one of the discs between Caco Caco and Pesci Strani or a fragment for the disc Ballata del Respawn
+Hidden treasure: 1 heart of the sea, 1 trident with 50 durability, curse of vanishing, and enchantments from level 25-35, from 1-2 enchanted golden apples, 3-5 diamonds, 10-20 gold ingots (5-10 with two rolls to fill the chest more), 5-10 prismarine shards, 5-10 prismarine crystals, chance for one of the discs between Caco Caco and Pesci Strani or a fragment for the disc "Ballata del Respawn".
 </details>
 
 <br><br>
