@@ -220,7 +220,7 @@ Barili (sono 4): 14-20 favi, 1-3 bottiglie di miele.
 
 ![noteblock_lab](https://github.com/filloax/ruins-of-growsseth/assets/86307814/02d35b91-cf39-499a-a935-4b44abdce963)
 
-Struttura che insegna al giocatore l'utilizzo dei noteblock, presentando un circuito scalibrato che suona il tema di Outer Wilds, e contiene (nel diario) del foreshadowing sottile sugli utilizzi dell'ametista (sensori sculk e duplicazione degli allay).
+Struttura che insegna al giocatore l'utilizzo dei noteblock, presentando un circuito scalibrato che suona il tema principale di Outer Wilds, e contiene (nel diario) del foreshadowing sottile sugli utilizzi dell'ametista (sensori sculk e duplicazione degli allay).
 
 Creata da bb01.
 
