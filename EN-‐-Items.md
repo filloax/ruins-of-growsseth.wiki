@@ -55,6 +55,6 @@ If the appropriate setting is enabled (category "misc"), the mod items will also
 - "Missiva nell'Ombra" and "Abbandonati" discs in ancient cities;
 - Other discs in structures where vanilla ones spawn, such as dungeons, mansions, and fortresses;
 - "Ballata del Respawn" disc fragments in End Cities;
-- Smithing template: Ancient cities (for the material);
+- Smithing template: Ancient cities (because of their material);
 - Banner: Nether portals;
 - Spoiler items: Fortress.
