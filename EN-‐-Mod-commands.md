@@ -1,4 +1,3 @@
-```markdown
 The mod adds several commands, useful for debugging its functions or as alternatives to vanilla commands with added compatibility for the mod's features.
 
 ### Gmaster
@@ -112,4 +111,3 @@ Resets mod data. If passed *researcher*, it resets all permanent researcher data
 
   Reverts the quest to the previous stage.
 </details>
-```
