@@ -1,6 +1,6 @@
 The mod allows customization of various contents through datapacks, in addition to data and assets that follow the vanilla format (structures, worldgen settings, textures, etc., which can be found in the mod files).
 
-On the [Release](https://github.com/filloax/ruins-of-growsseth/releases/) page, you can find an example datapack containing the mod's custom data.
+On the [Release](https://github.com/filloax/ruins-of-growsseth/releases/latest/) page, you can find an example datapack containing the mod's custom data.
 
 ## Server Language
 
