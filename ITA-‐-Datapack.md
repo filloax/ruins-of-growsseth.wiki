@@ -4,7 +4,7 @@ Nella pagina delle [Release](https://github.com/filloax/ruins-of-growsseth/relea
 
 ## Lingua server
 
-In generale, sia per i [dialoghi del ricercatore](#dialoghi-del-ricercatore) sia per i [libri](#template-libri) (e ̀[cartelli](#template-cartelli)) delle strutture i dati sono divisi in cartelle per lingua, permettendo di scegliere una lingua anche per contenuti che normalmente non dipenderebbero dalla lingua di gioco essendo i loro testi codificati nei vari dati del livello.
+In generale, sia per i [dialoghi del ricercatore](#dialoghi-del-ricercatore) sia per i [libri](#template-libri) e ̀[cartelli](#template-cartelli) delle strutture i dati sono divisi in cartelle per lingua, permettendo di scegliere una lingua anche per contenuti che normalmente non dipenderebbero dalla lingua di gioco essendo i loro testi codificati nei vari dati del livello.
 
 Questa lingua dipende dall'opzione `serverLanguage` nel config principale della mod, e come dice il nome dell'impostazione è uguale in tutto il server, e non dipendente dalla lingua dei singoli giocatori, essendo il testo codificato dentro ai ricercatori/libri/ecc.
 
