@@ -107,7 +107,7 @@ Principalmente utile per dialoghi riutilizzati in più eventi per coprire più t
 
 ### Formato DialogueEntry
 
-I dialoghi sono rappresentati nei file di dialoghi e se inviati da EgoBalego da oggetti JSON, con questo formato.
+I dialoghi sono rappresentati nei file di dialoghi e, se inviati da [Egobalego at Home](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Modalit%C3%A0-Gamemaster), da oggetti JSON con questo formato:
 
 ```jsonc
 {
