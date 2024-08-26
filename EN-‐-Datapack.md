@@ -14,7 +14,7 @@ All researcher dialogues are inserted via data. They are found in the folder *da
 
 Each file has a structure like this:
 
-```json
+```jsonc
 {
     "shared": [
         DialogueEntry,
@@ -87,7 +87,7 @@ The following event contains spoilers about the researcher's quest:
 
 `shared` is special and contains dialogues that can be reused in the dialogue event lists in this way:
 
-```json
+```jsonc
 "shared": [
     {
         "id": "shared-dialogue-id",
@@ -109,7 +109,7 @@ Mainly useful for dialogues reused in multiple events to cover more triggers.
 
 The dialogues are represented in dialogue files and sent by EgoBalego as JSON objects, with this format.
 
-```json
+```jsonc
 {
     // Required fields
     "content": list | string | object, // see below
@@ -139,7 +139,7 @@ The dialogues are represented in dialogue files and sent by EgoBalego as JSON ob
 
 The `content` field represents the actual line or lines of dialogue and can contain a list, a string, or an object, in one of these three formats:
 
-```json
+```jsonc
 "content": "LINES\nSEPARATED BY\nNEWLINES"
 "content": {
     "content": "SINGLE LINE WITH PARAMETERS",
@@ -158,7 +158,7 @@ The `data` field is intended for use when adding other NPCs with dialogues, to b
 
 #### `data`: Researcher
 
-```json
+```jsonc
 "data": {
     "sound": "angry"/"none", // If set, uses the sound of the angry villager or no sound instead of the default sound when speaking
     "madeMess": true, // If set, uses the dialogue only if the researcher is angry about the tent block breaking
@@ -174,7 +174,7 @@ The researcher's trades are also defined using JSON. They are located in the fol
 
 Each file can contain Trade objects in various lists and sublists with different meanings, explained below and shown in the example file.
 
-```json
+```jsonc
 {
     // Trades always present in the list in random mode
     "fixedTradesWhenRandom": [ ... ],
@@ -205,7 +205,7 @@ For "progress mode", "random mode", and "GM mode", the options of the mod *singl
 
 Represents a single trade.
 
-```json
+```jsonc
 {
     "gives": { //output
         TradeItemEntry
@@ -226,7 +226,7 @@ Represents a single trade.
 
 Objects used in trades.
 
-```json
+```jsonc
 {
     "id": "minecraft:stick", // game object id
     "amount": 5, // optional, default 1
@@ -245,7 +245,7 @@ BookId refers to the [book templates](#book-templates) explained in the next sec
 
 Data for maps in trades.
 
-```json
+```jsonc
 {
     "structure": "#minecraft:stronghold", // structure ID or tag to search, and used to determine map icon
     "name": "Guide Map", // Displayed name
@@ -310,7 +310,7 @@ The **structures** folder is used for books inside structures. If a book contain
 
 A book file has the following format:
 
-```json
+```jsonc
 {
     "name": "Burnt Diary", // Title, mandatory for signed books
     "author": "Mario", // Author, defaults to ??? if not set in signed book
