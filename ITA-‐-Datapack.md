@@ -186,7 +186,7 @@ Ogni file può contenere oggetti Trade in varie liste e sottoliste con significa
     },
     // Scambi sbloccati dopo aver trovato una struttura, SOLO in modalità progresso
     "progressAfterStructure": { <come beforeStructure> },
-    // Scambi sbloccati dopo aver trovato una struttura, SOLO in modalità progresso.
+    // Scambi sbloccati dopo aver trovato una struttura, SOLO in modalità casuale.
     // Viene scelto un numero tra questi scambi in base al config, e tra di essi sono
     // scelti casualmente.
     "progressAfterStructureRandom": { <come beforeStructure> },
