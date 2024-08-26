@@ -277,7 +277,7 @@ For maps, at least one method is needed to get the position. The logic is as fol
 - If `fixedStructureId` is specified and among the "fixed" structures (website/Growsseth mode) there is a corresponding structure, that position is used
 - Otherwise, a structure corresponding to `structure` (and any conditions like `searchForJigsawIds`) is searched for, and if not found the map is not sellable.
 
-### Growsseth Icon IDs
+#### Growsseth Icon IDs
 
 These are the map icon IDs of Growsseth, used for `overrideMapIcon` in maps.
 
