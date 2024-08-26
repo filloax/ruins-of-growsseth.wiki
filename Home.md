@@ -1,7 +1,5 @@
-### Welcome to the Ruins of Growsseth wiki (work in progress)!
+### Welcome to the Ruins of Growsseth wiki!
 
 🇬🇧 The pages of the wiki are accessible from the sidebar on the right ->
 
 🇮🇹 Le pagine della wiki sono accessibili dalla sidebar a destra ->
-
-Note: the english wiki (just like most of the mod) was machine translated from italian, and will be rewritten for the 1.0 release of the mod!
