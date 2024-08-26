@@ -62,7 +62,7 @@ Gli eventi possono essere uno tra i seguenti, al momento della scrittura (15 Ago
 
 | Evento                        | Descrizione                                                                      | Parametro |
 | :---------------------------- | :------------------------------------------------------------------------------- | --------- |
-| **makeMess**                  | Rottura blocchi "utili" per il ricercatore (lavoro, cartografia).                |           |
+| **makeMess**                  | Rottura blocchi "utili" per il ricercatore (scrittura, cartografia).             |           |
 | **fixMess**                   | Riparati i blocchi rotti da **makeMess**                                         |           |
 | **refuseTrade**               | Tentativo di scambio quando il ricercatore è arrabbiato e lo rifiuta.            |           |
 | **breakTent**                 | Rottura di blocchi della tenda di poco valore.                                   |           |
