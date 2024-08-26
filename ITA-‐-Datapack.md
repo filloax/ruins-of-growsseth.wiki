@@ -254,8 +254,8 @@ Dati per le mappe negli scambi
         "Riga 1",
         "Riga 2",
     ],
-    "x": 535, // opzionale, coordinate a cui puntare (altrimenti cerca una struttura con l'ID corrispondente nella worldgen)
-    "z": 535, // opzionale, coordinate a cui puntare (altrimenti cerca una struttura con l'ID corrispondente nella worldgen)
+    "x": 535, // opzionale, coordinata x a cui puntare (altrimenti cerca una struttura con l'ID corrispondente nella worldgen)
+    "z": 535, // come sopra, per la coordinata z
     // opzionale, ID dello spawn fisso della struttura a cui puntare (per esempio, le strutture prefissate tramite sito o in modalità Growsseth)
     "fixedStructureId": "growsseth:researcher_tent", 
     // Opzionale, 1 o più ID di elementi jigsaw che la struttura deve contenere per essere trovata
