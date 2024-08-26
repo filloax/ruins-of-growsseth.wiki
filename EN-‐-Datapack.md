@@ -31,8 +31,7 @@ Each file has a structure like this:
     ...
 }
 ```
-
-Each event can be one of the following events at the time of writing (Aug 15, 2024):
+Each event can be one of the events in [Dialogue Events](#dialogue-events), while shared is a possible special event used to define dialogues that can be reused in more events (see [Shared Event](#shared-event) or [Dialogue Entry Format](#dialogue-entry-format)).
 
 ### Dialogue Events
 
