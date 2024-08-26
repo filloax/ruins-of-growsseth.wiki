@@ -10,7 +10,7 @@ This language depends on the `serverLanguage` option in the main config of the m
 
 ## Researcher Dialogues
 
-All researcher dialogues are added by data. They can be found in the folder *data/<minecraft/growsseth/etc>/growsseth_researcher_dialogue/*, and are in jsonc format (json with comments allowed). (In the future, if other NPCs are added, the folder will be changed).
+All researcher dialogues are added by data. They can be found in the folder *data/<minecraft/growsseth/etc>/growsseth_researcher_dialogue/*, and are in jsonc format (JSON with comments allowed). (In the future, if other NPCs are added, the folder will be changed).
 
 Each file has a structure like this:
 
@@ -125,15 +125,15 @@ The dialogues are represented in dialogue files and, if sent by [Egobalego at Ho
     "weight": float = 1.0, // Weight of the dialogue in the random choice
     "useLimit": int, // Usage limit for this specific dialogue
     "afterRepeatsMin": int, // Minimum number of event triggers before the dialogue can be played again
-    "afterRepeatsMax": int, // Maximum number of event triggers before the dialogue can be played again
+    "afterRepeatsMax": int, // Same as above, but maximum number
     "afterCloseRepeatsMin": int, // Minimum number of event triggers within a short period of time before the dialogue can be played again
-    "afterCloseRepeatsMax": int, // Maximum number of event triggers within a short period of time before the dialogue can be played again
-    "requiresQuest": string, // Required quest to trigger the dialogue (currently not necessary as each NPC has at most one associated quest)
+    "afterCloseRepeatsMax": int, // Same as above, but maximum number
+    "requiresQuest": string, // Quest required to trigger the dialogue (currently not necessary, as each NPC has at most one associated quest)
     // Quest (currently needs to look at the class in the code to see the valid quest stage values)
     "requiresQuestStage": string, // Name of the required quest stage (e.g., "start", "home", etc. for the Researcher)
     "requiresUntilQuestStage": string, // Same as above, but instead of requiring the stage, it disables the dialogue from that stage onwards
-    "requiresEventParam": string. // Some events have an associated parameter (e.g., the name in RENAME): activated only with this
-    "priority": int, // If there are more dialogues that can be activated, select only those with the highest priority
+    "requiresEventParam": string. // Some events have an associated parameter (e.g., the name in RENAME): activated only with this parameter, if left empty it will activate with every parameter
+    "priority": int, // If there are more dialogues that can be activated, select only between those with the highest priority
 }
 ```
 
@@ -154,19 +154,19 @@ The `content` field represents the actual line or lines of dialogue and can cont
 ]
 ```
 
-The `data` field is intended for use when adding other NPCs with dialogues, to be used for specific things about that NPC. Currently, for the researcher, it can contain:
+The `data` field is intended for use in case we'll add other NPCs with dialogues, to be used for specific things about that NPC. Currently, for the researcher, it can contain:
 
 #### `data`: Researcher
 
 ```jsonc
 "data": {
-    "sound": "angry"/"none", // If set, uses the sound of the angry villager or no sound instead of the default sound when speaking
-    "madeMess": true, // If set, uses the dialogue only if the researcher is angry about the tent block breaking
+    "sound": "angry"/"none", // If set, uses the sound of the angry villager or no sound instead of the default one when speaking
+    "madeMess": true, // If set, uses the dialogue only if the researcher is angry about players breaking his work tools in the tent
     "singleOnly": true, // If set, uses the dialogue only in Single Researcher mode
 }
 ```
 
-As above, a DialogueEntry can also contain only the `id` field; in that case, the dialogue will use the shared dialogue with the same id if present (or an error will be thrown otherwise).
+As shown before, a DialogueEntry can also contain only the `id` field; in that case, the dialogue will use the shared dialogue with the same id if present (an error will be thrown otherwise).
 
 ### Researcher Trades
 
@@ -176,19 +176,19 @@ Each file can contain Trade objects in various lists and sublists with different
 
 ```jsonc
 {
-    // Trades always present in the list in random mode
+    // Trades always present in the list when in random trades mode
     "fixedTradesWhenRandom": [ ... ],
     // Trades unlocked when a structure is "available" from the researcher.
-    // Mainly maps, but also for example the enchantese dictionary
+    // Mainly maps, but also, for example, the enchanting table dictionary
     "beforeStructure": {
         "structurename": [ ... ],
         "structurename2": [ ... ],
     },
     // Trades unlocked after finding a structure, ONLY in progress mode
     "progressAfterStructure": { <like beforeStructure> },
-    // Trades unlocked after finding a structure, ONLY in progress mode.
-    // A number between these trades is chosen based on the config, and among them are
-    // randomly chosen.
+    // Trades unlocked after finding a structure, ONLY in random mode.
+    // A number between these trades is chosen based on the config, and are
+    // randomly chosen among them.
     "progressAfterStructureRandom": { <like beforeStructure> },
     // Possible trades in random mode, number chosen based on config
     "randomPool": [ ... ],
@@ -199,7 +199,7 @@ Each file can contain Trade objects in various lists and sublists with different
 }
 ```
 
-For "progress mode", "random mode", and "GM mode", the options of the mod *singleResearcher*, *singleResearcherProgressTrades*, and *webTrades* are intended, explained in the config.
+For "progress mode", "random mode", and "GM mode", we refer to the options of the mod *singleResearcher*, *singleResearcherProgressTrades*, and *webTrades*, explained in the [config](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Config).
 
 #### Trade Format
 
@@ -214,11 +214,11 @@ Represents a single trade.
         TradeItemEntry,
         TradeItemEntry
     ],
-    "priority": 50, // optional, default 0, higher goes higher in the list
-    "noNotification": false, // optional, default false, if true does not notify the new trade
-    "replace": false, // optional, default false, if true replaces other trades with lower priority offering the same item
-    "maxUses": 1, // optional, default 1, maximum use uses for this trade, refreshed based on settings (ignored and always infinite for trades made via game-master/web)
-    "randomWeight": 1.0, // "weight" of the trade if present in a list of trades chosen randomly (higher = more likely)
+    "priority": 50, // optional, defaults to 0, higher values will make it go higher in the list
+    "noNotification": false, // optional, defaults to false, if true does not notify the new trade
+    "replace": false, // optional, defaults to false, if true replaces other trades with lower priority offering the same item
+    "maxUses": 1, // optional, defaults to 1, maximum uses for this trade, which is refreshed based on settings (ignored and always infinite for trades made via game-master/web)
+    "randomWeight": 1.0, // "weight" of the trade if present in a list of trades chosen randomly (higher = more likely to appear)
 }
 ```
 
