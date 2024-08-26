@@ -124,10 +124,10 @@ I dialoghi sono rappresentati nei file di dialoghi e, se inviati da [Egobalego a
     // Campi opzionali, solo per file [no dialoghi remoti]
     "weight": float = 1.0, // Peso del dialogo nella scelta casuale
     "useLimit": int, // Limite di utilizzi per questo specifico dialogo
-    "afterRepeatsMin": int, // Numero minimo di trigger dell'evento affinchè il dialogo possa essere riprodotto,
-    "afterRepeatsMax": int, // Numero massimo di trigger dell'event affinchè il dialogo possa essere riprodotto,
-    "afterCloseRepeatsMin": // Numero minimo di trigger event entro un periodo di tempo breve affinchè il dialogo possa essere riprodotto,
-    "afterCloseRepeatsMax": // Numero massimo di trigger event entro un periodo di tempo breve affinchè il dialogo possa essere riprodotto,
+    "afterRepeatsMin": int, // Numero minimo di trigger dell'evento affinchè il dialogo possa essere riprodotto
+    "afterRepeatsMax": int, // Come sopra, ma numero massimo
+    "afterCloseRepeatsMin": // Numero minimo di trigger event entro un periodo di tempo breve affinchè il dialogo possa essere riprodotto
+    "afterCloseRepeatsMax": // Come sopra, ma numero massimo
     "requiresQuest": string, // Quest richiesta per attivare il dialogo (attualmente non necessario, avendo un npc al massimo una quest associata)
     // Quest (necessita al momento guardare la classe nel codice per vedere i valori validi di quest stage)
     "requiresQuestStage": string, // Nome dello stage della quest richiesta (per esempio, "start", "home", ecc per il Ricercatore)
