@@ -248,7 +248,7 @@ Dati per le mappe negli scambi
 
 ```jsonc
 {
-    "structure": "#minecraft:stronghold", // ID o tag struttura da cercare, e usato per determinare icona mappa
+    "structure": "#minecraft:stronghold", // ID o #tag della struttura da cercare, e usato per determinare icona mappa
     "name": "Mappa per guida", // Nome visualizzato
     "description": [ // opzionale, può anche essere singola stringa invece di lista di stringhe
         "Riga 1",
