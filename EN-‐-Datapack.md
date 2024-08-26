@@ -296,8 +296,6 @@ These are the map icon IDs of Growsseth, used for `overrideMapIcon` in maps.
 
 The texts contained within the structures and in some features of the mod (researcher's diaries, some trades) are also configured via datapack, primarily to modify them more easily and allow localization in multiple languages for texts that would otherwise be fixed as they are coded into the structures.
 
-Currently, only book templates are present, but templates for signs are also planned.
-
 ### Book Templates
 
 Book templates are located in the folder *data/<minecraft/growsseth/etc>/growsseth_templates/book/<en_us/it_it>/*. Templates can be placed in subfolders, and the *researcher_diary* and *structures* folders are used in a special way by the mod.
