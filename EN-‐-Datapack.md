@@ -1,16 +1,16 @@
-The mod allows customization of various contents through datapacks, in addition to data and assets that follow the vanilla format (structures, worldgen settings, textures, etc., which can be found in the mod files).
+The mod allows customization of some of its content through datapack, in addition to data and assets that follow the vanilla format (structures, worldgen settings, textures, etc., which can be found in the mod files).
 
-On the [Release](https://github.com/filloax/ruins-of-growsseth/releases/latest/) page, you can find an example datapack containing the mod's custom data.
+On the [Releases](https://github.com/filloax/ruins-of-growsseth/releases/latest/) page, you can find an example datapack containing the mod's custom data.
 
 ## Server Language
 
-In general, both for the [researcher’s dialogues](#dialoghi-del-ricercatore) and for the structure [books](#book-templates) and [signs](#sign-templates), the data is divided into folders by language, allowing to choose a language even for content that would not normally depend on the game language since their texts are encoded in various level data.
+In general, both for the [researcher’s dialogues](#dialoghi-del-ricercatore) and for the structure [books](#book-templates) and [signs](#sign-templates), the data is divided into folders by language, allowing to choose a language even for content that would not normally depend on the game's language, since their texts are encoded in the level's data.
 
-This language depends on the `serverLanguage` option in the main config of the mod, and as the name of the setting suggests, it is the same throughout the server and not dependent on the language of individual players, as the text is encoded within the researchers/books/etc.
+This language depends on the `serverLanguage` option in the main config of the mod, and as the name of the setting suggests, it is the same throughout the server and does not depend on the language of individual players, as the text is encoded within the researchers/books/etc.
 
 ## Researcher Dialogues
 
-All researcher dialogues are inserted via data. They are found in the folder *data/<minecraft/growsseth/etc>/growsseth_researcher_dialogue/*, and are in jsonc format (json with comments allowed). (In the future, if other NPCs are added, the folder will be changed).
+All researcher dialogues are added by data. They can be found in the folder *data/<minecraft/growsseth/etc>/growsseth_researcher_dialogue/*, and are in jsonc format (json with comments allowed). (In the future, if other NPCs are added, the folder will be changed).
 
 Each file has a structure like this:
 
@@ -31,7 +31,7 @@ Each file has a structure like this:
     ...
 }
 ```
-Each event can be one of the events in [Dialogue Events](#dialogue-events), while shared is a possible special event used to define dialogues that can be reused in more events (see [Shared Event](#shared-event) or [Dialogue Entry Format](#dialogue-entry-format)).
+Each event can be one of the events in [Dialogue Events](#dialogue-events), while "shared" is a special event used to define dialogues that can be reused in more events (see [Shared Event](#shared-event) or [Dialogue Entry Format](#dialogue-entry-format)).
 
 ### Dialogue Events
 
@@ -42,50 +42,50 @@ The events can be one of the following, at the time of writing (Aug 15, 2024):
 | Event                | Description                                                      | Parameter       |
 | :------------------- | :--------------------------------------------------------------- | --------------- |
 | **playerArrive**     | Player arrives within NPC's range.                               |                 |
-| **playerArriveNight** | Same as **playerArrive**, but at night (priority).               |                 |
-| **playerLeave**      | Player leaves within range and sight of the NPC.                  |                 |
-| **playerLeaveNight** | Same as **playerLeave**, but at night (priority).                 |                 |
+| **playerArriveNight** | Same as **playerArrive**, but at night (priority).              |                 |
+| **playerLeave**      | Player leaves from range and sight of the NPC.                   |                 |
+| **playerLeaveNight** | Same as **playerLeave**, but at night (priority).                |                 |
 | **playerArriveSoon** | Player arrives within 10 seconds of the last greeting (priority). |                 |
-| **playerLeaveSoon**  | Player leaves range after a **playerArriveSoon**.                |                 |
-| **playerArriveLongTime** | Player arrives over 6 hours (in-game time) from the last greeting (priority). |         |
-| **playerArriveNewLocation** | Player arrives for the first time to a new tent. |         |
-| **tickNearPlayer**   | Trigger as soon as the player is near the NPC, even if already greeted. |            |
-| **hitByPlayer**      | After being hit by the player.                                    |                 |
-| **lowHealth**        | When health falls below a certain amount.                         |                 |
-| **death**            | Upon death.                                                       |                 |
-| **rename**           | After being renamed by the player.                                | New name.       |
-| **playerAdvancement** | A player achieves an advancement within range.                    | Advancement ID. |
-| **global**           | Dialogues triggered in *every* event (use in specific cases).     |                 |
+| **playerLeaveSoon**  | Player leaves dialogue range after a **playerArriveSoon** event. |                 |
+| **playerArriveLongTime** | Player arrives after over 6 hours (in-game time) from the last greeting (priority). |         |
+| **playerArriveNewLocation** | Player arrives for the first time to a new tent.          |                 |
+| **tickNearPlayer**   | Triggers as soon as the player is near the NPC, even if already greeted. |            |
+| **hitByPlayer**      | After being hit by the player.                                   |                 |
+| **lowHealth**        | When health falls below a certain amount.                        |                 |
+| **death**            | Upon death.                                                      |                 |
+| **rename**           | After being renamed by the player.                               | New name.       |
+| **playerAdvancement** | A player achieves an advancement and is within range.           | Advancement ID. |
+| **global**           | Dialogues triggered in *every* event (use in specific cases).    |                 |
 
 #### Researcher Events
 
 | Event                        | Description                                                                      | Parameter |
 | :--------------------------- | :------------------------------------------------------------------------------- | --------- |
-| **makeMess**                 | Breaking "useful" blocks for the researcher (work, cartography).                |           |
-| **fixMess**                  | Blocks broken by **makeMess** repaired.                                         |           |
-| **refuseTrade**              | Attempted trade while the researcher is angry and refuses it.                    |           |
+| **makeMess**                 | Breaking blocks "useful" for the researcher (writing, cartography).              |           |
+| **fixMess**                  | Replaced blocks broken by **makeMess**.                                          |           |
+| **refuseTrade**              | Attempted to trade while the researcher is angry and refuses it.                 |           |
 | **breakTent**                | Breaking of low-value tent blocks.                                               |           |
 | **borrowDonkey**             | Donkey borrowed.                                                                 |           |
 | **returnDonkey**             | Donkey returned.                                                                 |           |
 | **exploreCellar**            | Player enters the secret area in the cellar.                                     |           |
 | **exitCellar**               | Player exits the cellar.                                                         |           |
 | **hitByPlayerImmortal**      | Like **hitByPlayer**, but only if the researcher is immortal.                    |           |
-| **playerCheats**             | When the player fighting triggers the anticheat (if active).                     |           |
-| **killPlayer**               | When it kills the player who attacked it.                                        |           |
-| **playerArriveAfterKilled**  | Like **playerArrive**, but only once upon arrival of a player who killed it.     |           |
+| **playerCheats**             | When the player triggers the anticheat while fighting (if active).               |           |
+| **killPlayer**               | When the researcher kills the player who attacked it.                            |           |
+| **playerArriveAfterKilled**  | Like **playerArrive**, but only once upon arrival of a player who was killed.    |           |
 
 The following event contains spoilers about the researcher's quest:
 <details>
   <summary>Show spoiler</summary>
 
-| Evento                        | Descrizione                                                                           |
+| Event                         | Description                                                                           |
 | :---------------------------- | :------------------------------------------------------------------------------------ |
 | **borrowDonkeyHealed**        | Donkey borrowed after curing the researcher at the end of the quest.                  |
 </details>
 
 #### Shared Event
 
-`shared` is special and contains dialogues that can be reused in the dialogue event lists in this way:
+`shared` is special and contains dialogues that can be reused in the dialogue event lists, in this way:
 
 ```jsonc
 "shared": [
@@ -103,21 +103,21 @@ The following event contains spoilers about the researcher's quest:
 ]
 ```
 
-Mainly useful for dialogues reused in multiple events to cover more triggers.
+It's mainly useful for dialogues reused in multiple events to cover more triggers.
 
 ### Dialogue Entry Format
 
-The dialogues are represented in dialogue files and sent by EgoBalego as JSON objects, with this format.
+The dialogues are represented in dialogue files and, if sent by [Egobalego at Home](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Gamemaster-Mode), as JSON objects with this format:
 
 ```jsonc
 {
     // Required fields
     "content": list | string | object, // see below
     
-    // Required fields only if useLimit field is used, or for shared dialogues
+    // Fields required only if the "useLimit" field is present, or for shared dialogues
     "id": string,
 
-    // Optional fields [and possible default values]
+    // Optional fields [and accepted default values]
     "immediate": true/false, // Activate the dialogue immediately, skipping any queues
     "data": object[string, string], // Custom data that can be used differently by various NPCs (see below)
 
