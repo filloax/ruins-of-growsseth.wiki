@@ -44,7 +44,7 @@ Gli eventi possono essere uno tra i seguenti, al momento della scrittura (15 Ago
 | :----------------------- | :------------------------------------------------------------------------------------- | --------------- |
 | **playerArrive**         | Arrivo del giocatore entro range dell'NPC.                                             |                 |
 | **playerArriveNight**    | Come **playerArrive**, ma di notte (prioritario).                                      |                 |
-| **playerLeave**          | Uscita del giocatore in range e vista dell'NPC.                                        |                 |
+| **playerLeave**          | Uscita del giocatore da range e vista dell'NPC.                                        |                 |
 | **playerLeaveNight**     | Come **playerLeave**, ma di notte (prioritario).                                       |                 |
 | **playerArriveSoon**     | Arrivo del giocatore entro 10 secondi dall'ultimo saluto (prioritario).                |                 |
 | **playerLeaveSoon**      | Uscita del giocatore dal range dopo un  **playerArriveSoon**.                          |                 |
