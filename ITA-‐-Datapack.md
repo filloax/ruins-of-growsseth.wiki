@@ -200,7 +200,7 @@ Ogni file può contenere oggetti Trade in varie liste e sottoliste con significa
 ```
 
 Per "modalità progresso", "modalità casuale" e "modalità GM" si intendono le opzioni della mod *singleResearcher*, 
-*singleResearcherProgressTrades* e *webTrades*, spiegate nel config.
+*singleResearcherProgressTrades* e *webTrades*, spiegate nel [config](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Configurazione).
 
 #### Formato Trade
 
