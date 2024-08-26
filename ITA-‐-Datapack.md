@@ -14,7 +14,7 @@ Tutti i dialoghi del ricercatore sono inseriti tramite dati. Si trovano nella ca
 
 Ogni file ha una struttura del genere:
 
-```json
+```jsonc
 {
     "shared": [
         DialogueEntry,
@@ -88,7 +88,7 @@ Il seguente evento è spoiler sulla quest del ricercatore:
 
 `shared` è speciale, e contiene dialoghi che possono essere riutilizzati nell'elenco dei dialoghi degli eventi in questo modo:
 
-```json
+```jsonc
 "shared": [
     {
         "id": "shared-dialogue-id",
