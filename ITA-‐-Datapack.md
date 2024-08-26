@@ -154,7 +154,7 @@ Il campo `content` rappresenta l'effettiva linea o linee di dialogo, e può cont
 ]
 ```
 
-Il campo `data` è pensato nel caso in cui si aggiugneranno altri NPC con dialoghi, per essere usato per cose specifiche di quell'NPC. Al momento per il ricercatore può contenere:
+Il campo `data` è pensato nel caso in cui si aggiungeranno altri NPC con dialoghi, per essere usato per cose specifiche di quell'NPC. Al momento per il ricercatore può contenere:
 
 #### `data`: Ricercatore
 
