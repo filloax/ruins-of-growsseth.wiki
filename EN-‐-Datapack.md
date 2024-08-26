@@ -235,7 +235,7 @@ Objects used in trades.
         TradeMapInfo,
         TradeMapInfo...
     ],
-    "bookId": "enchantment_dictionary", // optional, diary id if you want to sell one of the configured template books, object must be a writable or written book
+    "bookId": "enchantment_dictionary", // optional, diary id for selling one of the configured template books (object must be a writable or written book)
 }
 ```
 
@@ -247,18 +247,18 @@ Data for maps in trades.
 
 ```jsonc
 {
-    "structure": "#minecraft:stronghold", // structure ID or tag to search, and used to determine map icon
+    "structure": "#minecraft:stronghold", // structure ID or #tag to search, and used to determine map icon
     "name": "Guide Map", // Displayed name
     "description": [ // optional, can also be single string instead of list of strings
         "Line 1",
         "Line 2",
     ],
-    "x": 535, // optional, coordinates to point to (otherwise searches for a structure with the corresponding ID in worldgen)
-    "z": 535, // optional, coordinates to point to (otherwise searches for a structure with the corresponding ID in worldgen)
-    // optional, ID of the fixed spawn of the structure to point to (for example, structures preset via website or in Growsseth mode)
-    "fixedStructureId": "growsseth:researcher_tent", 
+    "x": 535, // optional, x coordinate to point to (otherwise searches for a structure with the corresponding ID in worldgen)
+    "z": 535, // same as above, for the z coordinate
+    // optional, ID of the fixed spawn of the structure to point to (for example, structures preset via webapp or in Growsseth mode)
+    "fixedStructureId": "growsseth:researcher_tent",
     // Optional, 1 or more jigsaw element IDs the structure must contain to be found
-    // For example, specific houses of the villages
+    // For example, specific houses of villages
     "searchForJigsawIds": [
         "growsseth:village/desert/desert_golem_house",
         "growsseth:village/desert/desert_golem_house_zombie"
@@ -266,20 +266,20 @@ Data for maps in trades.
     "scale": 3, // optional, default 3, map scale
     // Optional, icon to use instead of the structure one
     // Find vanilla icons on the wiki: https://minecraft.wiki/w/Map#Map_icons
-    // And those of growsseth in the subsection that follows
+    // And Growsseth ones in the subsection that follows
    "overrideMapIcon": "growsseth:icon_golem_house", 
 }
 ```
 
-For maps, at least one method is needed to get the position. The logic is as follows:
+For maps, at least one method is needed to get the structure position. The logic is as follows:
 
 - If `x` and `z` are specified, that position is used
-- If `fixedStructureId` is specified and among the "fixed" structures (website/Growsseth mode) there is a corresponding structure, that position is used
-- Otherwise, a structure corresponding to `structure` (and any conditions like `searchForJigsawIds`) is searched for, and if not found the map is not sellable.
+- If `fixedStructureId` is specified and there is a corresponding structure among the "fixed" structures (website/Growsseth mode), that position is used
+- Otherwise, a structure corresponding to the one present in the `structure` field (and any conditions like `searchForJigsawIds`) is searched for, and if it's not found the map is not sellable.
 
 #### Growsseth Icon IDs
 
-These are the map icon IDs of Growsseth, used for `overrideMapIcon` in maps.
+These are the map icon IDs of Growsseth, usable for `overrideMapIcon` in maps.
 
 | ID |  
 | :--------|
@@ -294,7 +294,7 @@ These are the map icon IDs of Growsseth, used for `overrideMapIcon` in maps.
 
 ## Template
 
-The texts contained within the structures and in some features of the mod (researcher's diaries, some trades) are also configured via datapack, primarily to modify them more easily and allow localization in multiple languages for texts that would otherwise be fixed as they are coded into the structures.
+The texts contained within the structures and in some features of the mod (researcher's diaries, some trades) are also configured by datapack, primarily to modify them more easily and allow localization in multiple languages for texts that would otherwise be fixed (as they are coded into the structures).
 
 ### Book Templates
 
@@ -304,7 +304,7 @@ In general, a template can be tested with the command `/booktemplate @p <ID>`, w
 
 The **researcher_diary** folder is used to generate the diaries that the Researcher places on his lectern when a player returns from discovering a structure. The file name must correspond to the path tag of a structure in the mod (for example, `#growsseth:abandoned_forge` becomes `abandoned_forge.json`), and the diary will be placed after the player finds a structure in the tag.
 
-The **structures** folder is used for books inside structures. If a book containing only one page is placed, whose text starts with **%%TEMPLATE%%**, the rest of the page will be used as the book ID inside the folder. For example, placing a book in a chest of a structure whose only page contains *%%TEMPLATE%% enchant_tower* will transform the book with the content of *structures/enchant_tower.json*.
+The **structures** folder is used for books inside structures. If a book contains only one page and its text starts with **%%TEMPLATE%%**, the rest of the page will be used as the book ID to search for inside the folder. For example, placing a book in a chest of a structure whose only page contains *%%TEMPLATE%% enchant_tower* will transform the book with the content of *structures/enchant_tower.json*.
 
 A book file has the following format:
 
@@ -320,13 +320,13 @@ A book file has the following format:
         // https://minecraft.wiki/w/Raw_JSON_text_format
         {
             "type": "component",
-            // After content goes the complex text.
+            // After it content goes the complex text.
             // It can be a JSON object or a JSON list, follow the wiki format!
             "content": [
                 {
                     "text": "What a strange writing:\n\n\""
                 },
-                { "text": "This text is in enchantese!", "font": "minecraft:alt" },
+                { "text": "This text is in enchanting table language!", "font": "minecraft:alt" },
                 { "text": "\"\n\nStrange, huh?" }
             ]
         },
@@ -336,9 +336,9 @@ A book file has the following format:
 
 ### Sign Templates
 
-The sign templates are located in the folder data/<minecraft/growsseth/etc>/growsseth_templates/sign/<en_us/it_it>/. Both regular signs and signboards are supported.
+Sign templates are located in the folder *data/<minecraft/growsseth/etc>/growsseth_templates/sign/<en_us/it_it>/*. Both regular signs and hanging signs are supported.
 
-To set a template on a sign within a structure, write **%TEMPLATE%** (this is different from books to fit on signboards) on the first line of the face or faces where you want to insert it, and the ID on the following lines (if the ID spans multiple lines, they are concatenated to form the complete ID).
+To set a template on a sign within a structure, write **%TEMPLATE%** (it's different from books to fit on hanging signs) on the first line of the face or faces where you want to make the template appear, and the ID on the following lines (if the ID spans multiple lines, they are concatenated to form the complete ID).
 
 The ID is read from the second to the fourth line. For example, a sign with the following lines on the back:
 
@@ -367,7 +367,7 @@ The templates have the following format:
         }
         // The remaining line will stay blank
     ],
-    "glowing": true,    // If present, the sign face will have a glowing effect
+    "glowing": true,    // If present, the sign face will have the glow ink effect
     "color": "red"      // The color of the text on the sign face (if absent, it will be black). The available colors are:
                         // "white", "orange", "magenta", "light_blue", "yellow", "lime", "pink", "gray", "light_gray", "cyan", "purple", "blue", "brown", "green", "red", "black"
 }
