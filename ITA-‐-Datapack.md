@@ -140,15 +140,15 @@ I dialoghi sono rappresentati nei file di dialoghi e, se inviati da [Egobalego a
 Il campo `content` rappresenta l'effettiva linea o linee di dialogo, e può contenere una lista, una stringa, o un oggetto, in uno di questi tre formati:
 
 ```jsonc
-"content": "LINES\nSEPARATED BY\nNEWLINES"
+"content": "LINEE\nSEPARATE DA\nANDATE A CAPO"
 "content": {
-    "content": "SINGLE LINE WITH PARAMETERS",
+    "content": "SINGOLA LINEA CON PARAMETRI",
     "duration": 2.0 // seconds
 }
 "content": [
-    "SIMPLE LINE",
+    "LINEA SEMPLICE",
     {
-        "content": "LINE WITH PARAMETERS, CAN MIX BOTH",
+        "content": "LINEA CON PARAMETRI, SI POSSONO MISCHIARE",
         "duration": 1.0
     }
 ]
