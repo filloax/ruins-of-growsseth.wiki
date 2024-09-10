@@ -63,7 +63,7 @@ Se usato su strutture non della mod, questo comando sarà uguale a `/place`.
 
 - `/booktemplate @p idlibro`
 
-  Fornisce al giocatore specificato un libro contenente il [template libro](./ITA---Datapack.md) specificato.
+  Fornisce al giocatore specificato un libro contenente il [template libro](./ITA---Datapack) specificato.
 
 - `/booktemplate list`
 
