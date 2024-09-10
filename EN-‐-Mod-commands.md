@@ -58,7 +58,7 @@ If used on non-mod structures, this command will be the same as `/place`.
 
 - `/booktemplate @p bookId`
 
-  Gives the specified player a book containing the specified [book template](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Datapack).
+  Gives the specified player a book containing the specified [book template](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Datapack). If special characters are present in the id (like "/"), put it inside quotes.
 
 - `/booktemplate list`
 
