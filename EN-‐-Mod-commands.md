@@ -58,7 +58,7 @@ If used on non-mod structures, this command will be the same as `/place`.
 
 - `/booktemplate @p bookId`
 
-  Gives the specified player a book containing the specified [book template](./EN---Datapack.md).
+  Gives the specified player a book containing the specified [book template](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Datapack).
 
 - `/booktemplate list`
 
@@ -98,7 +98,7 @@ Resets mod data. If passed *researcher*, it resets all permanent researcher data
 
   Advances the quest to the specified stage, possibly skipping some phases. The possibilities are:
 
-  | Researcher quest stage |
+  | Researcher quest stage  |
   | :---------------------- |
   | start |
   | zombie |
