@@ -63,7 +63,7 @@ Se usato su strutture non della mod, questo comando sarà uguale a `/place`.
 
 - `/booktemplate @p idlibro`
 
-  Fornisce al giocatore specificato un libro contenente il [template libro](./ITA---Datapack) specificato.
+  Fornisce al giocatore specificato un libro contenente il [template libro](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Datapack) specificato. Se l'id contiene caratteri speciali (come ad esempio "/") va messo tra virgolette.
 
 - `/booktemplate list`
 
