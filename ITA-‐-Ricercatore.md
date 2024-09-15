@@ -66,7 +66,7 @@ Questa funzionalità è modificabile tramite [datapack](https://github.com/fillo
 ## Comportamento
 
 Di giorno se ne va in giro allontanandosi fino a 15 blocchi dal punto di spawn, mentre di notte torna dentro la tenda.
-Grazie ai suoi stivali è in grado di risalire la neve polverosa e camminarci sopra.
+Grazie ai suoi stivali è in grado di risalire la neve polverosa e camminarci sopra, e il suo sguardo minaccioso tiene i creeper alla larga dalla tenda.
 
 ### Dialoghi
 
@@ -107,7 +107,7 @@ Se viene usato un nametag su di lui, il nome visualizzato nei dialoghi verrà mo
 - Toast
 - Johnny
 - Manfredo
-- ~~Synergo~~ (NYI)
+- Synergo
 
 </details>
 
