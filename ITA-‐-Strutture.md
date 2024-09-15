@@ -30,6 +30,11 @@ Cassa sotto la tenda: 0-1 mappe vuote, 2-6 pezzi di carta.
 C'è un segreto che il ricercatore vuole tenere nascosto...
 </details>
 
+<details>
+<summary>Info tecniche</summary>
+L'asino non può morire finché sta nella tenda e vicino al ricercatore, in quanto sarebbe complicato gestirlo tramite dialoghi, e i creeper che esplodono nella tenda non fanno danno né a blocchi né a entità per motivi simili.
+</details>
+
 <br><br>
 
 
