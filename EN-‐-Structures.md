@@ -26,6 +26,11 @@ Chest under the tent: 0-1 empty maps, 2-6 pieces of paper.
 </details>
 
 <details>
+<summary>Technical Info</summary>
+The donkey can't die while it's inside the tent and the researcher is nearby, since it would have been hard to manage dialogues about its death, and creepers exploding inside the tent deal no damage to both blocks and entities, for similar reasons.
+</details>
+
+<details>
 <summary>Spoiler</summary>
 There's a secret the researcher wants to keep hidden...
 </details>
