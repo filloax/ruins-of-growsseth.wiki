@@ -65,7 +65,7 @@ Available trades can be modified via [datapack](https://github.com/filloax/ruins
 
 ## Behavior
 
-During the day, he roams up to 15 blocks away from the spawn point. At night, he returns to the tent. His leather boots allow him to climb powder snow and walk on it.
+During the day, he roams up to 15 blocks away from the spawn point. At night, he returns to the tent. His leather boots allow him to climb powder snow and walk on it, and his menacing look keeps creepers away from the tent.
 
 ### Dialogues
 
@@ -106,7 +106,7 @@ If a nametag is used on him, the name displayed in dialogues will be changed, an
 - Toast
 - Johnny
 - Manfredo
-- ~~Synergo~~ (NYI)
+- Synergo
 
 </details>
 
