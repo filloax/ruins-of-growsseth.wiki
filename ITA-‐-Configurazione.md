@@ -45,7 +45,7 @@ La categoria 'quest-spoiler' è stata spostata sotto perché contenente spoiler:
          * Type: Float
          */
         "researcherBorrowPenalty": 2.0,
-        // Il ricercatore si teletrasporta alla sua posizione originale dopo 5 minuti passati lontano da essa, e non interagisce con i portali del Nether e dell'End per impedire cheese.
+        // Il ricercatore si teletrasporta alla sua posizione originale dopo 5 minuti passati lontano da essa (o dopo che passa 3 secondi soffocando dentro un muro), e non interagisce con i portali del Nether e dell'End per impedire cheese.
         "researcherTeleports": true,
         // Se il giocatore cerca di barare nell'affrontare il ricercatore, egli berrà una pozione del maestro delle tartarughe e attiverà una regen passiva per impedirgli di morire. Inoltre gli impedisce di soffocare quando ha poca vita.
         "researcherAntiCheat": true,
