@@ -173,8 +173,8 @@ He has the following unique effects:
 
 There are two anti-exploit/cheat systems configurable from the settings:
 
-- Checks how long it has been since he was near the tent, and if more than 5 minutes have passed, he uses an ender pearl to return home; if the option is active, he cannot enter Nether or End portals.
-- While aggressive, he checks if he is stuck or trapped, and if he is, he drinks a Turtle Master potion and activates passive regen to avoid being cheesed.
+- Checks how long it has been since he was near the tent, and if more than 5 minutes have passed, he uses an ender pearl to return home; if the option is active, he cannot enter Nether or End portals. The same option also makes him teleport back to the tent 3 seconds after being stuck in a wall.
+- While aggressive, he checks if he is stuck or trapped, and if he is, he drinks a Turtle Master potion and activates passive regen to avoid being cheesed. The same option also prevents him from going under 50% health when suffocating inside walls.
 
 He has a counter that increments when the following conditions are met: has not moved at least 4 blocks from the last recorded position, has been hit in the last 2 seconds, has not attacked for at least 5 seconds. When one of the conditions no longer applies, it resets the recorded position and the counter.
 
