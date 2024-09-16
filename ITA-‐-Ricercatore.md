@@ -167,17 +167,16 @@ Possiede i seguenti effetti unici:
 
 </details>
 
-### Anticheese
+### Anti-cheese
 
 <details>
-<summary>Anticheese</summary>
+<summary>Anti-cheese</summary>
 
 Ci sono due sistemi anti exploit/cheat configurabili dalle impostazioni:
 
--   Controlla quanto tempo è passato dall'ultima volta in cui è stato nei pressi della tenda, e se sono passati più di 5 minuti usa una ender pearl per tornare a casa; se l'opzione è attiva non può entrare nei portali del Nether o dell'End.
--   Mentre è aggressivo controlla se è bloccato o intrappolato, e se lo è beve una pozione del Maestro delle Tartarughe e attiva un regen passivo per non lasciarsi cheesare.
-
-Ha un contatore che viene incrementato quando valgono le seguenti condizioni: non si è allontanato di almeno 4 blocchi dall'ultima posizione registrata, è stato colpito negli ultimi 2 secondi, non attacca da almeno 5 secondi. Quando smette di valere una delle condizioni resetta la posizione registrata e il contatore.
+- Controlla quanto tempo è passato dall'ultima volta in cui è stato nei pressi della tenda, e se sono passati più di 5 minuti usa una ender pearl per tornare a casa; se l'opzione è attiva non può entrare nei portali del Nether o dell'End. La stessa opzione lo fa tornare alla tenda quando è bloccato da più di tre secondi dentro un muro.
+- Mentre è aggressivo controlla se è bloccato o intrappolato, e se lo è beve una pozione del Maestro delle Tartarughe e attiva un regen passivo per non lasciarsi cheesare. La stessa opzione gli impedisce di prendere danno da soffocamento quando è sotto il 50% di vita.
+    - Ha un contatore che viene incrementato quando valgono le seguenti condizioni: non si è allontanato di almeno 4 blocchi dall'ultima posizione registrata, è stato colpito negli ultimi 2 secondi, non attacca da almeno 5 secondi. Quando smette di valere una delle condizioni resetta la posizione registrata e il contatore.
 
 </details>
 
