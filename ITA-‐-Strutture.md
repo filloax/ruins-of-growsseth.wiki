@@ -12,15 +12,16 @@ Creata da Vovalcool.
 <details>
 <summary>Biomi in cui spawna</summary>
 
-- `#minecraft:is_forest`
-- `#minecraft:is_hill`
-- `#minecraft:is_jungle`
-- `#minecraft:is_savanna`
-- `#minecraft:is_taiga,`
-- `minecraft:plains`
-- `minecraft:sunflower_plains`
-- `minecraft:snowy_plains`
-- `minecraft:ice_spikes`
+```json
+"#c:is_forest",
+"#c:is_hill",
+"#c:is_jungle",
+"#c:is_plains",
+"#c:is_savanna",
+"#c:is_snowy_plains",
+"#c:is_taiga",
+"minecraft:ice_spikes"
+```
 </details>
 
 <details>
@@ -55,7 +56,9 @@ Creata da Reivaxelain.
 <details>
 <summary>Biomi in cui spawna</summary>
 
-- `minecraft:dripstone_caves`
+```json
+"minecraft:dripstone_caves"
+```
 </details>
 
 <details>
@@ -83,7 +86,7 @@ Non credo sia necessario indicarne l'autore...
 
 ## Le case dei costruttori di golem
 
-![Senzanome](https://github.com/filloax/ruins-of-growsseth/assets/86307814/8884d8fd-43f1-4d71-bacd-f5aec15e8e8a)
+![golem_house](https://github.com/filloax/ruins-of-growsseth/assets/86307814/8884d8fd-43f1-4d71-bacd-f5aec15e8e8a)
 
 I villici devono pur costruire i golem da qualche parte. Queste officine (alcune più pratiche di altre) spawnano insieme alle altre case nei villaggi.
 
@@ -143,8 +146,9 @@ Creata da Reivaxelain.
 <details>
 <summary>Biomi in cui spawna</summary>
 
-- `minecraft:frozen_peaks`,
-- `minecraft:stony_peaks`
+```json
+"#c:is_mountain/peak"
+```
 </details>
 
 <details>
@@ -172,14 +176,14 @@ Creata da Reivaxelain.
 <details>
 <summary>Biomi in cui spawna</summary>
 
-- `#minecraft:is_hill`,
-- `#minecraft:is_savanna`,
-- `minecraft:meadow`,
-- `minecraft:forest`,
-- `minecraft:flower_forest`,
-- `minecraft:bamboo_jungle`,
-- `minecraft:jungle`,
-- `minecraft:plains`
+```json
+"#c:is_hill",
+"#c:is_forest",
+"#c:is_jungle",
+"#c:is_plains",
+"#c:is_savanna",
+"minecraft:meadow"
+```
 </details>
 
 <details>
@@ -209,8 +213,10 @@ Casa creata intera da Vovalcool, poi resa in rovina da Reivaxelain.
 <details>
 <summary>Biomi in cui spawna</summary>
 
-- `minecraft:meadow`,
-- `minecraft:flower_forest`
+```json
+"#c:is_flower_forest",
+"minecraft:meadow"
+```
 </details>
 
 <details>
@@ -235,9 +241,9 @@ Creata da bb01.
 <details>
 <summary>Biomi in cui spawna</summary>
 
-- `minecraft:taiga`,
-- `minecraft:old_growth_pine_taiga`,
-- `minecraft:old_growth_spruce_taiga`
+```json
+"#c:is_taiga"
+```
 </details>
 
 <details>
@@ -264,8 +270,9 @@ Creata da Reivaxelain.
 <details>
 <summary>Biomi in cui spawna</summary>
 
-- `minecraft:deep_ocean`,
-- `minecraft:deep_cold_ocean`
+```json
+"#c:is_deep_ocean"
+```
 </details>
 
 <details>
@@ -296,15 +303,14 @@ Creata da Reivaxelain.
 <details>
 <summary>Biomi in cui spawna</summary>
 
-- `#minecraft:is_hill`,
-- `#minecraft:is_savanna`,
-- `minecraft:meadow`,
-- `minecraft:forest`,
-- `minecraft:flower_forest`,
-- `minecraft:bamboo_jungle`,
-- `minecraft:jungle`,
-- `minecraft:plains`
-
+```json
+"#c:is_hill",
+"#c:is_forest",
+"#c:is_jungle",
+"#c:is_plains",
+"#c:is_savanna",
+"minecraft:meadow"
+```
 </details>
 
 <details>
@@ -333,9 +339,9 @@ Creata da bb01.
 <details>
 <summary>Biomi in cui spawna</summary>
 
-- `minecraft:deep_ocean`,
-- `minecraft:deep_lukewarm_ocean`,
-- `minecraft:deep_cold_ocean`
+```json
+"#c:is_deep_ocean"
+```
 </details>
 
 <details>
