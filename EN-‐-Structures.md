@@ -12,15 +12,16 @@ Created by Vovalcool.
 <details>
 <summary>Biomes</summary>
 
-- `#minecraft:is_forest`
-- `#minecraft:is_hill`
-- `#minecraft:is_jungle`
-- `#minecraft:is_savanna`
-- `#minecraft:is_taiga,`
-- `minecraft:plains`
-- `minecraft:sunflower_plains`
-- `minecraft:snowy_plains`
-- `minecraft:ice_spikes`
+```json
+"#c:is_forest",
+"#c:is_hill",
+"#c:is_jungle",
+"#c:is_plains",
+"#c:is_savanna",
+"#c:is_snowy_plains",
+"#c:is_taiga",
+"minecraft:ice_spikes"
+```
 </details>
 
 <details>
@@ -55,7 +56,9 @@ Created by Reivaxelain.
 <details>
 <summary>Biomes</summary>
 
-- `minecraft:dripstone_caves`
+```json
+"minecraft:dripstone_caves"
+```
 </details>
 
 <details>
@@ -81,7 +84,7 @@ It doesn't spawn naturally; it's intended to be used in gamemaster mode to mark 
 
 ## Golem Forger House
 
-![Senzanome](https://github.com/filloax/ruins-of-growsseth/assets/86307814/8884d8fd-43f1-4d71-bacd-f5aec15e8e8a)
+![golem_house](https://github.com/filloax/ruins-of-growsseth/assets/86307814/8884d8fd-43f1-4d71-bacd-f5aec15e8e8a)
 
 Villagers have to build golems somewhere. These workshops (some more practical than others) spawn along with other houses in villages.
 
@@ -119,8 +122,9 @@ Created by Reivaxelain.
 <details>
 <summary>Biomes</summary>
 
-- `minecraft:frozen_peaks`,
-- `minecraft:stony_peaks`
+```json
+"#c:is_mountain/peak"
+```
 </details>
 
 <details>
@@ -148,54 +152,19 @@ Created by Reivaxelain.
 <details>
 <summary>Biomes</summary>
 
-- `#minecraft:is_hill`,
-- `#minecraft:is_savanna`,
-- `minecraft:meadow`,
-- `minecraft:forest`,
-- `minecraft:flower_forest`,
-- `minecraft:bamboo_jungle`,
-- `minecraft:jungle`,
-- `minecraft:plains`
+```json
+"#c:is_hill",
+"#c:is_forest",
+"#c:is_jungle",
+"#c:is_plains",
+"#c:is_savanna",
+"minecraft:meadow"
+```
 </details>
 
 <details>
 <summary>Loot</summary>
 1 Growsseth forging schematic (for the smithing table), 2 books with random enchantments between levels 10 and 20 (for the anvil or grindstone), 1-3 iron swords, 10-20 iron ingots, chance for the disc "Abbandonati" or a fragment for the disc "Ballata del Respawn".
-</details>
-
-<details>
-<summary>Spoiler</summary>
-The painting hides a secret...
-</details>
-
-<br><br>
-
-## The Abandoned Forge
-
-![forge](https://github.com/filloax/ruins-of-growsseth/assets/86307814/a580cdfc-6249-4e10-bd4b-a5a40a590445)
-
-Originally cut content, now an integral part of the mod.
-
-It shows the player the existence of all the blocks related to forging and upgrading weapons and armor: anvil, grindstone, forging bench, and smelting furnace. It contains a painting of the Wither (as foreshadowing/hint on how to create it) and a destroyed portal to indicate the connection with the Nether.
-
-Created by Reivaxelain.
-
-<details>
-<summary>Biomes</summary>
-
-- `#minecraft:is_hill`,
-- `#minecraft:is_savanna`,
-- `minecraft:meadow`,
-- `minecraft:forest`,
-- `minecraft:flower_forest`,
-- `minecraft:bamboo_jungle`,
-- `minecraft:jungle`,
-- `minecraft:plains`
-</details>
-
-<details>
-<summary>Loot</summary>
-1-2 Growsseth forging schematics (for the forging bench), 2 books with random level enchantments between 10 and 20 (for the anvil or grindstone), 1-3 iron swords, 10-20 iron ingots, chance for the disc "Abbandonati" or a fragment for the disc "Ballata del Respawn".
 </details>
 
 <details>
@@ -220,8 +189,10 @@ House entirely created by Vovalcool, then tweaked into ruins by Reivaxelain.
 <details>
 <summary>Biomes</summary>
 
-- `minecraft:meadow`,
-- `minecraft:flower_forest`
+```json
+"#c:is_flower_forest",
+"minecraft:meadow"
+```
 </details>
 
 <details>
@@ -246,9 +217,9 @@ Created by bb01.
 <details>
 <summary>Biomes</summary>
 
-- `minecraft:taiga`,
-- `minecraft:old_growth_pine_taiga`,
-- `minecraft:old_growth_spruce_taiga`
+```json
+"#c:is_taiga"
+```
 </details>
 
 <details>
@@ -277,8 +248,9 @@ Created by Reivaxelain.
 <details>
 <summary>Biomes</summary>
 
-- `minecraft:deep_ocean`,
-- `minecraft:deep_cold_ocean`
+```json
+"#c:is_deep_ocean"
+```
 </details>
 
 <details>
@@ -307,15 +279,14 @@ Created by Reivaxelain.
 <details>
 <summary>Biomes</summary>
 
-- `#minecraft:is_hill`,
-- `#minecraft:is_savanna`,
-- `minecraft:meadow`,
-- `minecraft:forest`,
-- `minecraft:flower_forest`,
-- `minecraft:bamboo_jungle`,
-- `minecraft:jungle`,
-- `minecraft:plains`
-
+```json
+"#c:is_hill",
+"#c:is_forest",
+"#c:is_jungle",
+"#c:is_plains",
+"#c:is_savanna",
+"minecraft:meadow"
+```
 </details>
 
 <details>
@@ -342,9 +313,9 @@ Created by bb01.
 <details>
 <summary>Biomes</summary>
 
-- `minecraft:deep_ocean`,
-- `minecraft:deep_lukewarm_ocean`,
-- `minecraft:deep_cold_ocean`
+```json
+"#c:is_deep_ocean"
+```
 </details>
 
 <details>
