@@ -1,3 +1,6 @@
+Note: to update with new biome tags.
+
+
 ## Researcher's Tent
 
 ![researcher_tent](https://github.com/filloax/ruins-of-growsseth/assets/86307814/0836f9a0-2833-42c9-8429-ddfa6ebf2ba9)
@@ -208,7 +211,7 @@ The painting hides a secret...
 
 ![beekeeper_house](https://github.com/filloax/ruins-of-growsseth/assets/86307814/3e1e09cc-7ea3-4e07-8389-c84de148c8c8)
 
-A ruined cottage that can be found in flowered forests and meadows. The homeowner, now a zombie, continues steadfastly to take care of his bees (cannot burn like normal zombies, has a hidden stone button under the hat).
+A ruined cottage that can be found in flowered forests and meadows. The homeowner, now a zombie, continues steadfastly to take care of her bees (cannot burn like normal zombies, has a hidden stone button under the hat).
 
 This structure exists to teach everything about beekeeping in the game and the things connected to it (candles, campfires, etc.).
 
