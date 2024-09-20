@@ -22,7 +22,7 @@ La mod è attualmente in Beta, potrebbero esserci dei problemi. Per ulteriori in
 ## Caratteristiche
 
 <details>
-<summary>Features</summary>
+<summary>Caratteristiche</summary>
 
 Per tutti i dettagli visita la [Wiki](https://github.com/filloax/ruins-of-growsseth/wiki).
 
