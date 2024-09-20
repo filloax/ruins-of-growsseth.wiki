@@ -23,6 +23,5 @@ Conosciamo già questi problemi, non sono ancora corretti perchè sono rari e di
 Abbiamo alcune idee per la mod anche dopo la 1.0, ecco alcune possibilità (**non assicuriamo niente**, i piani potrebbero cambiare in corso d'opera o rivelarsi poco fattibili)
 
 - Nuove quest con un certo NPC di Egobalego
-- Compatibilità con mod di biomi
 - Libro delle quest in stile sito originali
 - Varianti delle strutture
