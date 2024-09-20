@@ -21,6 +21,5 @@ We are already aware of these issues, but they are not yet fixed because they ar
 We have some ideas for the mod even after version 1.0; here are some possibilities (**we don't guarantee anything**, plans may change during development or prove unfeasible):
 
 - New quests with a certain NPC from Egobalego
-- Compatibility with biome mods
 - Quest book in the style of the original site
 - Variants of structures
