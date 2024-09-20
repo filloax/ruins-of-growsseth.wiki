@@ -1,3 +1,6 @@
+Nota: da aggiornare con i nuovi tag per i biomi delle strutture.
+
+
 ## La tenda del ricercatore
 
 ![researcher_tent](https://github.com/filloax/ruins-of-growsseth/assets/86307814/0836f9a0-2833-42c9-8429-ddfa6ebf2ba9)
@@ -197,7 +200,7 @@ Il quadro nasconde un segreto...
 
 ![beekeeper_house](https://github.com/filloax/ruins-of-growsseth/assets/86307814/3e1e09cc-7ea3-4e07-8389-c84de148c8c8)
 
-Una casetta in rovina che si può trovare nelle foreste fiorite e nei prati. Il padrone di casa ormai zombie continua imperterrito (non può bruciare come gli zombie normali, ha un pulsante di pietra nascosto sotto il cappello) a prendersi cura delle sue api.
+Una casetta in rovina che si può trovare nelle foreste fiorite e nei prati. La padrona di casa ormai zombie continua imperterrita (non può bruciare come gli zombie normali, ha un pulsante di pietra nascosto sotto il cappello) a prendersi cura delle sue api.
 
 Questa struttura esiste per insegnare tutto ciò che riguarda l'apicoltura nel gioco e le cose collegate ad essa (candele, fuochi da campo ecc.).
 
