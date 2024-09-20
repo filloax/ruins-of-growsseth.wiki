@@ -41,7 +41,7 @@ Ha per impostazione predefinita una progressione simile a una quest, sbloccando 
 
 ### Oggetti e easter egg
 
-La mod include molti dischi musicali con musica dalla comunità di Cydonia&Chiara, specialmente da [Il Coro di Mammonk](https://www.youtube.com/@IlCoroDiMammonk). I brani attualmente inclusi sono:
+La mod include molti dischi musicali con musica dalla comunità di Cydonia&Chiara, specialmente da [Il Coro di Mammonk](https://www.youtube.com/@IlCoroDiMammonk). I brani inclusi sono:
 
 - Binobinooo
 - Giorgio Cubetti
