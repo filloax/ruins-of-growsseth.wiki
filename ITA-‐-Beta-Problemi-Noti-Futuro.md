@@ -2,14 +2,11 @@
 
 La mod come detto nella pagina è in **beta**, ma è perlopiù completa per le funzionalità iniziali. Ci sono alcuni problemi minori e funzionalità da completare prima della 1.0, per trasparenza elenchiamo i punti principali di feature mancanti prima di avere la 1.0:
 
-- Adattamento inglese completo (attualmente parziale/fatto a macchina)
 - Opzioni per rendere i vari testi "indipendenti" da Growsseth di flavor e più vicini a Minecraft base
 - Reworkare alcuni testi delle strutture per essere fruibili in modo propriamente autonomo senza rimandi al sito/run originale
 - Migliore gestione di molteplici Entity Ricercatore nel mondo (teletrasporto tra tende con animazione)
 - Altri trigger di dialoghi per il Ricercatore
 - Migliorare il comportamento multiplayer
-
-Il disco Ancora Qui del [Coro di Mammonk](https://www.youtube.com/@IlCoroDiMammonk) non è ancora disponibile, ma dovrebbe diventarlo in futuro.
 
 ### Problemi noti
 
