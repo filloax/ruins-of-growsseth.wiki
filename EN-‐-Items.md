@@ -28,7 +28,7 @@ The various music discs of the mod. They are like vanilla discs, but holding Shi
 - Elogio a Padre Mammonk - Golem House
 </details>
 
-### Forging Template
+### Smithing Template
 
 Found in the Abandoned Forge and the Enchanter's Tower, it allows to have the Growsseth armor trim.
 
