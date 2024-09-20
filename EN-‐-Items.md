@@ -28,8 +28,6 @@ The various music discs of the mod. They are like vanilla discs, but holding Shi
 - Elogio a Padre Mammonk - Golem House
 </details>
 
-"Ancora Qui" music disc is obtainable but without audio, which will be added in the future.
-
 ### Forging Template
 
 Found in the Abandoned Forge and the Enchanter's Tower, it allows to have the Growsseth armor trim.
