@@ -28,8 +28,6 @@ I vari dischi musicali della mod. Sono come i dischi vanilla, ma tenendo premuto
 - Elogio a Padre Mammonk - Casa del golem
 </details>
 
-il disco "Ancora Qui" è al momento ottenibile ma senza audio, il quale sarà disponibile in futuro.
-
 ### Schema di forgiatura
 
 Trovabile nella forgia e nella torre del mago, permette di avere il simbolo di Growsseth sulla propria armatura.
