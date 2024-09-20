@@ -106,7 +106,7 @@ In both versions: chance for the disc "Elogio a Padre Mammonk" or a fragment for
 </details>
 
 <details>
-<summary>Notea and /locate</summary>
+<summary>Notes and /locate</summary>
 
 Being a village house and not a structure in itself, it can't be found with /locate as usual. If you want to find it with commands, you can use the[`/glocate`](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Mod-commands#glocate) command, with one of these IDs:
 
