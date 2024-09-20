@@ -2,13 +2,10 @@
 
 As mentioned on the page, the mod is in **beta**, but it is mostly complete for the initial features. There are some minor issues and functionalities to be completed before version 1.0. For transparency, here are the main missing features before reaching version 1.0:
 
-- Complete English adaptation (currently partial/machine translated)
 - Options to make various texts more "independent" from Growsseth (aka original Twitch series) flavor and closer to vanilla Minecraft
 - Better handling of multiple Researcher Entities in the world (teleportation between tents with animation)
 - Additional dialogue triggers for the Researcher
 - Improved multiplayer behavior
-
-The "Ancora Qui" disc by [Coro di Mammonk](https://www.youtube.com/@IlCoroDiMammonk) is not yet available but should become so in the future.
 
 ### Known Issues
 
