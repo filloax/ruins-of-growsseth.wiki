@@ -105,6 +105,27 @@ Zombie houses: 0-1 pair of shears, 2-6 iron ingots, 0-3 pumpkin seeds.
 In both versions: chance for the disc "Elogio a Padre Mammonk" or a fragment for the disc "Ballata del Respawn".
 </details>
 
+<details>
+<summary>Notea and /locate</summary>
+
+Being a village house and not a structure in itself, it can't be found with /locate as usual. If you want to find it with commands, you can use the[`/glocate`](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Mod-commands#glocate) command, with one of these IDs:
+
+| House ID                                               | ID of the village to search for |
+| :----------------------------------------------------- | :------------------------------ |
+| `growsseth:village/plains/plains_golem_house`          | `minecraft:village_plains`      |
+| `growsseth:village/plains/plains_golem_house_zombie`   | `minecraft:village_plains`      |
+| `growsseth:village/desert/desert_golem_house`          | `minecraft:village_desert`      |
+| `growsseth:village/desert/desert_golem_house_zombie`   | `minecraft:village_desert`      |
+| `growsseth:village/taiga/taiga_golem_house`            | `minecraft:village_taiga`       |
+| `growsseth:village/taiga/taiga_golem_house_zombie`     | `minecraft:village_taiga`       |
+| `growsseth:village/snowy/snowy_golem_house`            | `minecraft:village_snowy`       |
+| `growsseth:village/snowy/snowy_golem_house_zombie`     | `minecraft:village_snowy`       |
+| `growsseth:village/savanna/savanna_golem_house`        | `minecraft:village_savanna`     |
+| `growsseth:village/savanna/savanna_golem_house_zombie` | `minecraft:village_savanna`     |
+
+The house variants are available in [Gamemaster mode](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Gamemaster-Mode) as standalone structures that can be manually placed.
+</details>
+
 <br><br>
 
 
