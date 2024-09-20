@@ -14,7 +14,7 @@ In ultimo, la mod include una *console da Gamemaster*, per "masterare" la run di
 alla run di Cydonia, con spawn di strutture, modifiche agli scambi, invio notifiche e altro.
 
 <b><span style="font-size: 1.1em; color: yellow">
-La mod è attualmente in Beta, potrebbero esserci dei problemi e la traduzione in inglese potrebbe essere imprecisa. Per ulteriori info vedi [Beta / Problemi Noti / Futuro](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Beta-Problemi-Noti-Futuro)
+La mod è attualmente in Beta, potrebbero esserci dei problemi. Per ulteriori info vedi [Beta / Problemi Noti / Futuro](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Beta-Problemi-Noti-Futuro)
 </span></b>
 
 <img alt="screen torre" src="https://cdn.modrinth.com/data/cached_images/3ef6a4b40d0304e5b4a7b745af86939fe275f35c.webp" width="350">
@@ -49,18 +49,15 @@ La mod include molti dischi musicali con musica dalla comunità di Cydonia&Chiar
 - Giorgio Finding Home
 - Giorgio Cub8bit
 - Abbandonati
+- Ancora Qui
 - Sega di Niente
 - La Ballata Del Respawn
 - La Missiva Nell'Ombra
 - Odi et Amo
 - Oursteps
 - Elogio a Padre Mammonk
-- Pesci Strani
-
-I dischi dei seguenti brani sono già implementati nella mod, ma per questioni di copyright l'audio non è ancora presente, e arriverà con uno dei primi aggiornamenti:
-
-- Ancora Qui
 - Il Tesoro Di CacoCaco
+- Pesci Strani
 
 Alcuni dischi permettono tramite il crafting con schegge di ametista per trasformarli in versioni vocali.
 Altri oggetti includono uno schema per armatura, un coccio per vasi e un motivo per stendardo con il logo di Cydonia, più ricompense speciali per concludere la storia, in un modo o nell'altro.
@@ -121,7 +118,7 @@ Collaboratori:
 - Farcr (Texture di Guber)
 
 Artisti musicali:
-- Il Coro di Mammonk (**in arrivo!**) (Ancora Qui, La Ballata Del Respawn, Il Tesoro Di CacoCaco, La Missiva Nell'Ombra, Odi et Amo, Oursteps, Elogio a Padre Mammonk, Pesci Strani)
+- Il Coro di Mammonk (Ancora Qui, La Ballata Del Respawn, Il Tesoro Di CacoCaco, La Missiva Nell'Ombra, Odi et Amo, Oursteps, Elogio a Padre Mammonk, Pesci Strani)
 - Singalek (Binobinooo, Giorgio Cubetti, Giorgio Lo-Fi)
 - HunterProduction (Giorgio Finding Home)
 - Ako & R-E-M (Abbandonati)
