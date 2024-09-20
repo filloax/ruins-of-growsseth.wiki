@@ -110,7 +110,6 @@ In tutte e due le versioni: forse il disco Elogio a Padre Mammonk o un frammento
 
 Essendo una casa di villaggio e non una struttura a sè stante, non è possibile trovarla con /locate normalmente. Se la si vuole trovare con comandi, si può usare il comando [`/glocate`](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Comandi-mod#glocate), con uno di questi ID:
 
-
 | ID casa                                                | ID villaggio da cercare     |
 | :----------------------------------------------------- | :-------------------------- |
 | `growsseth:village/plains/plains_golem_house`          | `minecraft:village_plains`  |
@@ -124,8 +123,7 @@ Essendo una casa di villaggio e non una struttura a sè stante, non è possibile
 | `growsseth:village/savanna/savanna_golem_house`        | `minecraft:village_savanna` |
 | `growsseth:village/savanna/savanna_golem_house_zombie` | `minecraft:village_savanna` |
 
-In modalità Gamemaster sono presenti varianti di questa casa come struttura standalone da poter piazzare.
-
+In [modalità Gamemaster](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Modalit%C3%A0-Gamemaster) sono presenti varianti di questa casa come struttura standalone da poter piazzare.
 </details>
 
 <br><br>
