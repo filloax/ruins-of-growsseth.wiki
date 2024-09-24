@@ -18,7 +18,7 @@ When any player visits all the structures except one (not including secondary on
 <details>
 <summary>Interrupted Research</summary>
 
-Once all the structures have been discovered, the Researcher will no longer be present in the tent, but the hatch to the basement under the tent will be uncovered. Inside the basement, the Researcher will be found, now zombified. A diary left on the lectern will provide information on possible courses of action, and the final outcome depends on the player's actions.
+Once all the structures (including the tent) have been discovered, the Researcher will no longer be present in the tent, but the hatch to the basement under the tent will be uncovered. Inside the basement, the Researcher will be found, now zombified. A diary left on the lectern will provide information on possible courses of action, and the final outcome depends on the player's actions.
 
 If the Zombie Researcher (which is a normal Zombie Villager with a special skin and modified stats and behavior) is killed, the quest ends and he drops his **Researcher's Dagger** and the **Researcher's Horn**, a special commemorative goat horn.
 
