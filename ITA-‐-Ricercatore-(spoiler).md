@@ -18,7 +18,7 @@ Quando un giocatore qualsiasi visita tutte le strutture (non extra) tranne una, 
 <details>
 <summary>Ricerca interrotta</summary>
 
-Una volta scoperte tutte le strutture (tenda inclusa), il Ricercatore non sarà più presente nella tenda, ma la botola per lo scantinato sotto la tenda sarà scoperta
+Una volta scoperte tutte le strutture, il Ricercatore non sarà più presente nella tenda, ma la botola per lo scantinato sotto la tenda sarà scoperta
 e dentro allo scantinato si troverà il Ricercatore, ora zombificato. Un diario lasciato sul leggio darà informazioni su possibili strade per il da farsi, e l'esito finale dipende dalle azioni del giocatore.
 
 Se il Ricercatore Zombie (che è un semplice villico zombi con una skin speciale e statistiche e comportamento modificati) viene ucciso, la quest finisce e droppa il suo **Pugnale del Ricercatore**, e il **Corno del Ricercatore**, uno speciale corno di capra commemorativo.
