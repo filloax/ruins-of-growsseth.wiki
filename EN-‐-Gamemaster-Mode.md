@@ -21,4 +21,4 @@ that. It also allows to monitor the Gamemaster mode status and connections.
 
 Important note: Always remember to test the various events in a test world before the actual session!
 
-Another important note: Spawning a structure generates the corresponding map exchange.
+Another important note: Spawning a structure generates the corresponding map trade.
