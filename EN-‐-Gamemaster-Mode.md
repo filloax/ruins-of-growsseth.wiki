@@ -10,7 +10,7 @@ The first launch will take some time (for the techies: as it needs to create a P
 Once finished, the console will open in the browser, and from there you can follow the guides on the various pages.
 
 One of the simplest methods to make the server accessible externally is by using [Ngrok](https://ngrok.com/).
-<details> <summary>Brief Guide for Ngrok</summary>
+<details> <summary>Brief guide for Ngrok</summary>
 
 - Go to the [dashboard](https://dashboard.ngrok.com/) on the Ngrok website (it should open on the "Setup & Installation" page; you need to create an account to access it);
 - Install ngrok from the terminal with the command ```choco install ngrok``` or by directly downloading the .exe file (under the "Download" tab next to "Chocolatey"), if the previous command doesn’t work;
