@@ -9,9 +9,9 @@ Una volta fatto ciò, scaricate dalle release corrispondente alla versione della
 Il primo avvio richiederà un po' di tempo (per gli smanettoni: crea un ambiente virtuale di Python all'interno della cartella e installa le dipendenze per avviare la webapp).
 Una volta finito si aprirà nel browser la console, e da lì si possono seguire le guide delle varie pagine.
 
-Uno dei metodi più semplici per rendere accessibile il server dall'esterno è quello di usare [ngrok](https://ngrok.com/).
+Uno dei metodi più semplici per rendere accessibile il server dall'esterno è quello di usare [Ngrok](https://ngrok.com/).
 <details>
-<summary>Breve guida</summary>
+<summary>Breve guida per Ngrok</summary>
 
 - Andare nella [dashboard](https://dashboard.ngrok.com) sul sito di Ngrok (dovrebbe aprirsi sulla pagina "Setup & Installation", bisogna creare un account per accedervi);
 - Installare ngrok da terminale con il comando ```choco install ngrok``` o scaricando direttamente l'exe (tab "Download" affianco a "Chocolatey") se non funziona;
