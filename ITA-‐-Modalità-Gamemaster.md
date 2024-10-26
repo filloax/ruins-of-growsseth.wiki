@@ -14,7 +14,7 @@ Uno dei metodi più semplici per rendere accessibile il server dall'esterno è q
 <summary>Breve guida per Ngrok</summary>
 
 - Andare nella [dashboard](https://dashboard.ngrok.com) sul sito di Ngrok (dovrebbe aprirsi sulla pagina "Setup & Installation", bisogna creare un account per accedervi);
-- Installare ngrok da terminale con il comando ```choco install ngrok``` o scaricando direttamente l'exe (tab "Download" affianco a "Chocolatey") se non funziona;
+- Installare ngrok da terminale con il comando ```choco install ngrok``` o scaricando direttamente l'exe (tab "Download" affianco a "Chocolatey"), se questo non funziona;
 - Copiare il comando che inizia con ```ngrok config add-authtoken``` ed eseguirlo da terminale per eseguire l'accesso (se si ha scaricato l'exe bisogna prima aprirlo per avere il terminale nella cartella giusta);
 - Per aprire il server basta usare nello stesso modo il comando ```ngrok http 5000``` (5000 è la porta del localhost su cui runna la console) ogni volta che si usa Egobalego at Home.
 </details>
