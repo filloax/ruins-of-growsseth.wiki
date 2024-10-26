@@ -13,16 +13,17 @@ One of the simplest methods to make the server accessible externally is by using
 <details> <summary>Brief guide for Ngrok</summary>
 
 - Go to the [dashboard](https://dashboard.ngrok.com/) on the Ngrok website (it should open on the "Setup & Installation" page; you need to create an account to access it);
-- Install ngrok from the terminal with the command ```choco install ngrok``` or by directly downloading the .exe file (under the "Download" tab next to "Chocolatey"), if the previous command doesn’t work;
+- Install Ngrok from the terminal with the command ```choco install ngrok``` or by directly downloading the .exe file (under the "Download" tab next to "Chocolatey"), if the previous command doesn’t work;
 - Copy the command starting with ```ngrok config add-authtoken``` and run it in the terminal to log in (if you've downloaded the .exe file, run it first to set the terminal to the correct folder);
-- To open the server, simply use the command ```ngrok http 5000``` (5000 is the port on localhost where the console runs) in the same way every time you use Egobalego at Home.
+- From the [domains section](https://dashboard.ngrok.com/domains) of the Ngrok dashboard claim your free static domain and save it somewhere;
+- To open the server, simply use the command ```ngrok http --url=<YOUR-STATIC-DOMAIN> 5000``` (5000 is the port on localhost where the console runs) in the same way every time you use Egobalego at Home.
 </details>
 
 Moving on to the mod configuration for those who will connect to the endpoint, it is recommended that you configure the mod on their behalf to avoid spoilers. Here are the steps to follow:
 
 - Open the game to generate the ```ruins-of-growsseth.jsonc``` configuration file in the ```config``` folder of your modded instance.
 - Disable the spawn of all structures in the ```structures``` category.
-- Go to the web section, enable web synchronization (first option), and set the URL of your server (if you are using Ngrok it's the link in the terminal that goes ```https:// ... ngrok-free.app```). If you think it might be useful, also enable the remote commands setting to execute any type of vanilla command (it is assumed that the person relying on you trusts you not to cause any harm).
+- Go to the web section, enable web synchronization (first option), and set the URL of your server (if you are using Ngrok it's your static domain). If you think it might be useful, also enable the remote commands setting to execute any type of vanilla command (it is assumed that the person relying on you trusts you not to cause any harm).
 - Pass the config file and have it placed in the instance of the person who will be playing, and you can finally start!
 
 If you are a server admin, you can also use the `/gmaster` [command](./EN-‐-Mod-commands) to do the configuration in-game from your server, if you prefer 
