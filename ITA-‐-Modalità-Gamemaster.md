@@ -27,7 +27,7 @@ Passando alla configurazione della mod per chi si connetterà all'endpoint, è c
 - Andate nella sezione web, attivate la sincronizzazione web (prima opzione) e impostate l'URL del vostro server (se stai usando Ngrok è il tuo dominio statico). Se pensate possa servirvi attivate anche l'impostazione comandi remoti per eseguire qualsiasi tipo di comando vanilla (si presume che la persona che si affida a voi abbia fiducia che non facciate danni).
 - Passate il file di config e fatelo mettere nella istanza di chi deve giocare, e potete finalmente iniziare!
 
-Se sei un admin di un server, puoi anche usare il [comando](./ITA-‐-Comandi-mod) `/gmaster` per configurare il tutto ingame, e anche per monitorare lo stato e le connessioni della modalità GM.
+Se siete admin di un server, potete anche usare il [comando](./ITA-‐-Comandi-mod) `/gmaster` per configurare il tutto ingame, e anche per monitorare lo stato e le connessioni della modalità GM.
 
 Nota importante: ricordate sempre di testare in un mondo di prova i vari eventi prima della sessione vera e propria!
 
