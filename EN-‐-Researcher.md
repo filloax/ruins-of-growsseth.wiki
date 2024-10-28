@@ -78,7 +78,7 @@ The researcher has numerous dialogues for various situations, called *events*. F
 
 The researcher will greet a player upon arrival and departure, differently depending on the time and the time since the last encounter. He might find it annoying if approached too often. He will also react to fights, death, and some interactions with the donkey. Obviously, progress in the story will also be indicated by special dialogues.
 
-Several dialogues are unique and non-repeatable (generally the long ones, like the first greeting).
+Several dialogues are unique and non-repeatable (generally the long ones, like the first greeting). Longer dialogues are split into multiple chat messages, each giving the player the time to read it before passing to the next one (reading time is configurable). Interacting with the researcher when there are queued messages skips the current one.
 
 If a nametag is used on him, the name displayed in dialogues will be changed, and he will react. He will have special comments for some "special" names...
 
