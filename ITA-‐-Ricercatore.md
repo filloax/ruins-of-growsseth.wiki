@@ -79,7 +79,7 @@ Il ricercatore ha numerosi dialoghi per varie situazioni, dette *eventi*. Per l'
 
 Il ricercatore saluterà all'arrivo di un giocatore, all'allontanarsi e in modo diverso in base all'orario e al tempo dall'ultimo incontro. Potrebbe trovare irritante fare avanti e indietro troppo spesso. Reagirà anche a combattimenti, morte, e alcune interazioni con l'asino. Ovviamente il progresso nella storia sarà indicato anche da dialoghi speciali.
 
-Diversi dialoghi sono unici e non ripetibili (generalmente quelli lunghi, come il primo saluto).
+Diversi dialoghi sono unici e non ripetibili (generalmente quelli lunghi, come il primo saluto). I dialoghi più lunghi sono separati in più messaggi in chat, ognuno dei quali dà il tempo di essere letto prima di dare spazio al successivo (il tempo di lettura è configurabile). Interagire con lui mentre ha dialoghi in coda salta il messaggio corrente.
 
 Se viene usato un nametag su di lui, il nome visualizzato nei dialoghi verrà modificato, e reagirà. Su alcuni nomi "speciali" avrà commenti particolari a riguardo...
 
