@@ -73,7 +73,7 @@ Se usato su strutture non della mod, questo comando sarà uguale a `/place`.
 <summary>Gtemplate</summary>
 Da sostituire a booktemplate quando si rilascia l'aggiornamento:
 
-- `/gtemplate [book|sign] @p idlibro`
+- `/gtemplate [book|sign] @p idTemplate`
 
   Fornisce al giocatore specificato un libro/cartello contenente il [template](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Datapack) specificato. Se l'id contiene caratteri speciali (come ad esempio "/") va messo tra virgolette.
 
