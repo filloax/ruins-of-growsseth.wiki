@@ -64,6 +64,19 @@ If used on non-mod structures, this command will be the same as `/place`.
 
   Lists the IDs of all available book templates.
 
+<details>
+<summary>Gtemplate</summary>
+To replace booktemplate when we publish the update:
+
+- `/gtemplate [book|sign] @p templateId`
+
+  Gives the specified player a book/sign containing the specified [template](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Datapack). If special characters are present in the id (like "/"), put it inside quotes.
+
+- `/gtemplate [book|sign] list`
+
+  Lists the IDs of all available book/sign templates.
+</details>
+
 ## Givestructmap
 
 `/givestructmap @p minecraft:stronghold [minecraft:filled_map|growsseth:ruins_map]`
