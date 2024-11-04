@@ -92,7 +92,7 @@ La categoria 'quest-spoiler' è stata spostata sotto perché contenente spoiler:
          * Quanto tempo (in minuti) deve passare tra ogni richiesta al server. Deve essere almeno pari a 10 secondi.
          * Type: Float
          */
-        "dataSyncReloadTime": 1.0,
+        "dataSyncReloadTime": 5.0,
         // ATTENZIONE: controlla la Wiki su GitHub per sapere come usarlo. Crea una connessione websocket con il game-master, permettendogli di controllare la mod in tempo reale. Richiede ricaricare il mondo.
         "liveUpdateService": false,
         // Connettiti solo a utenti fidati!
