@@ -26,7 +26,8 @@ La categoria 'quest-spoiler' è stata spostata sotto perché contenente spoiler:
         "locationTitlesMode": "TITLE",
         // Mostra una piccola notifica quando il ricercatore sblocca nuovi scambi. Funziona solo con gli scambi web e a progresso.
         "newTradeNotifications": true,
-        "disableNpcDialogues": false
+        "disableNpcDialogues": false,
+        "mapCornerIcons": true
     },
     "researcher": {
         // Condivide la memoria tra tutte le entità ricercatore (assumi narrativamente che sia lo 'stesso' ricercatore che si sposta). Si applica al primo spawn o con il comando '/greset'. Influenzerà dialoghi e scambi (ricercatori multipli avranno sempre una offerta casuale di scambi che non cambia). Nel preset del mondo di Growsseth sarà sempre impostata a true.
@@ -81,7 +82,7 @@ La categoria 'quest-spoiler' è stata spostata sotto perché contenente spoiler:
         "randomTradesRefreshTime": 0.0
     },
     "web": {
-        // ATTENZIONE: controlla la Wiki su GitHub per sapere come usarlo. Attiva modalità game-master, permettendo al giocatore a cui ti connetti di controllare elementi della mod e non. Richiede ricarica mondo.
+        // ATTENZIONE: controlla la Wiki su GitHub per sapere come usarlo. Attiva modalità game-master, permettendo al giocatore a cui ti connetti di controllare elementi della mod e non. Richiede ricaricare il mondo.
         "webDataSync": false,
         // Connettiti solo a utenti fidati!
         "dataSyncUrl": "http://localhost:5000",
@@ -92,14 +93,11 @@ La categoria 'quest-spoiler' è stata spostata sotto perché contenente spoiler:
          * Type: Float
          */
         "dataSyncReloadTime": 1.0,
-        // WIP. Se cambiata ingame farà effetto al ricaricamento del mondo..
+        // ATTENZIONE: controlla la Wiki su GitHub per sapere come usarlo. Crea una connessione websocket con il game-master, permettendogli di controllare la mod in tempo reale. Richiede ricaricare il mondo.
         "liveUpdateService": false,
-        // WIP
-        "liveUpdateUrl": "",
-        /*
-         * WIP
-         * Type: Integer
-         */
+        // Connettiti solo a utenti fidati!
+        "liveUpdateUrl": "http://localhost:5000",
+        // Type: Integer
         "liveUpdatePort": -1,
         // Permette al gamemaster di eseguire qualsiasi comando del gioco a distanza.
         "remoteCommandExecution": false
