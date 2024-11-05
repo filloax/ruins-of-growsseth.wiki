@@ -1,3 +1,5 @@
+![immagine](https://github.com/user-attachments/assets/190deeb5-66a3-4a32-8428-7baaa368711d)
+
 Among the downloads in the [Release](https://github.com/filloax/ruins-of-growsseth/releases/latest) section of the mod, you can download an application called Egobalego at Home.
 
 This is the "Gamemaster Console," a web app that allows anyone with permission to take control of the mod in another player's instance and perform actions such as controlling the spawn of structures, dialogues, and exchanges of the researcher, executing commands, and much more!
