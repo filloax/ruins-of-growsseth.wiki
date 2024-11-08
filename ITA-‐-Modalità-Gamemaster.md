@@ -26,7 +26,8 @@ Passando alla configurazione della mod per chi si connetterà all'endpoint, è c
 
 - Aprite il gioco per generare il file di configurazione ```ruins-of-growsseth.jsonc``` nella cartella ```config``` della vostra istanza moddata.
 - Disattivate lo spawn di tutte le strutture dalla categoria ```structures```.
-- Andate nella sezione web, attivate la sincronizzazione web (prima opzione) e impostate l'URL del vostro server (se state usando Ngrok è il vostro dominio statico). Se pensate possa servirvi attivate anche l'impostazione comandi remoti per eseguire qualsiasi tipo di comando vanilla (si presume che la persona che si affida a voi abbia fiducia che non facciate danni).
+- Andate nella sezione web, attivate la sincronizzazione web (prima opzione) e impostate l'URL del vostro server (se state usando Ngrok è il vostro dominio statico).<br>
+Se pensate possa servire attivate anche l'impostazione comandi remoti per eseguire qualsiasi tipo di comando vanilla (si presume che la persona che si affida a voi abbia fiducia che non facciate danni), e il servizio di Live Update per sfruttare la funzionalità del websocket (permette di mandare eventi in tempo reale senza aspettare che la mod ricarichi ogni x minuti; abilitatela e impostate lo stesso URL della sinc. web per usarlo).
 - Passate il file di config e fatelo mettere nella istanza di chi deve giocare, e potete finalmente iniziare!
 
 Se siete admin di un server, potete anche usare il [comando](./ITA-‐-Comandi-mod) `/gmaster` per configurare il tutto ingame, e anche per monitorare lo stato e le connessioni della modalità GM.
