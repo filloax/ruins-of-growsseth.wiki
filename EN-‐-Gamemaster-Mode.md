@@ -25,7 +25,7 @@ Moving on to the mod configuration for those who will connect to the endpoint, i
 
 - Open the game to generate the ```ruins-of-growsseth.jsonc``` configuration file in the ```config``` folder of your modded instance.
 - Disable the spawn of all structures in the ```structures``` category.
-- Go to the web section, enable web synchronization (first option), and set the URL of your server (if you are using Ngrok it's your static domain).<br>If you think it might be useful, also enable the remote commands setting to execute any type of vanilla command (it is assumed that the person relying on you trusts you not to cause any harm), and the Live Update service to make use of the websocket functionality (it allows sending events in real time, instead of waiting for the mod to reload every x minutes; enable it and put the same URL of the web sync setting to use it).
+- Go to the web section, enable web synchronization (first option), and set the URL of your server (if you are using Ngrok it's your static domain).<br>If you think it might be useful, also enable the remote commands setting to execute any type of vanilla command (it is assumed that the person relying on you trusts you not to cause any harm), and the Live Update service to make use of the websocket functionality (it allows sending events in real time instead of waiting for the mod to reload every x minutes; enable it and put the same URL of the web sync setting to use it).
 - Pass the config file and have it placed in the instance of the person who will be playing, and you can finally start!
 
 If you are a server admin, you can also use the `/gmaster` [command](./EN-‐-Mod-commands) to do the configuration in-game from your server, if you prefer 
