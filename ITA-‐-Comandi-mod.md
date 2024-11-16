@@ -1,7 +1,7 @@
 La mod aggiunge diversi comandi, utili per debuggare le sue funzioni o alternativi 
 a comandi vanilla con compatibilità aggiunta per funzionalità della mod.
 
-### Gmaster
+## Gmaster
 
 Permette a admin di un server di configurare la [modalità Gamemaster](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Modalit%C3%A0-Gamemaster), come alternativa al menu di configurazione della mod.
 
@@ -29,7 +29,8 @@ Permette a admin di un server di configurare la [modalità Gamemaster](https://g
 
   Imposta l'indirizzo a cui la mod si connetterà per la modalità Gamemaster.
 
-### Glocate
+
+## Glocate
 
 - `/glocate structure <structure> [timeout] [notify=true]`
 
@@ -48,7 +49,8 @@ Permette a admin di un server di configurare la [modalità Gamemaster](https://g
 
   Ferma esecuzioni in corso di *glocate*, nello specifico tutte quelle lanciate dal giocatore che esegue il comando.
 
-### Gplace
+
+## Gplace
 
 `/gplace <structure> x y z [rotation=random] [usesY=true]`
 
@@ -59,28 +61,16 @@ dal chunk come con `/place`.
 
 Se usato su strutture non della mod, questo comando sarà uguale a `/place`.
 
-## Booktemplate
-
-- `/booktemplate @p idlibro`
-
-  Fornisce al giocatore specificato un libro contenente il [template libro](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Datapack) specificato. Se l'id contiene caratteri speciali (come ad esempio "/") va messo tra virgolette.
-
-- `/booktemplate list`
-
-  Elenca gli ID di tutti i template libro disponibili.
-
-<details>
-<summary>Gtemplate</summary>
-Da sostituire a booktemplate quando si rilascia l'aggiornamento:
+## Gtemplate
 
 - `/gtemplate [book|sign] @p idTemplate`
 
-  Fornisce al giocatore specificato un libro/cartello contenente il [template](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Datapack) specificato. Se l'id contiene caratteri speciali (come ad esempio "/") va messo tra virgolette.
+Fornisce al giocatore specificato un libro/cartello contenente il [template](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Datapack) specificato. Se l'id contiene caratteri speciali (come ad esempio "/") va messo tra virgolette.
 
 - `/gtemplate [book|sign] list`
 
-  Elenca gli ID di tutti i template libro/cartello disponibili.
-</details>
+Elenca gli ID di tutti i template libro/cartello disponibili.
+
 
 ## Givestructmap
 
@@ -97,6 +87,7 @@ Se c'è un Ricercatore entro 25 blocchi, gli fa piazzare un diario sul leggio co
 contenuto specificato, le cui pagine sono separate dalla stringa '==='. Usa contenuto e titolo default
 se non specificati.
 
+
 ## Greset
 
 `/greset researcher|structures|all`
@@ -106,7 +97,7 @@ Resetta dati della mod. Se passato *researcher*, resetta tutti i dati permanenti
 *structures* resetta il progresso nella scoperta delle strutture. *all* esegue tutte le funzioni precedenti.
 
 
-### Gquest [SPOILER]
+## Gquest [SPOILER]
 
 <details>
 <summary>Spoiler</summary>
