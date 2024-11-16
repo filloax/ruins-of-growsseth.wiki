@@ -1,6 +1,7 @@
 The mod adds several commands, useful for debugging its functions or as alternatives to vanilla commands with added compatibility for the mod's features.
 
-### Gmaster
+
+## Gmaster
 
 Allows a server admin to configure the [Gamemaster mode](./EN-‐-Gamemaster-Mode) as an alternative to the mod's configuration menu.
 
@@ -29,7 +30,8 @@ Allows a server admin to configure the [Gamemaster mode](./EN-‐-Gamemaster-Mod
 
   Sets the address that the mod will connect to for Gamemaster mode.
 
-### Glocate
+
+## Glocate
 
 - `/glocate structure <structure> [timeout] [notify=true]`
 
@@ -45,7 +47,8 @@ Allows a server admin to configure the [Gamemaster mode](./EN-‐-Gamemaster-Mod
 
   Stops ongoing *glocate* executions, specifically all those launched by the player who executes the command.
 
-### Gplace
+
+## Gplace
 
 `/gplace <structure> x y z [rotation=random] [usesY=true]`
 
@@ -54,28 +57,17 @@ Similar to `/place structure <structure> x y z`, but allows you to specify addit
 
 If used on non-mod structures, this command will be the same as `/place`.
 
-## Booktemplate
 
-- `/booktemplate @p bookId`
-
-  Gives the specified player a book containing the specified [book template](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Datapack). If special characters are present in the id (like "/"), put it inside quotes.
-
-- `/booktemplate list`
-
-  Lists the IDs of all available book templates.
-
-<details>
-<summary>Gtemplate</summary>
-To replace booktemplate when we publish the update:
+## Gtemplate
 
 - `/gtemplate [book|sign] @p templateId`
 
-  Gives the specified player a book/sign containing the specified [template](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Datapack). If special characters are present in the id (like "/"), put it inside quotes.
+Gives the specified player a book/sign containing the specified [template](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Datapack). If special characters are present in the id (like "/"), put it inside quotes.
 
 - `/gtemplate [book|sign] list`
 
-  Lists the IDs of all available book/sign templates.
-</details>
+Lists the IDs of all available book/sign templates.
+
 
 ## Givestructmap
 
@@ -83,11 +75,13 @@ To replace booktemplate when we publish the update:
 
 Gives the specified player a map pointing to the specified structure/tag structure. You can optionally specify the map item ID to use, between the two in the example.
 
+
 ## Gdiary
 
 `/gdiary title "Content page 1===Content page 2"`
 
 If there is a Researcher within 25 blocks, it makes them place a diary on the lectern containing the specified content, with pages separated by the string '==='. Uses default content and title if not specified.
+
 
 ## Greset
 
