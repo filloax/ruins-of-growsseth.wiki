@@ -90,7 +90,7 @@ If there is a Researcher within 25 blocks, it makes them place a diary on the le
 Resets mod data. If passed *researcher*, it resets all permanent researcher data (it is recommended not to have Researchers loaded to ensure success). *structures* resets the progress in discovering structures. *all* executes all the previous functions.
 
 
-### Gquest [SPOILER]
+## Gquest [SPOILER]
 
 <details>
 <summary>Spoiler</summary>
