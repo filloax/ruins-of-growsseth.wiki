@@ -6,7 +6,7 @@ This is the "Gamemaster Console," a web app that allows anyone with permission t
 
 To use it, you first need to have [Python](https://www.python.org/downloads/) installed (tests have been conducted with Python 3.10 and 3.12, and dependencies have been frozen to avoid future issues).
 
-Once that is done, download the zip file corresponding to the version of the mod you want to use from the releases, extract the folder contained within it, and run the ```start-server-english.bat``` script.
+Once that is done, download the zip file corresponding to the version of the mod you want to use from the releases, extract the folder contained within it, and run the ```start-server-english.bat``` script. A terminal window should pop up, that you can close to stop the program.
 
 The first launch will take some time (for the techies: as it needs to create a Python virtual environment within the folder and install the dependencies to run the web app). This should take care of installing everything required, without needing technical knowledge.
 Once finished, the console will open in the browser, and from there you can follow the guides on the various pages.
