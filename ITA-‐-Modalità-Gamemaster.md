@@ -6,7 +6,7 @@ Si tratta nient'altro che della cosiddetta "Console da Gamemaster", una webapp c
 
 Per utilizzarla è necessario prima di tutto avere [Python](https://www.python.org/downloads/) (i test sono stati eseguiti con Python 3.10 e 3.12, le dipendenze sono state congelate per evitare di avere problemi in futuro).
 
-Una volta fatto ciò, scaricate dalle release corrispondente alla versione della mod che volete usare il zip, estraete la cartelle contenuta al suo interno e lanciate (basta doppio click) lo script ```start-server-italian.bat```.
+Una volta fatto ciò, scaricate dalle release corrispondente alla versione della mod che volete usare il zip, estraete la cartelle contenuta al suo interno e lanciate (basta doppio click) lo script ```start-server-italian.bat```. Si dovrebbe aprire un terminale, che potrai chiudere in seguito per terminare il programma.
 
 Il primo avvio richiederà un po' di tempo (per gli smanettoni: crea un ambiente virtuale di Python all'interno della cartella e installa le dipendenze per avviare la webapp).
 Una volta finito si aprirà nel browser la console, e da lì si possono seguire le guide delle varie pagine.
