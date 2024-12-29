@@ -42,7 +42,7 @@ Nota 2: quando il JSON fa riferimento alla "documentazione" si riferisce alle [g
         "type": "questStep",
 
         /* Nome dello step che si vuole attivare, sono "researcher_end_quest_start", "researcher_end_quest_zombie"
-           e "researcher_end_quest_leave" (che richiede di aver attivato il precedente): */
+           e "researcher_end_quest_leave" (che richiede di aver curato il ricercatore): */
         "name": "",
 
         "active": false
