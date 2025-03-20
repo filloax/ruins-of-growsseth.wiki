@@ -94,6 +94,7 @@ La categoria 'quest-spoiler' è stata spostata sotto perché contenente spoiler:
          */
         "dataSyncReloadTime": 5.0,
         // ATTENZIONE: controlla la Wiki su GitHub per sapere come usarlo. Crea una connessione websocket con il game-master, permettendogli di controllare la mod in tempo reale. Richiede ricaricare il mondo.
+       // Attualmente solo su Fabric!
         "liveUpdateService": false,
         // Connettiti solo a utenti fidati!
         "liveUpdateUrl": "http://localhost:5000",
