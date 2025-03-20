@@ -2,6 +2,13 @@ La mod permette di personalizzare diversi suoi contenuti tramite datapack, oltre
 
 Nella pagina delle [Release](https://github.com/filloax/ruins-of-growsseth/releases/latest/) è possibile trovare un datapack di esempio contenente i dati personalizzati della mod.
 
+**La documentazione datapack in italiano non è più supportata, per documentazione aggiornata guardate la versione [inglese](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Datapack).**
+
+---
+
+<details>
+<summary>Mostra documentazione obsoleta</summary>
+
 ## Lingua server
 
 In generale, sia per i [dialoghi del ricercatore](#dialoghi-del-ricercatore) sia per i [libri](#template-libri) e ̀[cartelli](#template-cartelli) delle strutture i dati sono divisi in cartelle per lingua, permettendo di scegliere una lingua anche per contenuti che normalmente non dipenderebbero dalla lingua di gioco essendo i loro testi codificati nei vari dati del livello.
@@ -375,3 +382,5 @@ I template hanno il formato seguente:
 ```
 
 Nota: se si vuole rendere i cartelli non modificabili bisognerà incerarli ingame a mano prima di salvare la struttura.
+
+</details>
