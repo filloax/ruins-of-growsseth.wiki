@@ -163,7 +163,7 @@ The `content` field is a [server language](#server-language-strings) key, in the
 ```
 
 <details>
-<summary>See outdated (pre 0.12) format for *content*</summary>
+<summary>See outdated (pre 0.12) format for <i>content</i></summary>
 The `content` field represents the actual line or lines of dialogue and can contain a list, a string, or an object, in one of these three formats:
 
 ```jsonc
