@@ -118,6 +118,9 @@ La categoria 'quest-spoiler' è stata spostata sotto perché contenente spoiler:
         "researcherTentSimpleEnabled": false
     },
     "worldpreset": {
+        // Si applica solo a preset di mondo Growsseth
+        // Ragione: mantenere somiglianza con mondo originale 1.20
+        "disableTrialChambers": true,
         "researcherTent": {
             "structureId": "growsseth:cydonia/researcher_tent",
             "enabled": true,
