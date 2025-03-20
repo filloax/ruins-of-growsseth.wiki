@@ -1,5 +1,14 @@
 The mod adds several commands, useful for debugging its functions or as alternatives to vanilla commands with added compatibility for the mod's features.
 
+- [Gmaster](#gmaster)
+- [Glocate](#glocate)
+- [Gplace](#gplace)
+- [Gtemplate](#gtemplate)
+- [Givestructmap](#givestructmap)
+- [Gdiary](#gdiary)
+- [Greset](#greset)
+- [Gquest [SPOILER]](#gquest--spoiler-)
+- [Gdata](#gdata)
 
 ## Gmaster
 
@@ -118,3 +127,5 @@ Resets mod data. If passed *researcher*, it resets all permanent researcher data
 
   Reverts the quest to the previous stage.
 </details>
+
+## Gdata
