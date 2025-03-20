@@ -31,7 +31,7 @@ This language depends on the `serverLanguage` option in the main config of the m
 Files in the *data/growsseth/lang/<language>* directories represent **server-side** language strings. These files are used by dialogues, and location names in the Growsseth world preset, and are defined by the [FilloaxLib](https://github.com/filloax/filloaxlib) library. They have a similar format to [vanilla language files](https://minecraft.wiki/w/Language), with the addition that they support sub-folders, other file names, and nested objects, on top of the usual flat file structure. Some examples:
 
 **data/growsseth/en_us/dialogue/basic.json**
-```json
+```jsonc
 {
     "shared": {
         "first_meet": {
@@ -46,7 +46,7 @@ Files in the *data/growsseth/lang/<language>* directories represent **server-sid
 }
 ```
 is the same as having a classical "flat" **data/growsseth/en_us.json** file like this:
-```json
+```jsonc
 {
     "dialogue.basic.shared.first_meet.0": "What..? Someone wandering these lands who isn't a merchant?",
     "dialogue.basic.shared.first_meet.1": "It can't be... Listen, are you perhaps a researcher, or some kind of explorer?",
