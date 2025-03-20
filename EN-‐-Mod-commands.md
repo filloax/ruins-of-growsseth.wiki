@@ -130,6 +130,9 @@ Resets mod data. If passed *researcher*, it resets all permanent researcher data
 
 ## Gdata
 
+<details>
+<summary>For developers or datapack creators</summary>
+
 Used internally, allows to convert some data formats used by the mod. Only needed if you made dialogue files before 1.2, or 
 if you prefer writing dialogue files with the text in the same file, and splitting them later.
 
@@ -142,3 +145,5 @@ Assumes the specified file in <filePath> contains text in the language <lang>, a
 - `/gdata places extract <lang> <prefix> <filePath>`
 
 Similar to above, but for the names of the locations in the Growsseth world preset.
+
+</details>
