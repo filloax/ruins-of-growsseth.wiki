@@ -2,11 +2,33 @@ The mod allows customization of some of its content through datapack, in additio
 
 On the [Releases](https://github.com/filloax/ruins-of-growsseth/releases/latest/) page, you can find an example datapack containing the mod's custom data.
 
+- [Server Language](#server-language)
+  * [Server Language Strings](#server-language-strings)
+- [Researcher Dialogues](#researcher-dialogues)
+  * [Dialogue Events](#dialogue-events)
+    + [General Events](#general-events)
+    + [Researcher Events](#researcher-events)
+    + [Shared Event](#shared-event)
+  * [Dialogue Entry Format](#dialogue-entry-format)
+    + [`data`: Researcher](#-data---researcher)
+  * [Researcher Trades](#researcher-trades)
+    + [Trade Format](#trade-format)
+    + [TradeItemEntry Format](#tradeitementry-format)
+    + [TradeMapInfo Format](#trademapinfo-format)
+    + [Growsseth Icon IDs](#growsseth-icon-ids)
+- [Template](#template)
+  * [Book Templates](#book-templates)
+  * [Sign Templates](#sign-templates)
+
 ## Server Language
 
 In general, both for the [researcher’s dialogues](#dialoghi-del-ricercatore) and for the structure [books](#book-templates) and [signs](#sign-templates), the data is divided into folders by language, allowing to choose a language even for content that would not normally depend on the game's language, since their texts are encoded in the level's data.
 
 This language depends on the `serverLanguage` option in the main config of the mod, and as the name of the setting suggests, it is the same throughout the server and does not depend on the language of individual players, as the text is encoded within the researchers/books/etc.
+
+### Server Language Strings
+
+
 
 ## Researcher Dialogues
 
