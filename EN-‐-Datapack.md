@@ -137,7 +137,21 @@ The dialogues are represented in dialogue files and, if sent by [Egobalego at Ho
 }
 ```
 
-The `content` field is a [server language](#server-language-strings) key, in the same format as normal language strings, that points to the localised dialogue string, and can contain a list, a string, or an object, in one of these three formats:
+The `content` field is a [server language](#server-language-strings) key, in the same format as normal language strings, that points to the localised dialogue string. Dialogue language strings are automatically prefixed with **dialogue**, so for example the key
+
+```
+basic.playerArrive.2
+```
+
+grabs the language key
+
+```
+dialogue.basic.playerArrive.2
+```
+
+from the server language.
+
+It can contain a list, a string, or an object, in one of these three formats:
 
 ```jsonc
 "content": "basic.playerArrive.2"
