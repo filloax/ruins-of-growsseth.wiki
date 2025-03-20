@@ -1,6 +1,16 @@
 La mod aggiunge diversi comandi, utili per debuggare le sue funzioni o alternativi 
 a comandi vanilla con compatibilità aggiunta per funzionalità della mod.
 
+- [Gmaster](#gmaster)
+- [Glocate](#glocate)
+- [Gplace](#gplace)
+- [Gtemplate](#gtemplate)
+- [Givestructmap](#givestructmap)
+- [Gdiary](#gdiary)
+- [Greset](#greset)
+- [Gquest [SPOILER]](#gquest--spoiler-)
+- [Gdata](#gdata)
+
 ## Gmaster
 
 Permette a admin di un server di configurare la [modalità Gamemaster](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Modalit%C3%A0-Gamemaster), come alternativa al menu di configurazione della mod.
@@ -124,4 +134,23 @@ Resetta dati della mod. Se passato *researcher*, resetta tutti i dati permanenti
 - `/gquest <ent @e|researcher> back`
 
   Riporta la quest allo stage precedente.
+</details>
+
+## Gdata
+
+
+<details>
+<summary>For developers or datapack creators</summary>
+
+Utilizzato internamente, permette di convertire alcuni formati di dati utilizzati dalla mod. Necessario solo se hai creato file di dialogo prima della versione 1.2, o se preferisci scrivere file di dialogo con il testo nello stesso file, per poi dividerli successivamente.
+
+- `/gdata dialogue extract <lang> <prefix> <filePath>`
+
+Estrae file di dialogo contenenti testo hardcoded in due file: uno è un file di dialogo contenente chiavi di linguaggio autogenerate al posto del testo, l'altro è un file di lingua con le stesse chiavi che puntano al testo precedentemente presente in quel file.
+Assume che il file specificato in <filePath> contenga testo nella lingua <lang>, e creerà un file di lingua per quella lingua con il testo risultante. <prefix> sarà aggiunto come prefisso a tutte le stringhe di linguaggio generate.
+
+- `/gdata places extract <lang> <prefix> <filePath>`
+
+Simile al precedente, ma per i nomi delle località nel preset del mondo Growsseth.
+
 </details>
