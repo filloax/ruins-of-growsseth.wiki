@@ -137,6 +137,33 @@ The dialogues are represented in dialogue files and, if sent by [Egobalego at Ho
 }
 ```
 
+The `content` field is a [server language](#server-language-strings) key, in the same format as normal language strings, that points to the localised dialogue string, and can contain a list, a string, or an object, in one of these three formats:
+
+```jsonc
+"content": "basic.playerArrive.2"
+"content": {
+    "key": "basic.playerArriveAfterKilled.0",
+    "duration": 2.0 // seconds
+}
+// dialogue lines with hardcoded text are also possible
+"content": {
+    "text": "Hi, I'm a hardcoded dialogue!"
+}
+"content": [
+    "basic.playerArriveAfterKilled.1.0",
+    "basic.playerArriveAfterKilled.1.1"
+]
+"content": [
+    "basic.playerArriveNewLocation.2.0",
+    {
+        "key": "basic.playerArriveNewLocation.2.1",
+        "duration": 1.0
+    }
+]
+```
+
+<details>
+<summary>See outdated (pre 0.12) format for *content*</summary>
 The `content` field represents the actual line or lines of dialogue and can contain a list, a string, or an object, in one of these three formats:
 
 ```jsonc
@@ -153,6 +180,7 @@ The `content` field represents the actual line or lines of dialogue and can cont
     }
 ]
 ```
+</details>
 
 The `data` field is intended for use in case we'll add other NPCs with dialogues, to be used for specific things about that NPC. Currently, for the researcher, it can contain:
 
