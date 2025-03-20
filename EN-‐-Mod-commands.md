@@ -123,9 +123,12 @@ Resets mod data. If passed *researcher*, it resets all permanent researcher data
   | home |
   | ending |
 
-- `/gquest <ent @e|researcher> back`
+- `/gquest <ent @e|researcher> back [activate=false]`
 
-  Reverts the quest to the previous stage.
+  Reverts the quest to the previous stage. 
+
+  If *activate* is true, triggers the "On Activate" trigger for that quest stage,
+  for example moving the researcher back home on the `home` stage.
 </details>
 
 ## Gdata
