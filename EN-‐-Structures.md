@@ -1,6 +1,3 @@
-Note: to update with new biome tags.
-
-
 ## Researcher's Tent
 
 ![researcher_tent](https://github.com/filloax/ruins-of-growsseth/assets/86307814/0836f9a0-2833-42c9-8429-ddfa6ebf2ba9)
