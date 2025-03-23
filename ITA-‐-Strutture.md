@@ -1,6 +1,3 @@
-Nota: da aggiornare con i nuovi tag per i biomi delle strutture.
-
-
 ## La tenda del ricercatore
 
 ![researcher_tent](https://github.com/filloax/ruins-of-growsseth/assets/86307814/0836f9a0-2833-42c9-8429-ddfa6ebf2ba9)
