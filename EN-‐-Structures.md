@@ -1,4 +1,4 @@
-Note: The structures that spawn in the Growsseth preset are the exact sames that appeared in the original Twitch series (they spawn at the same coordinates too), and as such the diaries will be different (and some fixes might be missing) from the updated versions that spawn everywhere else.
+Note: The structures that spawn in the Growsseth preset are identical to those of the original Twitch series (they spawn at the same coordinates too). Because of this, the diaries will be different from the updated versions that spawn everywhere else and some small fixes might be missing.
 
 ## Researcher's Tent
 
