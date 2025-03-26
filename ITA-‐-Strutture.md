@@ -1,3 +1,5 @@
+Nota: Le strutture che spawnano nel preset di Growsseth sono esattamente le stesse della serie Twitch (spawnano pure alle stesse coordinate), pertanto i diari saranno diversi, e potrebbero non avere dei piccoli fix che sono stati fatti per le versioni aggiornate.
+
 ## La tenda del ricercatore
 
 ![researcher_tent](https://github.com/filloax/ruins-of-growsseth/assets/86307814/0836f9a0-2833-42c9-8429-ddfa6ebf2ba9)
