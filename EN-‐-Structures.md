@@ -1,3 +1,5 @@
+Note: The structures that spawn in the Growsseth preset are the exact sames that appeared in the original Twitch series (they spawn at the same coordinates too), and as such the diaries will be different (and some fixes might be missing) from the updated versions that spawn everywhere else.
+
 ## Researcher's Tent
 
 ![researcher_tent](https://github.com/filloax/ruins-of-growsseth/assets/86307814/0836f9a0-2833-42c9-8429-ddfa6ebf2ba9)
