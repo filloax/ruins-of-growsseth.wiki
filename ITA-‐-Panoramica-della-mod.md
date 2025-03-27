@@ -24,7 +24,7 @@ La mod è attualmente in Beta, potrebbero esserci dei problemi. Per ulteriori in
 <details>
 <summary>Caratteristiche</summary>
 
-Per tutti i dettagli visita la [Wiki](https://github.com/filloax/ruins-of-growsseth/wiki), e se hai idee o miglioramenti da proporci, dai un'occhiata alle [Discussioni](https://github.com/filloax/ruins-of-growsseth/discussions)!
+Per tutti i dettagli visita la [Wiki](https://github.com/filloax/ruins-of-growsseth/wiki), e se hai idee o miglioramenti da proporci dai un'occhiata alle [Discussioni](https://github.com/filloax/ruins-of-growsseth/discussions)!
 
 ### Strutture
 
