@@ -33,7 +33,7 @@ If he is cured, after the surprise of awakening, he will be happy to sell discou
 
 After a Soulsian quick-exit (read: any of chunk de-loading and reloading, world reloading, no player within 8 chunks, 1 day of waiting), the Researcher will return to the tent with one last dialogue and the sale of _all_ the mod's items at a discounted price.
 
-After one day and another reload (or the same conditions as above), the Researcher will leave, taking the tent with him but leaving a chest with final gifts.
+After five days and another reload (or the same conditions as above), the Researcher will leave, taking the tent with him but leaving a chest with final gifts.
 
 After the quest ends, the Researcher will no longer be found in the world (except for the command [`/greset`](https://github.com/filloax/ruins-of-growsseth/wiki/EN-%E2%80%90-Mod-commands#greset)).
 
