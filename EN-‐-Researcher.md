@@ -29,7 +29,7 @@
 
 </div>
 
-The Researcher is the only Entity added by the mod and serves as the central point for obtaining maps for its various structures and other mod items, and it has the ability to engage in dialogue.
+The Researcher is the only Entity added by the mod and serves as the central point for obtaining maps for its various structures and other mod items, and has the ability to engage in dialogue.
 
 Numerous interactions are possible, which are explained below.
 
