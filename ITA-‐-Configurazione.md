@@ -50,6 +50,8 @@ La categoria 'quest-spoiler' è stata spostata sotto perché contenente spoiler:
         "researcherTeleports": true,
         // Se il giocatore cerca di barare nell'affrontare il ricercatore, egli berrà una pozione del maestro delle tartarughe e attiverà una regen passiva per impedirgli di morire. Inoltre gli impedisce di soffocare quando ha poca vita.
         "researcherAntiCheat": true,
+        // Impedisce ai creeper di esplodere quando sono nei pressi della tenda del Ricercatore, per prevenire danni accidentali e possibili problemi con la quest del Ricercatore.
+        "noCreeperExplosionsInResearcherTent": true,
         // Zombi, scheletri, raider e vex saranno ostili verso il ricercatore, e lui reagirà a loro e ad altri mob che lo attaccano. Se cambiata ingame farà effetto al ricaricamento del mondo.
         "researcherInteractsWithMobs": true,
         // Il ricercatore attaccherà i mob menzionati nell'opzione precedente (se attiva) anche quando non sono ostili verso di lui. Se cambiata ingame farà effetto al ricaricamento del mondo.
