@@ -145,7 +145,7 @@ L'opzione *keep_dialogue_history* della modalità *researcher* preverrà l'elimi
 
 
 <details>
-<summary>Per sviluppatori o creatori di datapack</summary>
+<summary>Per sviluppatori e creatori di datapack</summary>
 
 Utilizzato internamente, permette di convertire alcuni formati di dati utilizzati dalla mod. Necessario solo se hai creato file di dialogo prima della versione 1.2, o se preferisci scrivere file di dialogo con il testo nello stesso file, per poi dividerli successivamente.
 
