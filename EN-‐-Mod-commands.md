@@ -98,6 +98,8 @@ If there is a Researcher within 25 blocks, it makes them place a diary on the le
 
 Resets mod data. If passed *researcher*, it resets all permanent researcher data (it is recommended not to have Researchers loaded to ensure success). *structures* resets the progress in discovering structures. *all* executes all the previous functions.
 
+The *keep_dialogue_history* option of the *researcher* mode will prevent the dialogue memory from being deleted (useful for gamemasters that want to reset the researcher while preventing the quest dialogues from playing again).
+
 
 ## Gquest [SPOILER]
 
