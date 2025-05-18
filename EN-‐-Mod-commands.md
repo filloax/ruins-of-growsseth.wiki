@@ -136,7 +136,7 @@ The *keep_dialogue_history* option of the *researcher* mode will prevent the dia
 ## Gdata
 
 <details>
-<summary>For developers or datapack creators</summary>
+<summary>For developers and datapack creators</summary>
 
 Used internally, allows to convert some data formats used by the mod. Only needed if you made dialogue files before 1.2, or 
 if you prefer writing dialogue files with the text in the same file, and splitting them later.
