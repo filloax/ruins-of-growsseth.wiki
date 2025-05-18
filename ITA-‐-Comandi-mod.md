@@ -106,6 +106,8 @@ Resetta dati della mod. Se passato *researcher*, resetta tutti i dati permanenti
 (è consigliato di non avere Ricercatori caricati per essere sicuri del successo).
 *structures* resetta il progresso nella scoperta delle strutture. *all* esegue tutte le funzioni precedenti.
 
+L'opzione *keep_dialogue_history* della modalità *researcher* preverrà l'eliminazione della memoria dei dialoghi (utile per gamemaster che vogliono resettare il ricercatore senza che ripeta i dialoghi della quest).
+
 
 ## Gquest [SPOILER]
 
