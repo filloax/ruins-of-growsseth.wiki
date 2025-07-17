@@ -1,4 +1,4 @@
-<img src="https://github.com/filloax/ruins-of-growsseth/blob/dev/1.21.0/src/main/resources/assets/growsseth/icon.png" alt="mod icon" width="250" height="250">
+<img src="https://github.com/filloax/ruins-of-growsseth/blob/dev/1.21.0/base/src/main/resources/assets/growsseth/icon.png" alt="mod icon" width="250" height="250">
 
 Una mod di strutture altamente configurabile, con un NPC intelligente per vendere mappe e guidare nel
 percorso, e strutture che suggeriscono feature vanilla allo stesso modo dei Portali del Nether Rotti.
