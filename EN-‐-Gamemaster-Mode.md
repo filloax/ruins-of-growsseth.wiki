@@ -31,7 +31,7 @@ Moving on to the mod configuration for those who will connect to the endpoint, i
 
 - Pass the config file and have it placed in the instance of the person who will be playing, and you can finally start!
 
-If you are a server admin, you can also use the `/gmaster` [command](./EN-‐-Mod-commands) to do the configuration in-game from your server, if you prefer 
+If you are a server admin, you can also use the [`/gmaster`](./EN-‐-Mod-commands#gmaster) command to do the configuration in-game from your server, if you prefer 
 that. It also allows to monitor the Gamemaster mode status and connections.
 
 Important note: Always remember to test the various events in a test world before the actual session!
