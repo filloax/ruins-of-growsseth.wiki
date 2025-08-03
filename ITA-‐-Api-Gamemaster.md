@@ -2,7 +2,7 @@ Quando la sincronizzazione web (cioè la [Modalità Gamemaster](https://github.c
 
 **Nota: La webapp "Egobalego at Home" si occupa in automatico della generazione del JSON, questa pagina serve solo in caso qualcuno voglia crearlo a mano per caricarlo su endpoint personalizzati** (o usando direttamente lo script [`egobalego-no-gui`](https://github.com/filloax/ruins-of-growsseth/tree/dev/1.21.0/tools/egobalego-no-gui)).
 
-Nota 2: quando il JSON fa riferimento alla "documentazione" si riferisce alle [guide](https://github.com/filloax/ruins-of-growsseth/tree/dev/1.21.0/tools/egobalego-at-home/templates/content/it_it) della webapp Egobalego at Home.
+Nota 2: quando il JSON fa riferimento alla "documentazione" si riferisce alle [guide](https://github.com/costantin0/egobalego-at-home/tree/main/program/templates/content/it_it) di Egobalego at Home.
 
 ```jsonc
 [
