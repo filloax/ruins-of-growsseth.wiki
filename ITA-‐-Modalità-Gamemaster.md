@@ -37,4 +37,4 @@ Se siete admin di un server, potete anche usare il comando [`/gmaster`](./ITA-â€
 
 Nota importante: ricordate sempre di testare in un mondo di prova i vari eventi prima della sessione vera e propria!
 
-Altra nota importante: Spawnare una struttura genera lo scambio della mappa corrispondente.
+Altra nota importante: Spawnare una struttura genera lo scambio della mappa corrispondente da parte del Ricercatore.
