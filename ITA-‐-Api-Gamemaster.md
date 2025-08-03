@@ -1,6 +1,6 @@
-Quando la sincronizzazione web (cioè la [modalità gamemaster](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Modalit%C3%A0-Gamemaster)) è attiva e configurata la mod chiede ogni tot tempo (o manualmente con il comando /reloadremote) all'endpoint impostato un file JSON del seguente formato (aggiornato alla versione 2 della api).
+Quando la sincronizzazione web (cioè la [Modalità Gamemaster](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Modalit%C3%A0-Gamemaster)) è attiva e configurata la mod chiede ogni tot tempo (o manualmente con il comando `/reloadremote`) all'endpoint impostato un file JSON del seguente formato (aggiornato alla versione 2 della api).
 
-**Nota: La webapp "Egobalego at Home" si occupa in automatico della generazione del JSON, questa pagina serve solo in caso qualcuno voglia crearlo a mano per caricarlo su endpoint personalizzati** (o usando direttamente lo script che sta in egobalego-no-gui dentro la cartella tools).
+**Nota: La webapp "Egobalego at Home" si occupa in automatico della generazione del JSON, questa pagina serve solo in caso qualcuno voglia crearlo a mano per caricarlo su endpoint personalizzati** (o usando direttamente lo script [`egobalego-no-gui`](https://github.com/filloax/ruins-of-growsseth/tree/dev/1.21.0/tools/egobalego-no-gui)).
 
 Nota 2: quando il JSON fa riferimento alla "documentazione" si riferisce alle [guide](https://github.com/filloax/ruins-of-growsseth/tree/dev/1.21.0/tools/egobalego-at-home/templates/content/it_it) della webapp Egobalego at Home.
 
