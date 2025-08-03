@@ -36,4 +36,4 @@ that. It also allows to monitor the Gamemaster mode status and connections.
 
 Important note: Always remember to test the various events in a test world before the actual session!
 
-Another important note: Spawning a structure generates the corresponding map trade.
+Another important note: Spawning a structure makes the Researcher generate the corresponding map trade.
