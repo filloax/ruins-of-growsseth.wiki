@@ -1,6 +1,6 @@
 Occhio agli spoiler! Qua troverete i dettagli sulla "storia principale" della mod.
 
-Per i trigger della [modalità gamemaster](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Modalit%C3%A0-Gamemaster) vedere la guida sulla web-app inclusa con la mod su [GitHub](https://github.com/filloax/ruins-of-growsseth/releases/latest).
+Per i trigger della [modalità gamemaster](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Modalit%C3%A0-Gamemaster) vedere la guida sulla web-app [Egobalego at Home](https://github.com/costantin0/egobalego-at-home).
 
 ## Inizio
 
