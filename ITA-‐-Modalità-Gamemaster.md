@@ -33,7 +33,7 @@ Se pensate possa servire attivate anche l'impostazione comandi remoti per esegui
 
 - Passate il file di config e fatelo mettere nella istanza di chi deve giocare, e potete finalmente iniziare!
 
-Se siete admin di un server, potete anche usare il [comando](./ITA-‐-Comandi-mod) `/gmaster` per configurare il tutto ingame, e anche per monitorare lo stato e le connessioni della modalità GM.
+Se siete admin di un server, potete anche usare il comando [`/gmaster`](./ITA-‐-Comandi-mod#gmaster) per configurare il tutto ingame, e anche per monitorare lo stato e le connessioni della modalità GM.
 
 Nota importante: ricordate sempre di testare in un mondo di prova i vari eventi prima della sessione vera e propria!
 
