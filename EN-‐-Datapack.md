@@ -22,7 +22,7 @@ On the [Releases](https://github.com/filloax/ruins-of-growsseth/releases/latest/
 
 ## Server Language
 
-In general, both for the [researcher’s dialogues](#dialoghi-del-ricercatore) and for the structure [books](#book-templates) and [signs](#sign-templates), the data is divided into folders by language, allowing to choose a language even for content that would not normally depend on the game's language, since their texts are encoded in the level's data.
+In general, both for the [researcher’s dialogues](#researcher-dialogues) and for the structure [books](#book-templates) and [signs](#sign-templates), the data is divided into folders by language, allowing to choose a language even for content that would not normally depend on the game's language, since their texts are encoded in the level's data.
 
 This language depends on the `serverLanguage` option in the main config of the mod, and as the name of the setting suggests, it is the same throughout the server and does not depend on the language of individual players, as the text is encoded within the researchers/books/etc.
 
