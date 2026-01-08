@@ -15,9 +15,9 @@ To be able to challenge the researcher, you need the following mods installed (p
 - [Cobblemon](https://cobblemon.com/en)
 - [Cobblemon: Mega Showdown](https://modrinth.com/mod/cobblemon-mega-showdown)
 - [Radical Cobblemon Trainers API](https://modrinth.com/mod/rctapi)
-- [Navas' ZAMega](https://modrinth.com/datapack/navas-zamega) (Optional, but until the mega showdown mod offers ZA Megas without this the Researcher won't have his mega)
+- [Navas' ZAMega](https://modrinth.com/datapack/navas-zamega) (Optional, but until the mega showdown mod offers ZA Megas without this the Researcher won't have his megas)
 
-After that, just right click on him with an item from Cobblemon (specifically, not an addon) to start the battle. Recommended level is 78-79. You'll get a reward if you beat him, at most once per ingame day.
+After that, just right click on him with an item from Cobblemon (specifically, not an add-on) to start the battle. Recommended level is 78-79. You'll get a reward if you beat him, at most once per in-game day.
 
 #### Debug
 
@@ -27,7 +27,7 @@ To be sure if the compatibility is loaded, check the log: if everything works it
 
 ### Loot
 
-You can find loot from the following mods in Growsseth's structures if these mods are installed. (Not needed to have all of them, in fact the TMs ones are usually mutually exclusive)
+You can find loot from the following mods in Growsseth's structures if these mods are installed (not needed to have all of them, in fact the TMs ones are usually mutually exclusive):
 
 - Cobblemon
 - Cobblemon: Mega Showdown
