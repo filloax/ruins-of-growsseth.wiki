@@ -1,6 +1,6 @@
 ## End Remastered
 
-Se finisci la [quest principale](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Ricercatore-(spoiler)) (SPOILER) della mod, tra i premi otterrai anche un'Occhio speciale se hai [End Remastered](https://modrinth.com/mod/endrem) installata.
+Se finisci la [quest principale](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Ricercatore-(spoiler)) (SPOILER) della mod e hai [End Remastered](https://modrinth.com/mod/endrem) installata, tra i premi otterrai anche un'Occhio speciale.
 
 ## Cobblemon
 
@@ -27,7 +27,7 @@ Per assicurarti che la funzione di compatibilità sia stata attivata, controlla 
 
 ### Loot
 
-Puoi trovare loot dalle seguenti mod nelle strutture di Growsseth se queste mod sono installate. (Non serve avercele tutte, tant'è che le TM sono di solito mutualmente esclusive):
+Puoi trovare loot dalle seguenti mod nelle strutture di Growsseth se queste mod sono installate (non serve averle tutte, tant'è che le TM sono di solito mutualmente esclusive):
 
 - Cobblemon
 - Cobblemon: Mega Showdown
