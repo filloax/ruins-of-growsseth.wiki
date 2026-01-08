@@ -25,4 +25,4 @@
 * [Modalità Gamemaster](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Modalità-Gamemaster)
   * [API Gamemaster](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Api-Gamemaster)
 * [Datapack](https://github.com/filloax/ruins-of-growsseth/wiki/ITA-%E2%80%90-Datapack)
-* Compatibilità e Sinergie con altre Mod ([TODO](https://github.com/filloax/ruins-of-growsseth/wiki/Compatibilit%C3%A0-e-Sinergie-con-altre-Mod))
+* [Compatibilità e Sinergie con altre Mod](https://github.com/filloax/ruins-of-growsseth/wiki/Compatibilit%C3%A0-e-Sinergie-con-altre-Mod)
